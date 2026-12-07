@@ -1,0 +1,514 @@
+[
+  {
+    "slug": "smoothie-bowl-pepaya-granola",
+    "judul": "Smoothie Bowl Pepaya dan Granola Tanpa Gula",
+    "kategori": "Sarapan",
+    "waktu_menit": 10,
+    "porsi": 1,
+    "ikon": "🥣",
+    "tujuan": "Sarapan segar kaya serat dan vitamin dari buah tanpa gula tambahan",
+    "bahan": [
+      "150 g pepaya matang, potong",
+      "1/2 buah pisang, beku atau segar",
+      "100 g yoghurt tawar",
+      "2 sdm granola tanpa gula atau oat panggang",
+      "1 sdt biji chia",
+      "Irisan buah segar untuk topping"
+    ],
+    "langkah": [
+      "Blender pepaya, pisang, dan yoghurt hingga kental dan halus.",
+      "Tuang ke dalam mangkuk.",
+      "Taburi granola, biji chia, dan irisan buah.",
+      "Sajikan segera selagi dingin."
+    ],
+    "catatan": "Pisang beku membuat tekstur lebih kental dan dingin. Periksa label granola agar tidak tinggi gula."
+  },
+  {
+    "slug": "dadar-gulung-sayur-wortel-buncis",
+    "judul": "Dadar Gulung Sayur Wortel dan Buncis",
+    "kategori": "Sarapan",
+    "waktu_menit": 15,
+    "porsi": 2,
+    "ikon": "🥚",
+    "tujuan": "Protein telur dengan sayur berwarna untuk sarapan yang praktis",
+    "bahan": [
+      "3 butir telur ayam",
+      "1/2 buah wortel, parut",
+      "50 g buncis, iris tipis",
+      "1 batang daun bawang, iris",
+      "1/4 sdt garam",
+      "Sedikit lada",
+      "1 sdt minyak"
+    ],
+    "langkah": [
+      "Kocok telur bersama garam dan lada, lalu campurkan wortel, buncis, dan daun bawang.",
+      "Panaskan wajan antilengket dengan sedikit minyak, api kecil.",
+      "Tuang setengah adonan dan ratakan tipis, masak hingga permukaan hampir matang.",
+      "Gulung perlahan, angkat, lalu ulangi dengan sisa adonan.",
+      "Potong dan sajikan hangat."
+    ],
+    "catatan": "Masak telur hingga matang sempurna. Dadar gulung ini juga cocok dibawa sebagai bekal."
+  },
+  {
+    "slug": "sandwich-gandum-tuna-timun",
+    "judul": "Sandwich Gandum Tuna dan Timun",
+    "kategori": "Sarapan",
+    "waktu_menit": 10,
+    "porsi": 1,
+    "ikon": "🥪",
+    "tujuan": "Sarapan atau bekal dengan protein, serat, dan lemak sehat",
+    "bahan": [
+      "2 lembar roti gandum utuh",
+      "1 kaleng kecil tuna dalam air, tiriskan",
+      "2 sdm yoghurt tawar",
+      "1/2 buah timun, iris tipis",
+      "1 lembar daun selada",
+      "1 sdt perasan jeruk nipis",
+      "Sedikit lada"
+    ],
+    "langkah": [
+      "Campur tuna dengan yoghurt, jeruk nipis, dan lada.",
+      "Panggang roti sebentar bila suka.",
+      "Alasi satu roti dengan selada, lalu tata timun dan campuran tuna.",
+      "Tutup dengan roti lainnya, potong, dan sajikan."
+    ],
+    "catatan": "Yoghurt tawar menggantikan mayones untuk mengurangi lemak. Simpan di tempat dingin bila dibawa sebagai bekal."
+  },
+  {
+    "slug": "nasi-goreng-merah-sayur",
+    "judul": "Nasi Goreng Merah dengan Sayur",
+    "kategori": "Sarapan",
+    "waktu_menit": 20,
+    "porsi": 2,
+    "ikon": "🍛",
+    "tujuan": "Nasi goreng versi lebih seimbang dengan nasi merah dan banyak sayur",
+    "bahan": [
+      "300 g nasi merah matang, dinginkan",
+      "2 butir telur ayam",
+      "1 buah wortel, potong dadu kecil",
+      "50 g buncis, iris tipis",
+      "3 siung bawang putih, cincang",
+      "2 butir bawang merah, iris",
+      "1 sdt kecap manis",
+      "1 sdm minyak",
+      "Sedikit garam dan lada",
+      "Irisan timun dan tomat untuk pelengkap"
+    ],
+    "langkah": [
+      "Tumis bawang merah dan bawang putih hingga harum.",
+      "Masukkan wortel dan buncis, tumis hingga setengah matang.",
+      "Geser sayur ke tepi wajan, lalu orak-arik telur hingga matang.",
+      "Masukkan nasi, kecap, garam, dan lada, lalu aduk rata dengan api besar sebentar.",
+      "Sajikan dengan irisan timun dan tomat."
+    ],
+    "catatan": "Nasi yang sudah dingin lebih mudah digoreng dan tidak menggumpal. Kurangi kecap dan garam untuk versi lebih rendah natrium."
+  },
+  {
+    "slug": "ikan-kukus-jahe-daun-bawang",
+    "judul": "Ikan Kukus Jahe dan Daun Bawang",
+    "kategori": "Makan Utama",
+    "waktu_menit": 25,
+    "porsi": 2,
+    "ikon": "🐟",
+    "tujuan": "Ikan kukus tanpa digoreng yang ringan dan tinggi protein",
+    "bahan": [
+      "300 g fillet ikan putih seperti kakap atau nila",
+      "2 ruas jahe, iris korek api",
+      "3 siung bawang putih, iris tipis",
+      "2 batang daun bawang, iris",
+      "1 sdm kecap asin rendah garam",
+      "1 sdt minyak wijen",
+      "1 sdt perasan jeruk nipis",
+      "Sedikit lada"
+    ],
+    "langkah": [
+      "Lumuri ikan dengan jeruk nipis dan lada, diamkan 5 menit.",
+      "Alasi piring tahan panas dengan sebagian jahe, lalu letakkan ikan di atasnya.",
+      "Tata sisa jahe dan bawang putih di atas ikan.",
+      "Kukus selama 10 sampai 12 menit hingga ikan matang.",
+      "Tuang kecap asin dan minyak wijen, lalu taburi daun bawang."
+    ],
+    "catatan": "Waktu mengukus bergantung pada ketebalan ikan. Ikan matang bila dagingnya mudah terpisah dan tidak lagi tampak bening."
+  },
+  {
+    "slug": "sayur-asem-jakarta-ringan",
+    "judul": "Sayur Asem Jakarta Ringan",
+    "kategori": "Makan Utama",
+    "waktu_menit": 35,
+    "porsi": 4,
+    "ikon": "🥬",
+    "tujuan": "Kuah sayur segar kaya serat dan vitamin yang cocok untuk makan bersama keluarga",
+    "bahan": [
+      "1,2 liter air",
+      "3 siung bawang merah",
+      "2 siung bawang putih",
+      "1 sdm asam jawa",
+      "1 sdt gula merah",
+      "1 sdt garam",
+      "2 lembar daun salam",
+      "1 buah jagung manis, potong",
+      "1 buah labu siam, potong dadu",
+      "100 g kacang panjang, potong",
+      "1 buah tomat, potong"
+    ],
+    "langkah": [
+      "Haluskan bawang merah dan bawang putih.",
+      "Didihkan air bersama bumbu halus, daun salam, dan asam jawa.",
+      "Masukkan jagung dan masak sekitar 10 menit.",
+      "Tambahkan labu siam dan kacang panjang, masak hingga empuk.",
+      "Masukkan tomat, gula merah, dan garam, lalu koreksi rasa dan sajikan hangat."
+    ],
+    "catatan": "Jangan memasak sayur terlalu lama agar tidak terlalu lunak. Cocok dipadukan dengan tempe atau ikan panggang."
+  },
+  {
+    "slug": "nasi-tim-ayam-jamur",
+    "judul": "Nasi Tim Ayam dan Jamur",
+    "kategori": "Makan Utama",
+    "waktu_menit": 40,
+    "porsi": 2,
+    "ikon": "🍚",
+    "tujuan": "Hidangan lembut dan mudah dikunyah, cocok untuk lansia atau saat nafsu makan menurun",
+    "bahan": [
+      "300 g nasi putih matang",
+      "150 g dada ayam, cincang halus",
+      "4 buah jamur kancing, iris tipis",
+      "1 ruas jahe, parut",
+      "1 siung bawang putih, cincang",
+      "1 batang daun bawang, iris",
+      "1/4 sdt garam",
+      "250 ml kaldu ayam",
+      "1 sdt minyak wijen (opsional)"
+    ],
+    "langkah": [
+      "Campur ayam, jamur, jahe, bawang putih, dan garam hingga rata.",
+      "Bagi nasi ke dalam dua mangkuk tahan panas, lalu tuang kaldu ayam.",
+      "Letakkan campuran ayam di atas nasi.",
+      "Kukus selama sekitar 25 menit hingga ayam matang.",
+      "Taburi daun bawang dan teteskan minyak wijen sebelum disajikan."
+    ],
+    "catatan": "Tambah kaldu bila ingin tekstur lebih lembut. Pastikan ayam matang sempurna sebelum disajikan."
+  },
+  {
+    "slug": "sup-krim-labu-kuning",
+    "judul": "Sup Krim Labu Kuning Tanpa Krim",
+    "kategori": "Makan Utama",
+    "waktu_menit": 30,
+    "porsi": 3,
+    "ikon": "🎃",
+    "tujuan": "Sup kental alami kaya beta-karoten tanpa tambahan krim",
+    "bahan": [
+      "400 g labu kuning, kupas dan potong",
+      "1 buah bawang bombai, cincang",
+      "2 siung bawang putih, cincang",
+      "500 ml kaldu sayur atau air",
+      "100 ml susu rendah lemak",
+      "1 sdt minyak zaitun",
+      "Sedikit garam dan lada",
+      "Sedikit pala bubuk (opsional)"
+    ],
+    "langkah": [
+      "Tumis bawang bombai dan bawang putih dengan minyak zaitun hingga harum.",
+      "Masukkan labu dan kaldu, lalu masak 15 sampai 20 menit hingga empuk.",
+      "Haluskan dengan blender hingga lembut.",
+      "Kembalikan ke panci, tambahkan susu, garam, dan lada, lalu panaskan sebentar.",
+      "Sajikan hangat."
+    ],
+    "catatan": "Susu nabati tanpa gula dapat menggantikan susu sapi. Hati-hati saat memblender cairan panas dan isi blender tidak lebih dari separuh."
+  },
+  {
+    "slug": "pecel-sayur-tempe-panggang",
+    "judul": "Pecel Sayur dengan Tempe Panggang",
+    "kategori": "Makan Siang",
+    "waktu_menit": 30,
+    "porsi": 2,
+    "ikon": "🥗",
+    "tujuan": "Sayur rebus dengan bumbu kacang yang tidak terlalu manis dan protein nabati dari tempe",
+    "bahan": [
+      "100 g bayam",
+      "100 g kacang panjang, potong",
+      "100 g tauge",
+      "1 buah timun, iris",
+      "100 g tempe, iris tipis",
+      "3 sdm kacang tanah sangrai",
+      "1 siung bawang putih",
+      "1 buah cabai rawit (opsional)",
+      "1 lembar daun jeruk",
+      "1 sdt gula merah",
+      "1 sdt asam jawa",
+      "100 ml air hangat",
+      "Sedikit garam"
+    ],
+    "langkah": [
+      "Rebus bayam, kacang panjang, dan tauge secara bergantian sebentar saja, lalu tiriskan.",
+      "Panggang tempe dengan sedikit minyak hingga kecokelatan.",
+      "Haluskan kacang tanah, bawang putih, cabai, daun jeruk, gula merah, asam jawa, dan garam.",
+      "Tambahkan air hangat sedikit demi sedikit hingga bumbu kental sedang.",
+      "Tata sayur dan timun, siram dengan bumbu, lalu sajikan bersama tempe."
+    ],
+    "catatan": "Tidak dianjurkan bagi yang alergi kacang. Bumbu pecel dapat disimpan terpisah di kulkas hingga 2 hari."
+  },
+  {
+    "slug": "tumis-buncis-tempe-rendah-minyak",
+    "judul": "Tumis Buncis Tempe Rendah Minyak",
+    "kategori": "Makan Siang",
+    "waktu_menit": 20,
+    "porsi": 2,
+    "ikon": "🌿",
+    "tujuan": "Lauk sederhana kaya serat dan protein nabati",
+    "bahan": [
+      "150 g buncis, potong",
+      "100 g tempe, potong dadu",
+      "3 siung bawang putih, iris",
+      "2 butir bawang merah, iris",
+      "1 buah cabai merah, iris (opsional)",
+      "1 sdt kecap manis",
+      "1 sdt minyak",
+      "50 ml air",
+      "Sedikit garam"
+    ],
+    "langkah": [
+      "Panggang tempe di wajan antilengket hingga kecokelatan, lalu sisihkan.",
+      "Tumis bawang merah, bawang putih, dan cabai dengan sedikit minyak hingga harum.",
+      "Masukkan buncis dan air, lalu masak 3 sampai 4 menit hingga setengah lunak.",
+      "Tambahkan tempe, kecap, dan garam, lalu aduk rata."
+    ],
+    "catatan": "Tempe dipanggang lebih dulu agar tidak banyak menyerap minyak. Sajikan dengan nasi merah."
+  },
+  {
+    "slug": "mi-kuah-sayur-ayam",
+    "judul": "Mi Kuah Sayur dan Ayam",
+    "kategori": "Makan Siang",
+    "waktu_menit": 25,
+    "porsi": 2,
+    "ikon": "🍜",
+    "tujuan": "Mi kuah hangat dengan banyak sayur dan protein yang lebih seimbang",
+    "bahan": [
+      "100 g mi gandum kering",
+      "150 g dada ayam, iris tipis",
+      "1 ikat sawi hijau, potong",
+      "1 buah wortel, iris tipis",
+      "3 siung bawang putih, cincang",
+      "600 ml kaldu ayam",
+      "1 sdt minyak",
+      "Sedikit garam dan lada",
+      "Daun seledri dan daun bawang secukupnya"
+    ],
+    "langkah": [
+      "Rebus mi sesuai petunjuk kemasan, lalu tiriskan.",
+      "Tumis bawang putih dengan sedikit minyak, masukkan ayam hingga berubah warna.",
+      "Tuang kaldu, masukkan wortel, dan masak hingga empuk.",
+      "Masukkan sawi, garam, dan lada, lalu masak sebentar.",
+      "Tata mi di mangkuk, tuang kuah dan isian, lalu taburi seledri dan daun bawang."
+    ],
+    "catatan": "Pilih mi gandum utuh bila tersedia dan gunakan kaldu yang tidak terlalu asin."
+  },
+  {
+    "slug": "salad-ayam-suwir-jagung-yoghurt",
+    "judul": "Salad Ayam Suwir dan Jagung dengan Dressing Yoghurt",
+    "kategori": "Makan Siang",
+    "waktu_menit": 20,
+    "porsi": 2,
+    "ikon": "🥙",
+    "tujuan": "Salad mengenyangkan dengan protein ayam dan dressing yoghurt yang ringan",
+    "bahan": [
+      "150 g dada ayam, rebus dan suwir",
+      "1 buah jagung manis, rebus dan pipil",
+      "4 lembar daun selada",
+      "1 buah tomat, potong",
+      "1/2 buah timun, iris",
+      "3 sdm yoghurt tawar",
+      "1 sdt perasan lemon atau jeruk nipis",
+      "1 sdt mustard (opsional)",
+      "Sedikit garam dan lada"
+    ],
+    "langkah": [
+      "Campur yoghurt, perasan lemon, mustard, garam, dan lada menjadi dressing.",
+      "Tata selada, tomat, timun, jagung, dan suwiran ayam dalam mangkuk.",
+      "Tuang dressing dan aduk perlahan sebelum disantap."
+    ],
+    "catatan": "Tuang dressing saat akan disantap agar sayur tetap renyah. Pastikan ayam matang sempurna."
+  },
+  {
+    "slug": "edamame-rebus",
+    "judul": "Edamame Rebus",
+    "kategori": "Camilan",
+    "waktu_menit": 15,
+    "porsi": 2,
+    "ikon": "🌱",
+    "tujuan": "Camilan protein nabati dan serat yang mengenyangkan",
+    "bahan": [
+      "200 g edamame (kedelai muda) dalam polong",
+      "1 liter air",
+      "1 sdt garam",
+      "1 sdt perasan jeruk nipis"
+    ],
+    "langkah": [
+      "Didihkan air bersama garam.",
+      "Masukkan edamame dan rebus 5 sampai 7 menit hingga empuk.",
+      "Tiriskan, lalu peras jeruk nipis di atasnya.",
+      "Sajikan hangat atau dingin."
+    ],
+    "catatan": "Hanya bijinya yang dimakan, polongnya dibuang. Tidak dianjurkan bagi yang alergi kedelai."
+  },
+  {
+    "slug": "pisang-panggang-kayu-manis",
+    "judul": "Pisang Panggang Kayu Manis",
+    "kategori": "Camilan",
+    "waktu_menit": 15,
+    "porsi": 2,
+    "ikon": "🍌",
+    "tujuan": "Camilan hangat dengan rasa manis alami dari pisang tanpa gula tambahan",
+    "bahan": [
+      "2 buah pisang matang",
+      "1/2 sdt kayu manis bubuk",
+      "2 sdm yoghurt tawar",
+      "1 sdt biji wijen sangrai (opsional)"
+    ],
+    "langkah": [
+      "Kupas pisang dan belah memanjang.",
+      "Taburi dengan kayu manis.",
+      "Panggang dalam oven atau di wajan antilengket dengan api kecil hingga lembut dan sedikit karamel, sekitar 10 menit.",
+      "Sajikan hangat dengan yoghurt dan taburan wijen."
+    ],
+    "catatan": "Semakin matang pisangnya, semakin manis tanpa perlu tambahan gula."
+  },
+  {
+    "slug": "perkedel-tahu-sayur-panggang",
+    "judul": "Perkedel Tahu Sayur Panggang",
+    "kategori": "Camilan",
+    "waktu_menit": 30,
+    "porsi": 4,
+    "ikon": "🥕",
+    "tujuan": "Camilan berprotein nabati yang dipanggang sehingga minim minyak",
+    "bahan": [
+      "3 buah tahu putih, hancurkan",
+      "1 butir telur ayam",
+      "1/2 buah wortel, parut",
+      "1 batang daun bawang, iris",
+      "2 siung bawang putih, haluskan",
+      "2 sdm tepung beras",
+      "1/2 sdt garam",
+      "Sedikit lada",
+      "1 sdt minyak untuk olesan loyang"
+    ],
+    "langkah": [
+      "Peras tahu agar tidak terlalu basah.",
+      "Campur semua bahan hingga adonan dapat dibentuk.",
+      "Bentuk adonan menjadi bulat pipih dan letakkan di loyang yang diolesi tipis minyak.",
+      "Panggang sekitar 20 menit, balik di tengah waktu, hingga kecokelatan dan matang.",
+      "Sajikan hangat dengan irisan tomat."
+    ],
+    "catatan": "Dipanggang lebih rendah minyak dibandingkan digoreng. Simpan di kulkas hingga 2 hari dan panaskan sebelum dimakan."
+  },
+  {
+    "slug": "puding-agar-agar-buah",
+    "judul": "Puding Agar-agar Buah",
+    "kategori": "Camilan",
+    "waktu_menit": 20,
+    "porsi": 6,
+    "ikon": "🍮",
+    "tujuan": "Camilan segar rendah kalori dengan potongan buah",
+    "bahan": [
+      "1 bungkus agar-agar bubuk tawar",
+      "600 ml air",
+      "200 g potongan buah seperti melon, pepaya, atau stroberi",
+      "1 sdm gula atau pemanis secukupnya (opsional)"
+    ],
+    "langkah": [
+      "Larutkan agar-agar dalam air, lalu masak sambil diaduk hingga mendidih.",
+      "Tambahkan sedikit pemanis bila suka.",
+      "Susun potongan buah dalam cetakan, lalu tuang larutan agar-agar.",
+      "Dinginkan hingga mengeras, lalu simpan di kulkas."
+    ],
+    "catatan": "Pilih agar-agar tawar tanpa gula. Penderita diabetes dapat melewatkan pemanis dan membatasi porsi buah manis."
+  },
+  {
+    "slug": "smoothie-mangga-yoghurt",
+    "judul": "Smoothie Mangga Yoghurt Tanpa Gula",
+    "kategori": "Minuman",
+    "waktu_menit": 5,
+    "porsi": 1,
+    "ikon": "🥭",
+    "tujuan": "Minuman kaya vitamin A dan C dengan rasa manis alami dari mangga",
+    "bahan": [
+      "1 buah mangga matang, potong",
+      "100 g yoghurt tawar",
+      "100 ml susu rendah lemak atau air",
+      "3 buah es batu"
+    ],
+    "langkah": [
+      "Masukkan semua bahan ke dalam blender.",
+      "Blender hingga halus.",
+      "Sajikan segera."
+    ],
+    "catatan": "Mangga yang matang sudah manis sehingga tidak perlu gula. Penderita diabetes perlu membatasi porsi buah manis."
+  },
+  {
+    "slug": "air-kelapa-muda-jeruk-nipis",
+    "judul": "Air Kelapa Muda Jeruk Nipis",
+    "kategori": "Minuman",
+    "waktu_menit": 5,
+    "porsi": 2,
+    "ikon": "🥥",
+    "tujuan": "Minuman segar alami sebagai pengganti minuman manis kemasan",
+    "bahan": [
+      "400 ml air kelapa muda",
+      "1 sdm perasan jeruk nipis",
+      "2 sdm daging kelapa muda, serut",
+      "4 lembar daun mint (opsional)",
+      "Es batu secukupnya"
+    ],
+    "langkah": [
+      "Campur air kelapa dan perasan jeruk nipis dalam gelas.",
+      "Tambahkan daging kelapa muda dan es batu.",
+      "Hias dengan daun mint dan sajikan."
+    ],
+    "catatan": "Air kelapa mengandung kalium dan gula alami, jadi minum secukupnya. Penderita penyakit ginjal atau diabetes sebaiknya berkonsultasi dengan dokter."
+  },
+  {
+    "slug": "kunyit-asam-rendah-gula",
+    "judul": "Kunyit Asam Rendah Gula",
+    "kategori": "Minuman",
+    "waktu_menit": 30,
+    "porsi": 4,
+    "ikon": "🥤",
+    "tujuan": "Minuman jamu tradisional dengan rasa asam segar dan pemanis secukupnya",
+    "bahan": [
+      "3 ruas kunyit, kupas dan memarkan",
+      "2 sdm asam jawa",
+      "1 liter air",
+      "1 lembar daun pandan",
+      "1 sdm gula aren atau secukupnya"
+    ],
+    "langkah": [
+      "Rebus kunyit, asam jawa, dan daun pandan bersama air hingga mendidih.",
+      "Kecilkan api dan masak sekitar 15 menit.",
+      "Tambahkan gula aren secukupnya dan aduk hingga larut.",
+      "Saring, lalu sajikan hangat atau dingin."
+    ],
+    "catatan": "Kunyit dapat menodai pakaian dan peralatan. Ibu hamil sebaiknya bertanya kepada dokter, dan berhati-hati bila sedang minum obat pengencer darah."
+  },
+  {
+    "slug": "teh-hijau-dingin-jeruk-nipis",
+    "judul": "Teh Hijau Dingin Jeruk Nipis",
+    "kategori": "Minuman",
+    "waktu_menit": 10,
+    "porsi": 2,
+    "ikon": "🍵",
+    "tujuan": "Minuman dingin tanpa gula dengan sedikit kafein",
+    "bahan": [
+      "2 kantong teh hijau",
+      "500 ml air panas",
+      "1 sdm perasan jeruk nipis",
+      "Beberapa irisan jeruk nipis",
+      "Es batu secukupnya"
+    ],
+    "langkah": [
+      "Seduh teh hijau dengan air panas selama sekitar 3 menit agar tidak terlalu pahit.",
+      "Angkat kantong teh dan biarkan hingga dingin.",
+      "Tambahkan perasan jeruk nipis, irisan jeruk, dan es batu.",
+      "Sajikan segera."
+    ],
+    "catatan": "Mengandung kafein. Batasi bagi ibu hamil dan yang sulit tidur atau mudah cemas, dan jangan minum terlalu malam."
+  }
+]

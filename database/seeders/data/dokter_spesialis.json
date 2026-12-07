@@ -1,0 +1,881 @@
+{
+  "bidang": [
+    {
+      "slug": "tht",
+      "nama": "Telinga, Hidung & Tenggorok (THT)",
+      "contoh": "Telinga berdenging, sinusitis, amandel, suara serak, hidung tersumbat"
+    },
+    {
+      "slug": "bedah-umum",
+      "nama": "Bedah Umum",
+      "contoh": "Benjolan, hernia, usus buntu, luka yang perlu tindakan"
+    },
+    {
+      "slug": "urologi",
+      "nama": "Saluran Kemih & Prostat (Urologi)",
+      "contoh": "Batu ginjal, sulit buang air kecil, gangguan prostat"
+    },
+    {
+      "slug": "radiologi",
+      "nama": "Radiologi (Rontgen, USG & CT Scan)",
+      "contoh": "Penjelasan hasil rontgen, USG, CT scan, dan MRI"
+    },
+    {
+      "slug": "anestesiologi",
+      "nama": "Anestesi & Nyeri (Anestesiologi)",
+      "contoh": "Persiapan bius sebelum operasi, nyeri kronis"
+    },
+    {
+      "slug": "gizi-klinik",
+      "nama": "Gizi Klinik",
+      "contoh": "Diet untuk penyakit tertentu, berat badan, gizi anak dan ibu hamil"
+    },
+    {
+      "slug": "rehabilitasi-medik",
+      "nama": "Rehabilitasi Medik (Fisioterapi)",
+      "contoh": "Pemulihan pascastroke, nyeri punggung, cedera, terapi gerak"
+    },
+    {
+      "slug": "bedah-saraf",
+      "nama": "Bedah Saraf",
+      "contoh": "Tumor otak, cedera kepala, saraf terjepit, hidrosefalus"
+    },
+    {
+      "slug": "bedah-plastik",
+      "nama": "Bedah Plastik & Estetik",
+      "contoh": "Bekas luka, luka bakar, bedah rekonstruksi, operasi estetik"
+    },
+    {
+      "slug": "bedah-anak",
+      "nama": "Bedah Anak",
+      "contoh": "Hernia pada anak, kelainan bawaan, usus buntu pada anak"
+    },
+    {
+      "slug": "bedah-toraks-vaskular",
+      "nama": "Bedah Toraks, Jantung & Vaskular",
+      "contoh": "Bedah jantung, varises, penyempitan pembuluh darah"
+    },
+    {
+      "slug": "kedokteran-olahraga",
+      "nama": "Kedokteran Olahraga",
+      "contoh": "Cedera olahraga, kebugaran, program latihan yang aman"
+    },
+    {
+      "slug": "kedokteran-okupasi",
+      "nama": "Kedokteran Okupasi (Kesehatan Kerja)",
+      "contoh": "Penyakit akibat kerja, pemeriksaan kesehatan karyawan"
+    },
+    {
+      "slug": "patologi-klinik",
+      "nama": "Patologi Klinik (Laboratorium)",
+      "contoh": "Penjelasan hasil tes darah dan pemeriksaan laboratorium"
+    },
+    {
+      "slug": "patologi-anatomi",
+      "nama": "Patologi Anatomi (Hasil Biopsi)",
+      "contoh": "Hasil biopsi, pemeriksaan jaringan, pap smear"
+    },
+    {
+      "slug": "radiasi-onkologi",
+      "nama": "Radioterapi (Radiasi Onkologi)",
+      "contoh": "Terapi radiasi untuk kanker, konsultasi sebelum radioterapi"
+    },
+    {
+      "slug": "endokrin",
+      "nama": "Hormon & Diabetes (Endokrinologi)",
+      "contoh": "Diabetes, gangguan tiroid, kelainan hormon, obesitas"
+    },
+    {
+      "slug": "gastroenterohepatologi",
+      "nama": "Pencernaan & Hati (Gastroenterohepatologi)",
+      "contoh": "Nyeri lambung kronis, hepatitis, penyakit liver, gangguan usus"
+    },
+    {
+      "slug": "nefrologi",
+      "nama": "Ginjal & Hipertensi (Nefrologi)",
+      "contoh": "Gagal ginjal, cuci darah, tekanan darah sulit terkontrol"
+    },
+    {
+      "slug": "reumatologi",
+      "nama": "Sendi & Autoimun (Reumatologi)",
+      "contoh": "Nyeri sendi, asam urat, lupus, radang sendi"
+    },
+    {
+      "slug": "geriatri",
+      "nama": "Kesehatan Lansia (Geriatri)",
+      "contoh": "Penyakit pada lansia, pikun, mudah jatuh, banyak obat"
+    },
+    {
+      "slug": "penyakit-tropik-infeksi",
+      "nama": "Penyakit Tropik & Infeksi",
+      "contoh": "DBD, tifus, malaria, HIV, infeksi berulang"
+    },
+    {
+      "slug": "alergi-imunologi",
+      "nama": "Alergi & Imunologi",
+      "contoh": "Alergi makanan, biduran, asma alergi, daya tahan tubuh"
+    },
+    {
+      "slug": "hematologi-onkologi",
+      "nama": "Darah & Kanker Darah (Hematologi-Onkologi)",
+      "contoh": "Anemia, kelainan darah, leukemia, limfoma"
+    },
+    {
+      "slug": "andrologi",
+      "nama": "Kesehatan Pria (Andrologi)",
+      "contoh": "Gangguan kesuburan pria, disfungsi ereksi, kesehatan reproduksi pria"
+    },
+    {
+      "slug": "gawat-darurat",
+      "nama": "Kegawatdaruratan (Emergensi)",
+      "contoh": "Penanganan awal cedera, keracunan, konsultasi setelah dari IGD"
+    },
+    {
+      "slug": "akupunktur-medik",
+      "nama": "Akupunktur Medik",
+      "contoh": "Nyeri kronis, migrain, gangguan otot dan saraf"
+    },
+    {
+      "slug": "ortodonti",
+      "nama": "Kawat Gigi (Ortodonti)",
+      "contoh": "Gigi berantakan, gigi tonggos, perawatan kawat gigi"
+    },
+    {
+      "slug": "bedah-mulut",
+      "nama": "Bedah Mulut & Rahang",
+      "contoh": "Cabut gigi bungsu, kista rahang, cedera rahang"
+    },
+    {
+      "slug": "kedokteran-nuklir",
+      "nama": "Kedokteran Nuklir",
+      "contoh": "Sidik tulang, tiroid, dan jantung; terapi yodium radioaktif"
+    }
+  ],
+  "dokter": [
+    {
+      "nama": "dr. Ratna Pramesti Wardhani, Sp.THT-KL",
+      "spesialis": "Spesialis THT-KL",
+      "jadwal": "Senin dan Rabu, 09.00–12.00",
+      "bidang": "tht",
+      "durasi_menit": 20,
+      "ikon": "stethoscope",
+      "email": "dokter.tht@sehatku.test",
+      "password": "8uCCyZbjnhjC",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Bagas Aditya Nugraha, Sp.B",
+      "spesialis": "Spesialis Bedah Umum",
+      "jadwal": "Selasa dan Kamis, 13.00–16.00",
+      "bidang": "bedah-umum",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.bedah-umum@sehatku.test",
+      "password": "2Tka4BU8AxeD",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Hendra Kusuma Wijaya, Sp.U",
+      "spesialis": "Spesialis Urologi",
+      "jadwal": "Senin, Rabu, dan Jumat, 14.00–17.00",
+      "bidang": "urologi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.urologi@sehatku.test",
+      "password": "SqcGjTB2Fb5B",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "14:00",
+          "jam_selesai": "17:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "14:00",
+          "jam_selesai": "17:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "14:00",
+          "jam_selesai": "17:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Melati Anggraini Sutanto, Sp.Rad",
+      "spesialis": "Spesialis Radiologi",
+      "jadwal": "Senin–Jumat, 08.00–11.00",
+      "bidang": "radiologi",
+      "durasi_menit": 20,
+      "ikon": "stethoscope",
+      "email": "dokter.radiologi@sehatku.test",
+      "password": "6AKghvvVjY75",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "08:00",
+          "jam_selesai": "11:00"
+        },
+        {
+          "hari": 2,
+          "jam_mulai": "08:00",
+          "jam_selesai": "11:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "08:00",
+          "jam_selesai": "11:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "08:00",
+          "jam_selesai": "11:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "08:00",
+          "jam_selesai": "11:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Fajar Ramadhan Lubis, Sp.An",
+      "spesialis": "Spesialis Anestesiologi",
+      "jadwal": "Rabu, 10.00–13.00; Sabtu, 09.00–12.00",
+      "bidang": "anestesiologi",
+      "durasi_menit": 20,
+      "ikon": "stethoscope",
+      "email": "dokter.anestesiologi@sehatku.test",
+      "password": "Awagtgyxm23G",
+      "jadwal_praktik": [
+        {
+          "hari": 3,
+          "jam_mulai": "10:00",
+          "jam_selesai": "13:00"
+        },
+        {
+          "hari": 6,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Citra Maharani Putri, Sp.GK",
+      "spesialis": "Spesialis Gizi Klinik",
+      "jadwal": "Selasa dan Kamis, 09.00–12.00",
+      "bidang": "gizi-klinik",
+      "durasi_menit": 45,
+      "ikon": "activity",
+      "email": "dokter.gizi-klinik@sehatku.test",
+      "password": "Kmgudb7p3hvx",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Yoga Prasetyo Hadi, Sp.KFR",
+      "spesialis": "Spesialis Rehabilitasi Medik",
+      "jadwal": "Senin, Rabu, dan Jumat, 09.00–12.00",
+      "bidang": "rehabilitasi-medik",
+      "durasi_menit": 45,
+      "ikon": "activity",
+      "email": "dokter.rehabilitasi-medik@sehatku.test",
+      "password": "F9Wa86pKvcDh",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Raden Surya Wicaksono, Sp.BS",
+      "spesialis": "Spesialis Bedah Saraf",
+      "jadwal": "Kamis, 13.00–16.00",
+      "bidang": "bedah-saraf",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.bedah-saraf@sehatku.test",
+      "password": "gh9XDsmmekHT",
+      "jadwal_praktik": [
+        {
+          "hari": 4,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Vania Kartika Dewi, Sp.BP-RE",
+      "spesialis": "Spesialis Bedah Plastik dan Estetik",
+      "jadwal": "Selasa dan Jumat, 15.00–18.00",
+      "bidang": "bedah-plastik",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.bedah-plastik@sehatku.test",
+      "password": "wWw9mDbkeqS8",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "15:00",
+          "jam_selesai": "18:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "15:00",
+          "jam_selesai": "18:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Dimas Arya Pratama, Sp.BA",
+      "spesialis": "Spesialis Bedah Anak",
+      "jadwal": "Senin dan Kamis, 10.00–13.00",
+      "bidang": "bedah-anak",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.bedah-anak@sehatku.test",
+      "password": "wf93KacWGHkP",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "10:00",
+          "jam_selesai": "13:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "10:00",
+          "jam_selesai": "13:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Andreas Setiabudi Halim, Sp.BTKV",
+      "spesialis": "Spesialis Bedah Jantung dan Pembuluh Darah",
+      "jadwal": "Rabu, 13.00–17.00",
+      "bidang": "bedah-toraks-vaskular",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.bedah-toraks-vaskular@sehatku.test",
+      "password": "eK7BCbqvw9TD",
+      "jadwal_praktik": [
+        {
+          "hari": 3,
+          "jam_mulai": "13:00",
+          "jam_selesai": "17:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Rizky Maulana Siregar, Sp.KO",
+      "spesialis": "Spesialis Kedokteran Olahraga",
+      "jadwal": "Selasa dan Kamis, 16.00–19.00; Sabtu, 09.00–12.00",
+      "bidang": "kedokteran-olahraga",
+      "durasi_menit": 30,
+      "ikon": "activity",
+      "email": "dokter.kedokteran-olahraga@sehatku.test",
+      "password": "UejtbzSbV6mr",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "16:00",
+          "jam_selesai": "19:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "16:00",
+          "jam_selesai": "19:00"
+        },
+        {
+          "hari": 6,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Sari Wulandari Hasibuan, Sp.Ok",
+      "spesialis": "Spesialis Kedokteran Okupasi",
+      "jadwal": "Senin–Jumat, 13.00–16.00",
+      "bidang": "kedokteran-okupasi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.kedokteran-okupasi@sehatku.test",
+      "password": "nyxuxyp8sVat",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 2,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Intan Permatasari Rahman, Sp.PK",
+      "spesialis": "Spesialis Patologi Klinik",
+      "jadwal": "Senin, Rabu, dan Jumat, 08.00–10.00",
+      "bidang": "patologi-klinik",
+      "durasi_menit": 20,
+      "ikon": "stethoscope",
+      "email": "dokter.patologi-klinik@sehatku.test",
+      "password": "vXQzBgDB2H4j",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "08:00",
+          "jam_selesai": "10:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "08:00",
+          "jam_selesai": "10:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "08:00",
+          "jam_selesai": "10:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Gunawan Tanujaya, Sp.PA",
+      "spesialis": "Spesialis Patologi Anatomi",
+      "jadwal": "Selasa dan Kamis, 10.00–12.00",
+      "bidang": "patologi-anatomi",
+      "durasi_menit": 20,
+      "ikon": "stethoscope",
+      "email": "dokter.patologi-anatomi@sehatku.test",
+      "password": "GG5jaW5xNRX2",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "10:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "10:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Laksmi Paramita Dewi, Sp.Onk.Rad",
+      "spesialis": "Spesialis Radioterapi (Radiasi Onkologi)",
+      "jadwal": "Senin dan Kamis, 13.00–16.00",
+      "bidang": "radiasi-onkologi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.radiasi-onkologi@sehatku.test",
+      "password": "cySrBmSypv8Z",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Maya Safitri Handayani, Sp.PD-KEMD",
+      "spesialis": "Spesialis Endokrin dan Diabetes",
+      "jadwal": "Selasa dan Jumat, 09.00–12.00",
+      "bidang": "endokrin",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.endokrin@sehatku.test",
+      "password": "ZJaniMARv9im",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Taufik Hidayat Nasution, Sp.PD-KGEH",
+      "spesialis": "Spesialis Pencernaan dan Hati",
+      "jadwal": "Senin dan Rabu, 13.00–16.00",
+      "bidang": "gastroenterohepatologi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.gastroenterohepatologi@sehatku.test",
+      "password": "9pZUSbydpWVW",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Kevin Alexander Tan, Sp.PD-KGH",
+      "spesialis": "Spesialis Ginjal dan Hipertensi",
+      "jadwal": "Selasa dan Kamis, 14.00–17.00",
+      "bidang": "nefrologi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.nefrologi@sehatku.test",
+      "password": "Qjj2rjYGjWFc",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "14:00",
+          "jam_selesai": "17:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "14:00",
+          "jam_selesai": "17:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Nadia Zahrani Putri, Sp.PD-KR",
+      "spesialis": "Spesialis Reumatologi",
+      "jadwal": "Rabu dan Jumat, 10.00–13.00",
+      "bidang": "reumatologi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.reumatologi@sehatku.test",
+      "password": "GdTVd2d2uCfF",
+      "jadwal_praktik": [
+        {
+          "hari": 3,
+          "jam_mulai": "10:00",
+          "jam_selesai": "13:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "10:00",
+          "jam_selesai": "13:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Bambang Sutrisno Adiwijaya, Sp.PD-KGer",
+      "spesialis": "Spesialis Geriatri (Kesehatan Lansia)",
+      "jadwal": "Senin dan Kamis, 08.00–11.00",
+      "bidang": "geriatri",
+      "durasi_menit": 45,
+      "ikon": "heart",
+      "email": "dokter.geriatri@sehatku.test",
+      "password": "NXzUt7JwWCj6",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "08:00",
+          "jam_selesai": "11:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "08:00",
+          "jam_selesai": "11:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Putu Ayu Ratnasari, Sp.PD-KPTI",
+      "spesialis": "Spesialis Penyakit Tropik dan Infeksi",
+      "jadwal": "Selasa dan Jumat, 13.00–16.00",
+      "bidang": "penyakit-tropik-infeksi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.penyakit-tropik-infeksi@sehatku.test",
+      "password": "cvZFfGf3kbxx",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Olivia Christina Gunadi, Sp.PD-KAI",
+      "spesialis": "Spesialis Alergi dan Imunologi",
+      "jadwal": "Senin, Rabu, dan Jumat, 15.00–18.00",
+      "bidang": "alergi-imunologi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.alergi-imunologi@sehatku.test",
+      "password": "2SWEsapQVi8B",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "15:00",
+          "jam_selesai": "18:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "15:00",
+          "jam_selesai": "18:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "15:00",
+          "jam_selesai": "18:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Ahmad Zulkifli Harahap, Sp.PD-KHOM",
+      "spesialis": "Spesialis Hematologi-Onkologi (Darah)",
+      "jadwal": "Kamis, 09.00–13.00",
+      "bidang": "hematologi-onkologi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.hematologi-onkologi@sehatku.test",
+      "password": "a7JwAbMV9nUB",
+      "jadwal_praktik": [
+        {
+          "hari": 4,
+          "jam_mulai": "09:00",
+          "jam_selesai": "13:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Wahyu Setyo Utomo, Sp.And",
+      "spesialis": "Spesialis Andrologi (Kesehatan Pria)",
+      "jadwal": "Selasa, 16.00–19.00; Sabtu, 10.00–13.00",
+      "bidang": "andrologi",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.andrologi@sehatku.test",
+      "password": "2By8vTGEWDZg",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "16:00",
+          "jam_selesai": "19:00"
+        },
+        {
+          "hari": 6,
+          "jam_mulai": "10:00",
+          "jam_selesai": "13:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Elisa Rahmawati Amelia, Sp.EM",
+      "spesialis": "Spesialis Emergensi (Gawat Darurat)",
+      "jadwal": "Senin–Jumat, 18.00–21.00",
+      "bidang": "gawat-darurat",
+      "durasi_menit": 20,
+      "ikon": "stethoscope",
+      "email": "dokter.gawat-darurat@sehatku.test",
+      "password": "xKnDuVvzt2Rq",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "18:00",
+          "jam_selesai": "21:00"
+        },
+        {
+          "hari": 2,
+          "jam_mulai": "18:00",
+          "jam_selesai": "21:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "18:00",
+          "jam_selesai": "21:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "18:00",
+          "jam_selesai": "21:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "18:00",
+          "jam_selesai": "21:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Lie Hartono Salim, Sp.Ak",
+      "spesialis": "Spesialis Akupunktur Medik",
+      "jadwal": "Selasa, Kamis, dan Sabtu, 09.00–12.00",
+      "bidang": "akupunktur-medik",
+      "durasi_menit": 45,
+      "ikon": "stethoscope",
+      "email": "dokter.akupunktur-medik@sehatku.test",
+      "password": "s9WRkpYD4cbV",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 4,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 6,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "drg. Anindya Larasati Kusumo, Sp.Ort",
+      "spesialis": "Spesialis Kawat Gigi (Ortodonti)",
+      "jadwal": "Senin, Rabu, dan Sabtu, 14.00–17.00",
+      "bidang": "ortodonti",
+      "durasi_menit": 30,
+      "ikon": "smile",
+      "email": "dokter.ortodonti@sehatku.test",
+      "password": "2JFVgMdNUrYa",
+      "jadwal_praktik": [
+        {
+          "hari": 1,
+          "jam_mulai": "14:00",
+          "jam_selesai": "17:00"
+        },
+        {
+          "hari": 3,
+          "jam_mulai": "14:00",
+          "jam_selesai": "17:00"
+        },
+        {
+          "hari": 6,
+          "jam_mulai": "14:00",
+          "jam_selesai": "17:00"
+        }
+      ]
+    },
+    {
+      "nama": "drg. Daniel Mahendra Simanjuntak, Sp.BM",
+      "spesialis": "Spesialis Bedah Mulut dan Rahang",
+      "jadwal": "Selasa dan Jumat, 09.00–12.00",
+      "bidang": "bedah-mulut",
+      "durasi_menit": 30,
+      "ikon": "smile",
+      "email": "dokter.bedah-mulut@sehatku.test",
+      "password": "p3cUVYJ5Jcsv",
+      "jadwal_praktik": [
+        {
+          "hari": 2,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "09:00",
+          "jam_selesai": "12:00"
+        }
+      ]
+    },
+    {
+      "nama": "dr. Fitriani Nur Azizah, Sp.KN",
+      "spesialis": "Spesialis Kedokteran Nuklir",
+      "jadwal": "Rabu dan Jumat, 13.00–16.00",
+      "bidang": "kedokteran-nuklir",
+      "durasi_menit": 30,
+      "ikon": "stethoscope",
+      "email": "dokter.kedokteran-nuklir@sehatku.test",
+      "password": "tpK97imL5kkb",
+      "jadwal_praktik": [
+        {
+          "hari": 3,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        },
+        {
+          "hari": 5,
+          "jam_mulai": "13:00",
+          "jam_selesai": "16:00"
+        }
+      ]
+    }
+  ]
+}

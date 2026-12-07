@@ -1,0 +1,7 @@
+{
+  "name": "sehatku",
+  "private": true,
+  "scripts": {
+    "dev": "php artisan serve"
+  }
+}

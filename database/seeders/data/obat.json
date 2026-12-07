@@ -1,0 +1,2016 @@
+{
+  "kategori": [
+    {
+      "slug": "batuk-pilek",
+      "nama": "Batuk, pilek & flu",
+      "ikon": "wind",
+      "urutan": 6
+    },
+    {
+      "slug": "pencernaan",
+      "nama": "Sembelit, mual & pencernaan",
+      "ikon": "activity",
+      "urutan": 7
+    },
+    {
+      "slug": "kulit",
+      "nama": "Obat kulit",
+      "ikon": "droplet",
+      "urutan": 8
+    },
+    {
+      "slug": "p3k",
+      "nama": "P3K & antiseptik",
+      "ikon": "shield",
+      "urutan": 9
+    },
+    {
+      "slug": "otot-sendi",
+      "nama": "Nyeri otot, sendi & asam urat",
+      "ikon": "activity",
+      "urutan": 10
+    },
+    {
+      "slug": "mata-telinga",
+      "nama": "Mata & telinga",
+      "ikon": "droplet",
+      "urutan": 11
+    },
+    {
+      "slug": "mulut-tenggorokan",
+      "nama": "Mulut, gigi & tenggorokan",
+      "ikon": "smile",
+      "urutan": 12
+    },
+    {
+      "slug": "pernapasan",
+      "nama": "Asma & pernapasan",
+      "ikon": "wind",
+      "urutan": 13
+    },
+    {
+      "slug": "herbal",
+      "nama": "Herbal & tradisional",
+      "ikon": "leaf",
+      "urutan": 14
+    },
+    {
+      "slug": "jantung",
+      "nama": "Jantung & tekanan darah",
+      "ikon": "heart",
+      "urutan": 15
+    },
+    {
+      "slug": "diabetes",
+      "nama": "Diabetes & kolesterol",
+      "ikon": "activity",
+      "urutan": 16
+    },
+    {
+      "slug": "antibiotik",
+      "nama": "Antibiotik & antiinfeksi",
+      "ikon": "shield",
+      "urutan": 17
+    }
+  ],
+  "obat": [
+    {
+      "slug": "asam-mefenamat",
+      "nama": "Asam Mefenamat",
+      "kategori": "demam",
+      "jenis": "Pereda nyeri golongan antiinflamasi nonsteroid",
+      "untuk": "Nyeri haid, sakit gigi, sakit kepala, serta nyeri otot atau sendi ringan hingga sedang.",
+      "cara_pakai": "Umumnya diberikan dengan resep dokter dan diminum sesudah makan agar lambung tidak perih. Ikuti aturan pada resep dan label obat.",
+      "perhatian": [
+        "Hindari bila memiliki riwayat maag, tukak lambung, atau gangguan ginjal tanpa anjuran dokter.",
+        "Tidak dianjurkan bagi ibu hamil, terutama pada trimester akhir, kecuali atas petunjuk dokter.",
+        "Jangan dikombinasikan dengan obat antiinflamasi lain seperti ibuprofen atau diklofenak."
+      ],
+      "kapan_ke_dokter": "Nyeri tidak membaik setelah beberapa hari, nyeri ulu hati hebat, muntah darah, atau BAB berwarna hitam."
+    },
+    {
+      "slug": "aspirin",
+      "nama": "Aspirin (Asetosal)",
+      "kategori": "demam",
+      "jenis": "Pereda nyeri, penurun demam, dan pencegah penggumpalan darah",
+      "untuk": "Sakit kepala, nyeri ringan, dan demam pada orang dewasa. Dosis rendah tertentu dipakai dokter untuk mencegah penggumpalan darah.",
+      "cara_pakai": "Diminum sesudah makan dengan segelas air. Pemakaian jangka panjang atau untuk jantung harus atas anjuran dokter.",
+      "perhatian": [
+        "Tidak boleh diberikan pada anak dan remaja yang demam karena berisiko menimbulkan sindrom Reye.",
+        "Dapat melukai lambung dan meningkatkan risiko perdarahan; hindari bila memiliki tukak lambung atau gangguan pembekuan darah.",
+        "Hati-hati pada penderita asma yang sensitif terhadap obat antiinflamasi."
+      ],
+      "kapan_ke_dokter": "BAB hitam, muntah seperti ampas kopi, mudah memar atau berdarah, atau sesak napas setelah minum obat."
+    },
+    {
+      "slug": "paracetamol-sirup-anak",
+      "nama": "Paracetamol Sirup/Drop untuk Anak",
+      "kategori": "demam",
+      "jenis": "Pereda demam dan nyeri khusus anak",
+      "untuk": "Demam dan nyeri ringan pada bayi dan anak, misalnya setelah imunisasi atau saat sakit tenggorokan.",
+      "cara_pakai": "Takaran ditentukan oleh berat badan dan usia anak. Gunakan sendok takar atau pipet bawaan kemasan, bukan sendok makan, dan baca label atau tanyakan kepada apoteker.",
+      "perhatian": [
+        "Pastikan konsentrasi sirup atau drop sesuai petunjuk, karena tiap produk bisa berbeda.",
+        "Jangan memberi paracetamol dari beberapa produk sekaligus, termasuk obat flu anak.",
+        "Beri jarak antarpemberian sesuai label dan jangan melebihi batas harian."
+      ],
+      "kapan_ke_dokter": "Bayi di bawah tiga bulan demam, demam lebih dari tiga hari, kejang, anak sangat lemas, atau tidak mau minum."
+    },
+    {
+      "slug": "plester-kompres-demam",
+      "nama": "Plester Kompres Demam",
+      "kategori": "demam",
+      "jenis": "Kompres gel pendingin",
+      "untuk": "Memberi rasa sejuk dan nyaman saat demam. Plester ini tidak mengobati penyebab demam.",
+      "cara_pakai": "Tempelkan pada dahi atau area yang dianjurkan sesuai petunjuk kemasan, dan ganti sesuai batas waktu pada label.",
+      "perhatian": [
+        "Tidak menggantikan obat penurun demam atau pemeriksaan dokter.",
+        "Jangan ditempel pada kulit yang luka atau iritasi.",
+        "Lepaskan bila kulit memerah, gatal, atau anak tampak tidak nyaman."
+      ],
+      "kapan_ke_dokter": "Demam tinggi tidak turun, berlangsung lebih dari tiga hari, atau disertai kejang, sesak, ruam, dan lemas."
+    },
+    {
+      "slug": "natrium-diklofenak",
+      "nama": "Natrium Diklofenak",
+      "kategori": "demam",
+      "jenis": "Pereda nyeri dan peradangan golongan antiinflamasi nonsteroid",
+      "untuk": "Nyeri sendi, nyeri otot, nyeri setelah cabut gigi atau cedera, dan peradangan.",
+      "cara_pakai": "Diminum sesudah makan sesuai resep dokter. Jangan melebihi dosis atau lama pemakaian yang ditentukan.",
+      "perhatian": [
+        "Dapat mengiritasi lambung; hindari bila memiliki tukak lambung.",
+        "Hati-hati pada penderita penyakit jantung, tekanan darah tinggi, atau gangguan ginjal.",
+        "Jangan digabung dengan obat antiinflamasi lain."
+      ],
+      "kapan_ke_dokter": "Nyeri ulu hati hebat, BAB hitam, kaki bengkak, atau nyeri tidak membaik."
+    },
+    {
+      "slug": "naproksen",
+      "nama": "Naproksen",
+      "kategori": "demam",
+      "jenis": "Pereda nyeri dan peradangan kerja lebih lama",
+      "untuk": "Nyeri sendi, nyeri otot, nyeri haid, dan peradangan ringan.",
+      "cara_pakai": "Diminum bersama atau sesudah makan sesuai resep atau label. Ikuti jeda antardosis yang tertulis.",
+      "perhatian": [
+        "Dapat mengiritasi lambung dan menimbulkan perdarahan saluran cerna.",
+        "Hati-hati pada penderita gangguan ginjal, jantung, atau tekanan darah tinggi.",
+        "Jangan dikombinasikan dengan obat antiinflamasi lain."
+      ],
+      "kapan_ke_dokter": "BAB hitam, muntah darah, nyeri ulu hati hebat, atau nyeri tidak mereda."
+    },
+    {
+      "slug": "simetikon",
+      "nama": "Simetikon",
+      "kategori": "maag",
+      "jenis": "Pengurai gas di saluran cerna",
+      "untuk": "Perut kembung, begah, dan rasa penuh akibat gas berlebih.",
+      "cara_pakai": "Dikunyah atau diminum sesuai bentuk sediaan, biasanya sesudah makan dan menjelang tidur. Ikuti aturan pada kemasan.",
+      "perhatian": [
+        "Hanya meredakan gas, tidak mengobati penyebab kembung.",
+        "Pada bayi, gunakan hanya sesuai anjuran dokter atau apoteker.",
+        "Kenali pemicu seperti makanan berlemak, minuman bersoda, atau makan terburu-buru."
+      ],
+      "kapan_ke_dokter": "Kembung disertai muntah terus-menerus, nyeri perut hebat, perut keras, BAB berdarah, atau berat badan turun."
+    },
+    {
+      "slug": "omeprazol",
+      "nama": "Omeprazol",
+      "kategori": "maag",
+      "jenis": "Penekan produksi asam lambung",
+      "untuk": "Maag, refluks asam lambung (GERD), dan tukak lambung.",
+      "cara_pakai": "Umumnya diminum sebelum makan, biasanya pagi hari, sesuai resep. Kapsul ditelan utuh dan tidak dikunyah.",
+      "perhatian": [
+        "Pemakaian jangka panjang tanpa pengawasan dokter tidak dianjurkan.",
+        "Dapat memengaruhi penyerapan beberapa obat; beri tahu dokter obat lain yang diminum.",
+        "Obat ini meredakan gejala, jadi tetap hindari pemicu seperti kopi dan makanan pedas."
+      ],
+      "kapan_ke_dokter": "Sulit menelan, muntah darah, BAB hitam, berat badan turun tanpa sebab, atau keluhan kambuh setelah obat habis."
+    },
+    {
+      "slug": "lansoprazol",
+      "nama": "Lansoprazol",
+      "kategori": "maag",
+      "jenis": "Penekan produksi asam lambung",
+      "untuk": "Maag, refluks asam lambung (GERD), dan tukak lambung atau usus dua belas jari.",
+      "cara_pakai": "Umumnya diminum sebelum makan sesuai resep. Kapsul ditelan utuh dengan air.",
+      "perhatian": [
+        "Pemakaian jangka panjang perlu pengawasan dokter.",
+        "Dapat memengaruhi penyerapan obat lain; sebutkan semua obat yang sedang diminum.",
+        "Dapat menimbulkan sakit kepala, diare, atau sembelit."
+      ],
+      "kapan_ke_dokter": "Muntah darah, BAB hitam, nyeri dada, sulit menelan, atau keluhan tidak membaik."
+    },
+    {
+      "slug": "esomeprazol",
+      "nama": "Esomeprazol",
+      "kategori": "maag",
+      "jenis": "Penekan produksi asam lambung",
+      "untuk": "Refluks asam lambung (GERD), tukak lambung, dan maag yang tidak membaik dengan obat ringan.",
+      "cara_pakai": "Diminum sebelum makan sesuai resep dokter. Tablet atau kapsul ditelan utuh.",
+      "perhatian": [
+        "Gunakan hanya selama waktu yang ditentukan dokter.",
+        "Pemakaian lama dapat memengaruhi kadar magnesium dan vitamin B12.",
+        "Beri tahu dokter bila memiliki penyakit hati."
+      ],
+      "kapan_ke_dokter": "Muntah darah, BAB hitam, berat badan turun, atau keluhan sering kambuh."
+    },
+    {
+      "slug": "pantoprazol",
+      "nama": "Pantoprazol",
+      "kategori": "maag",
+      "jenis": "Penekan produksi asam lambung",
+      "untuk": "Refluks asam lambung (GERD), tukak lambung, dan perlindungan lambung pada pemakai obat tertentu.",
+      "cara_pakai": "Diminum sebelum makan sesuai resep dokter. Tablet ditelan utuh dan tidak digerus.",
+      "perhatian": [
+        "Pemakaian jangka panjang memerlukan pemantauan dokter.",
+        "Dapat menimbulkan sakit kepala atau diare.",
+        "Beri tahu dokter obat lain yang diminum."
+      ],
+      "kapan_ke_dokter": "Muntah darah, BAB hitam, sulit menelan, atau keluhan tidak membaik."
+    },
+    {
+      "slug": "famotidin",
+      "nama": "Famotidin",
+      "kategori": "maag",
+      "jenis": "Pengurang asam lambung (penghambat reseptor H2)",
+      "untuk": "Maag, perih ulu hati, dan refluks asam ringan hingga sedang.",
+      "cara_pakai": "Diminum sesuai resep atau label, dapat sebelum makan atau menjelang tidur sesuai anjuran.",
+      "perhatian": [
+        "Dosis perlu disesuaikan pada gangguan ginjal.",
+        "Beri tahu dokter atau apoteker bila sedang minum obat lain.",
+        "Jangan dipakai terus-menerus tanpa pemeriksaan bila keluhan sering kambuh."
+      ],
+      "kapan_ke_dokter": "Keluhan berulang, BAB hitam, muntah darah, atau nyeri dada."
+    },
+    {
+      "slug": "sukralfat",
+      "nama": "Sukralfat",
+      "kategori": "maag",
+      "jenis": "Pelindung dinding lambung",
+      "untuk": "Tukak lambung, tukak usus dua belas jari, dan luka pada lapisan lambung.",
+      "cara_pakai": "Diminum saat perut kosong, biasanya sebelum makan, dan beri jeda dengan obat lain sesuai anjuran apoteker.",
+      "perhatian": [
+        "Dapat menghambat penyerapan obat lain, jadi atur jeda waktu minum.",
+        "Hati-hati pada penderita gangguan ginjal.",
+        "Dapat menimbulkan sembelit."
+      ],
+      "kapan_ke_dokter": "Nyeri ulu hati hebat, muntah darah, BAB hitam, atau keluhan tidak membaik."
+    },
+    {
+      "slug": "domperidon",
+      "nama": "Domperidon",
+      "kategori": "pencernaan",
+      "jenis": "Pereda mual dan perut cepat terasa penuh",
+      "untuk": "Mual, muntah, begah, dan rasa penuh setelah makan.",
+      "cara_pakai": "Diminum sebelum makan sesuai resep atau anjuran apoteker, hanya selama waktu yang ditentukan.",
+      "perhatian": [
+        "Dapat memengaruhi irama jantung; hati-hati pada penderita gangguan jantung atau yang minum obat tertentu.",
+        "Jangan dipakai lama tanpa pemeriksaan dokter.",
+        "Tanyakan kepada dokter bila sedang hamil atau menyusui."
+      ],
+      "kapan_ke_dokter": "Muntah terus-menerus, tanda dehidrasi, nyeri perut hebat, atau muntah darah."
+    },
+    {
+      "slug": "metoklopramid",
+      "nama": "Metoklopramid",
+      "kategori": "pencernaan",
+      "jenis": "Pereda mual dan muntah serta pendorong gerak lambung",
+      "untuk": "Mual, muntah, dan gangguan pengosongan lambung.",
+      "cara_pakai": "Diminum sebelum makan sesuai resep dokter dan hanya untuk jangka pendek.",
+      "perhatian": [
+        "Dapat menyebabkan kantuk, gelisah, atau gerakan tidak terkendali, terutama pada anak dan lansia.",
+        "Tidak dianjurkan untuk pemakaian jangka panjang.",
+        "Hindari mengemudi bila terasa mengantuk."
+      ],
+      "kapan_ke_dokter": "Muncul gerakan otot tidak terkendali, kaku, gelisah berat, atau muntah tidak berhenti."
+    },
+    {
+      "slug": "ondansetron",
+      "nama": "Ondansetron",
+      "kategori": "pencernaan",
+      "jenis": "Pencegah dan pereda mual muntah",
+      "untuk": "Mual dan muntah, misalnya akibat infeksi lambung, kemoterapi, atau setelah operasi.",
+      "cara_pakai": "Diminum atau dilarutkan di lidah sesuai bentuk sediaan dan resep dokter.",
+      "perhatian": [
+        "Dapat menyebabkan sembelit dan sakit kepala.",
+        "Hati-hati pada gangguan irama jantung atau bila minum obat yang memengaruhi irama jantung.",
+        "Beri tahu dokter bila sedang hamil."
+      ],
+      "kapan_ke_dokter": "Muntah tidak berhenti, tidak bisa minum, atau muncul tanda dehidrasi."
+    },
+    {
+      "slug": "hiosin-butilbromida",
+      "nama": "Hiosin Butilbromida",
+      "kategori": "pencernaan",
+      "jenis": "Pereda kram dan nyeri melilit pada perut",
+      "untuk": "Nyeri perut melilit akibat kejang otot saluran cerna, empedu, atau saluran kemih, serta kram saat haid.",
+      "cara_pakai": "Diminum sesuai aturan pada kemasan atau resep dokter.",
+      "perhatian": [
+        "Dapat membuat mulut kering, pusing, atau pandangan kabur.",
+        "Hindari pada glaukoma sudut sempit, pembesaran prostat dengan sulit buang air kecil, atau sumbatan usus.",
+        "Hati-hati saat mengemudi."
+      ],
+      "kapan_ke_dokter": "Nyeri perut hebat yang tidak mereda, perut keras, demam, muntah, atau BAB berdarah."
+    },
+    {
+      "slug": "bisakodil",
+      "nama": "Bisakodil",
+      "kategori": "pencernaan",
+      "jenis": "Pencahar perangsang (obat sembelit)",
+      "untuk": "Sembelit sesekali dan persiapan buang air besar sebelum tindakan tertentu.",
+      "cara_pakai": "Diminum atau dipakai sesuai petunjuk kemasan, umumnya untuk jangka pendek. Efek dapat muncul setelah beberapa jam.",
+      "perhatian": [
+        "Pemakaian terlalu sering membuat usus bergantung pada obat.",
+        "Perbanyak minum, serat, dan bergerak sebagai dasar mengatasi sembelit.",
+        "Jangan dipakai saat nyeri perut yang belum jelas penyebabnya."
+      ],
+      "kapan_ke_dokter": "Sembelit berkepanjangan, BAB berdarah, nyeri perut hebat, atau perubahan kebiasaan BAB yang menetap."
+    },
+    {
+      "slug": "laktulosa",
+      "nama": "Laktulosa",
+      "kategori": "pencernaan",
+      "jenis": "Pencahar pelunak tinja",
+      "untuk": "Sembelit, termasuk pada lansia atau setelah operasi.",
+      "cara_pakai": "Diminum sesuai petunjuk pada label atau resep. Efek biasanya muncul setelah satu hingga dua hari.",
+      "perhatian": [
+        "Dapat menimbulkan kembung dan buang angin di awal pemakaian.",
+        "Perbanyak minum air putih selama memakai obat ini.",
+        "Penderita diabetes perlu berkonsultasi dengan dokter."
+      ],
+      "kapan_ke_dokter": "Sembelit disertai muntah, perut membesar, nyeri hebat, atau BAB berdarah."
+    },
+    {
+      "slug": "gliserin-supositoria",
+      "nama": "Gliserin Supositoria",
+      "kategori": "pencernaan",
+      "jenis": "Obat sembelit yang dimasukkan lewat anus",
+      "untuk": "Sembelit yang memerlukan kerja cepat, termasuk pada bayi dan anak sesuai anjuran.",
+      "cara_pakai": "Dimasukkan lewat anus sesuai petunjuk kemasan. Cuci tangan sebelum dan sesudah memakainya.",
+      "perhatian": [
+        "Tidak untuk pemakaian rutin; gunakan hanya sesekali.",
+        "Hindari pada wasir berdarah atau luka di sekitar anus.",
+        "Untuk bayi dan anak, tanyakan dahulu kepada dokter atau apoteker."
+      ],
+      "kapan_ke_dokter": "Sembelit berulang, BAB berdarah, nyeri perut hebat, atau bayi sulit BAB disertai muntah."
+    },
+    {
+      "slug": "serat-psyllium",
+      "nama": "Serat Larut (Psyllium)",
+      "kategori": "pencernaan",
+      "jenis": "Suplemen serat pelancar BAB",
+      "untuk": "Membantu melancarkan BAB dan menambah asupan serat harian.",
+      "cara_pakai": "Dilarutkan dalam air sesuai petunjuk kemasan lalu segera diminum, dan perbanyak minum sepanjang hari.",
+      "perhatian": [
+        "Bila kurang minum, serat dapat memperberat sembelit atau menimbulkan sumbatan.",
+        "Beri jeda dengan obat lain karena dapat memengaruhi penyerapannya.",
+        "Dapat menimbulkan kembung di awal pemakaian."
+      ],
+      "kapan_ke_dokter": "Sulit menelan, nyeri perut hebat, BAB berdarah, atau sembelit tidak membaik."
+    },
+    {
+      "slug": "probiotik",
+      "nama": "Probiotik",
+      "kategori": "pencernaan",
+      "jenis": "Suplemen bakteri baik untuk pencernaan",
+      "untuk": "Membantu menjaga keseimbangan usus, misalnya saat diare atau setelah minum antibiotik.",
+      "cara_pakai": "Ikuti petunjuk pada kemasan. Sebagian produk perlu disimpan dingin atau dilarutkan dalam air yang tidak panas.",
+      "perhatian": [
+        "Manfaatnya berbeda pada tiap jenis dan produk.",
+        "Penderita dengan daya tahan tubuh sangat rendah sebaiknya bertanya kepada dokter lebih dulu.",
+        "Tidak menggantikan oralit pada diare."
+      ],
+      "kapan_ke_dokter": "Diare berdarah, demam tinggi, tanda dehidrasi, atau diare lebih dari dua hari."
+    },
+    {
+      "slug": "dimenhidrinat",
+      "nama": "Dimenhidrinat",
+      "kategori": "pencernaan",
+      "jenis": "Pencegah mual dan mabuk perjalanan",
+      "untuk": "Mual, pusing, dan muntah akibat mabuk perjalanan.",
+      "cara_pakai": "Diminum sebelum bepergian sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Dapat menyebabkan kantuk; jangan mengemudi setelah memakainya.",
+        "Hindari alkohol dan obat penenang lain.",
+        "Hati-hati pada glaukoma, pembesaran prostat, atau asma berat."
+      ],
+      "kapan_ke_dokter": "Pusing berputar hebat dan berulang, muntah terus-menerus, atau gangguan pendengaran."
+    },
+    {
+      "slug": "obat-wasir",
+      "nama": "Salep/Supositoria Wasir (Ambeien)",
+      "kategori": "pencernaan",
+      "jenis": "Pereda gejala wasir",
+      "untuk": "Meredakan nyeri, gatal, dan bengkak ringan akibat wasir.",
+      "cara_pakai": "Dioleskan atau dimasukkan sesuai petunjuk kemasan setelah area dibersihkan dan dikeringkan.",
+      "perhatian": [
+        "Hanya meredakan gejala; cegah sembelit dengan serat dan cukup minum.",
+        "Jangan dipakai terlalu lama tanpa pengawasan.",
+        "Beberapa produk mengandung steroid atau pembius lokal, jadi baca kandungannya."
+      ],
+      "kapan_ke_dokter": "Perdarahan banyak, nyeri hebat, benjolan tidak bisa masuk kembali, atau keluhan lebih dari seminggu."
+    },
+    {
+      "slug": "loperamid",
+      "nama": "Loperamid",
+      "kategori": "cairan",
+      "jenis": "Penghenti diare",
+      "untuk": "Diare akut pada orang dewasa tanpa demam tinggi dan tanpa darah dalam tinja.",
+      "cara_pakai": "Diminum sesuai petunjuk kemasan, dan dihentikan bila diare sudah berhenti.",
+      "perhatian": [
+        "Jangan dipakai bila diare berdarah atau disertai demam tinggi.",
+        "Tidak diberikan pada anak kecil tanpa anjuran dokter.",
+        "Tetap minum cairan atau oralit untuk mencegah dehidrasi."
+      ],
+      "kapan_ke_dokter": "Diare lebih dari dua hari, tinja berdarah, demam tinggi, atau tanda dehidrasi."
+    },
+    {
+      "slug": "attapulgit",
+      "nama": "Attapulgit",
+      "kategori": "cairan",
+      "jenis": "Penyerap racun dan pemadat tinja",
+      "untuk": "Diare ringan yang bukan akibat infeksi berat.",
+      "cara_pakai": "Diminum sesuai petunjuk kemasan, dengan jeda terhadap obat lain.",
+      "perhatian": [
+        "Dapat mengurangi penyerapan obat lain, jadi beri jeda waktu.",
+        "Tidak menggantikan oralit.",
+        "Untuk anak kecil, ikuti anjuran tenaga kesehatan."
+      ],
+      "kapan_ke_dokter": "Diare lebih dari dua hari, tinja berdarah, demam tinggi, atau tanda dehidrasi."
+    },
+    {
+      "slug": "zinc-anak",
+      "nama": "Zinc (Tablet Larut untuk Anak)",
+      "kategori": "cairan",
+      "jenis": "Pendamping oralit pada diare anak",
+      "untuk": "Membantu mempercepat pemulihan dan mengurangi risiko diare berulang pada anak.",
+      "cara_pakai": "Diberikan bersama oralit sesuai anjuran tenaga kesehatan dan dihabiskan sesuai lamanya yang dianjurkan. Tablet dilarutkan dalam sedikit air atau ASI.",
+      "perhatian": [
+        "Teruskan ASI dan makanan seperti biasa saat anak diare.",
+        "Dapat menimbulkan mual; beri setelah anak makan bila perlu.",
+        "Zinc tidak menggantikan oralit."
+      ],
+      "kapan_ke_dokter": "Anak tidak mau minum, tinja berdarah, muntah terus-menerus, atau tampak sangat lemas."
+    },
+    {
+      "slug": "cetirizin",
+      "nama": "Cetirizin",
+      "kategori": "alergi",
+      "jenis": "Antihistamin untuk alergi",
+      "untuk": "Bersin, hidung berair, mata gatal, dan biduran akibat alergi.",
+      "cara_pakai": "Diminum sesuai aturan pada kemasan, umumnya sekali sehari. Dapat menimbulkan kantuk pada sebagian orang.",
+      "perhatian": [
+        "Dapat menyebabkan kantuk; berhati-hati saat mengemudi.",
+        "Hindari alkohol selama memakai obat ini.",
+        "Takaran perlu disesuaikan pada gangguan ginjal."
+      ],
+      "kapan_ke_dokter": "Bengkak di wajah atau bibir dan sesak napas (segera ke fasilitas darurat), atau alergi tidak membaik."
+    },
+    {
+      "slug": "klorfeniramin",
+      "nama": "Klorfeniramin (CTM)",
+      "kategori": "alergi",
+      "jenis": "Antihistamin generasi pertama",
+      "untuk": "Alergi, gatal, bersin, dan pilek akibat alergi.",
+      "cara_pakai": "Diminum sesuai aturan pada kemasan. Sering menimbulkan kantuk, sehingga banyak dipakai menjelang malam.",
+      "perhatian": [
+        "Sering menyebabkan kantuk; jangan mengemudi atau mengoperasikan mesin.",
+        "Hindari pada glaukoma, pembesaran prostat, atau asma berat tanpa anjuran dokter.",
+        "Hati-hati pada lansia dan anak kecil."
+      ],
+      "kapan_ke_dokter": "Gatal disertai bengkak wajah atau sesak napas, atau keluhan tidak membaik."
+    },
+    {
+      "slug": "difenhidramin",
+      "nama": "Difenhidramin",
+      "kategori": "alergi",
+      "jenis": "Antihistamin yang menimbulkan kantuk",
+      "untuk": "Gatal akibat alergi, mual, dan mabuk perjalanan.",
+      "cara_pakai": "Diminum sesuai petunjuk kemasan atau resep dokter.",
+      "perhatian": [
+        "Menyebabkan kantuk kuat dan mulut kering.",
+        "Tidak dianjurkan bagi lansia dan anak kecil tanpa anjuran dokter.",
+        "Jangan digabung dengan alkohol atau obat penenang."
+      ],
+      "kapan_ke_dokter": "Reaksi alergi berat, sesak napas, atau gatal tidak membaik."
+    },
+    {
+      "slug": "desloratadin",
+      "nama": "Desloratadin",
+      "kategori": "alergi",
+      "jenis": "Antihistamin generasi baru",
+      "untuk": "Rinitis alergi (bersin, hidung gatal dan berair) dan biduran kronis.",
+      "cara_pakai": "Diminum sesuai aturan pada kemasan, umumnya sekali sehari dengan atau tanpa makanan.",
+      "perhatian": [
+        "Biasanya tidak terlalu menimbulkan kantuk, tetapi reaksi tiap orang berbeda.",
+        "Beri tahu dokter bila memiliki penyakit hati atau ginjal.",
+        "Tanyakan kepada dokter bila sedang hamil atau menyusui."
+      ],
+      "kapan_ke_dokter": "Bengkak di wajah atau sesak napas, atau gejala alergi tidak membaik."
+    },
+    {
+      "slug": "mometason-semprot-hidung",
+      "nama": "Mometason Semprot Hidung",
+      "kategori": "alergi",
+      "jenis": "Steroid semprot hidung untuk alergi",
+      "untuk": "Hidung tersumbat, bersin, dan gatal akibat rinitis alergi.",
+      "cara_pakai": "Disemprotkan ke hidung sesuai resep dan petunjuk. Efek penuh baru terasa setelah beberapa hari pemakaian teratur.",
+      "perhatian": [
+        "Bersihkan hidung terlebih dahulu dan ikuti cara semprot yang benar.",
+        "Dapat menimbulkan hidung kering atau mimisan ringan.",
+        "Jangan dipakai bila ada luka atau infeksi pada hidung tanpa anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Mimisan berulang, gejala tidak membaik setelah beberapa minggu, atau gangguan penglihatan."
+    },
+    {
+      "slug": "ambroksol",
+      "nama": "Ambroksol",
+      "kategori": "batuk-pilek",
+      "jenis": "Pengencer dahak",
+      "untuk": "Batuk berdahak kental yang sulit dikeluarkan.",
+      "cara_pakai": "Diminum sesudah makan sesuai petunjuk kemasan atau resep.",
+      "perhatian": [
+        "Perbanyak minum air putih agar dahak lebih mudah keluar.",
+        "Hati-hati pada penderita tukak lambung.",
+        "Tidak untuk batuk kering."
+      ],
+      "kapan_ke_dokter": "Batuk lebih dari dua minggu, dahak berdarah, sesak napas, atau demam tinggi."
+    },
+    {
+      "slug": "bromheksin",
+      "nama": "Bromheksin",
+      "kategori": "batuk-pilek",
+      "jenis": "Pengencer dahak",
+      "untuk": "Batuk berdahak kental pada bronkitis dan gangguan saluran napas lain.",
+      "cara_pakai": "Diminum sesudah makan sesuai petunjuk kemasan atau resep.",
+      "perhatian": [
+        "Dapat membuat lambung tidak nyaman; minum sesudah makan.",
+        "Hati-hati pada penderita tukak lambung.",
+        "Perbanyak minum air putih."
+      ],
+      "kapan_ke_dokter": "Batuk lebih dari dua minggu, dahak berdarah, sesak napas, atau demam tinggi."
+    },
+    {
+      "slug": "asetilsistein",
+      "nama": "Asetilsistein",
+      "kategori": "batuk-pilek",
+      "jenis": "Pengencer dahak",
+      "untuk": "Batuk berdahak kental, bronkitis, dan penyakit paru dengan dahak kental.",
+      "cara_pakai": "Dilarutkan dalam air bila berbentuk serbuk atau tablet larut, lalu diminum sesuai petunjuk.",
+      "perhatian": [
+        "Dapat menyebabkan mual atau diare ringan.",
+        "Hati-hati pada penderita asma karena kadang memicu sesak.",
+        "Untuk penyakit paru kronis, gunakan sesuai anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Sesak napas, dahak berdarah, atau batuk tidak membaik."
+    },
+    {
+      "slug": "guaifenesin",
+      "nama": "Guaifenesin (GG)",
+      "kategori": "batuk-pilek",
+      "jenis": "Pelega dahak (ekspektoran)",
+      "untuk": "Mempermudah pengeluaran dahak pada batuk berdahak.",
+      "cara_pakai": "Diminum sesuai petunjuk kemasan dengan banyak air putih.",
+      "perhatian": [
+        "Sering ada pada obat batuk kombinasi, jadi periksa kandungannya.",
+        "Tidak untuk batuk kronis akibat merokok atau asma tanpa anjuran dokter.",
+        "Untuk anak kecil, hanya sesuai anjuran tenaga kesehatan."
+      ],
+      "kapan_ke_dokter": "Batuk lebih dari dua minggu, sesak napas, batuk darah, atau demam tinggi."
+    },
+    {
+      "slug": "dekstrometorfan",
+      "nama": "Dekstrometorfan",
+      "kategori": "batuk-pilek",
+      "jenis": "Penekan batuk kering",
+      "untuk": "Batuk kering yang mengganggu tidur atau aktivitas.",
+      "cara_pakai": "Diminum sesuai petunjuk kemasan. Tidak dianjurkan untuk batuk berdahak.",
+      "perhatian": [
+        "Jangan dipakai untuk batuk berdahak karena dahak perlu dikeluarkan.",
+        "Dapat menyebabkan pusing atau kantuk.",
+        "Hindari bersama obat antidepresan tertentu tanpa anjuran dokter.",
+        "Tidak untuk anak kecil kecuali dianjurkan dokter."
+      ],
+      "kapan_ke_dokter": "Batuk lebih dari dua minggu, sesak napas, batuk darah, atau demam tinggi."
+    },
+    {
+      "slug": "obh",
+      "nama": "OBH (Obat Batuk Hitam)",
+      "kategori": "batuk-pilek",
+      "jenis": "Obat batuk kombinasi untuk batuk berdahak",
+      "untuk": "Batuk berdahak dan batuk akibat iritasi tenggorokan.",
+      "cara_pakai": "Diminum sesuai aturan pada kemasan, dikocok terlebih dahulu bila diperlukan.",
+      "perhatian": [
+        "Beberapa produk mengandung alkohol atau pemanis, jadi baca label.",
+        "Penderita diabetes perlu memperhatikan kandungan gula.",
+        "Tidak untuk bayi dan anak kecil tanpa anjuran tenaga kesehatan."
+      ],
+      "kapan_ke_dokter": "Batuk lebih dari dua minggu, sesak napas, demam tinggi, atau dahak berdarah."
+    },
+    {
+      "slug": "oksimetazolin-semprot-hidung",
+      "nama": "Oksimetazolin/Xilometazolin Semprot Hidung",
+      "kategori": "batuk-pilek",
+      "jenis": "Pelega hidung tersumbat",
+      "untuk": "Hidung tersumbat akibat pilek, flu, atau alergi.",
+      "cara_pakai": "Disemprotkan ke hidung sesuai petunjuk kemasan dan hanya untuk beberapa hari.",
+      "perhatian": [
+        "Pemakaian lebih dari beberapa hari dapat membuat hidung tersumbat makin parah (efek rebound).",
+        "Hati-hati pada penderita tekanan darah tinggi atau penyakit jantung.",
+        "Tidak untuk bayi tanpa anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Hidung tersumbat lebih dari seminggu, ingus kental kehijauan disertai demam, atau nyeri di wajah."
+    },
+    {
+      "slug": "nacl-semprot-hidung",
+      "nama": "Larutan Garam Hidung (NaCl)",
+      "kategori": "batuk-pilek",
+      "jenis": "Pembersih dan pelembap hidung",
+      "untuk": "Membersihkan hidung tersumbat atau kering akibat pilek, alergi, atau udara kering.",
+      "cara_pakai": "Diteteskan atau disemprotkan ke hidung sesuai petunjuk kemasan, lalu keluarkan lendir dengan lembut.",
+      "perhatian": [
+        "Aman dipakai berulang, termasuk pada bayi dan anak sesuai petunjuk.",
+        "Gunakan produk steril, atau air matang yang sudah dingin bila membuat sendiri.",
+        "Jaga kebersihan ujung botol."
+      ],
+      "kapan_ke_dokter": "Hidung tersumbat berkepanjangan, demam tinggi, atau bayi sulit menyusu karena hidung tersumbat."
+    },
+    {
+      "slug": "obat-flu-kombinasi",
+      "nama": "Obat Flu Kombinasi",
+      "kategori": "batuk-pilek",
+      "jenis": "Pereda gejala flu dari beberapa bahan",
+      "untuk": "Demam, sakit kepala, hidung tersumbat, dan bersin akibat flu atau pilek.",
+      "cara_pakai": "Pilih produk sesuai gejala yang dialami dan ikuti aturan pada kemasan.",
+      "perhatian": [
+        "Periksa kandungan paracetamol agar tidak minum dua obat yang sama.",
+        "Kombinasi tertentu dapat menimbulkan kantuk.",
+        "Hati-hati pada penderita tekanan darah tinggi, penyakit jantung, dan ibu hamil."
+      ],
+      "kapan_ke_dokter": "Demam lebih dari tiga hari, sesak napas, nyeri dada, atau gejala membaik lalu memburuk lagi."
+    },
+    {
+      "slug": "salbutamol",
+      "nama": "Salbutamol",
+      "kategori": "pernapasan",
+      "jenis": "Pelega napas kerja cepat",
+      "untuk": "Meredakan sesak napas dan mengi pada asma atau penyakit paru obstruktif.",
+      "cara_pakai": "Dipakai sebagai inhaler atau obat minum sesuai resep dokter. Pelajari teknik penggunaan inhaler yang benar.",
+      "perhatian": [
+        "Dapat menimbulkan jantung berdebar atau tangan gemetar.",
+        "Bila sering memerlukannya, asma mungkin belum terkontrol dan perlu penilaian dokter.",
+        "Bawa inhaler pelega saat bepergian."
+      ],
+      "kapan_ke_dokter": "Sesak tidak membaik setelah memakai obat, bibir membiru, sulit berbicara, atau butuh obat lebih sering dari biasanya."
+    },
+    {
+      "slug": "budesonid-inhalasi",
+      "nama": "Budesonid (Inhalasi)",
+      "kategori": "pernapasan",
+      "jenis": "Steroid hirup pencegah kekambuhan asma",
+      "untuk": "Mengendalikan peradangan saluran napas pada asma agar jarang kambuh.",
+      "cara_pakai": "Dipakai rutin sesuai resep dokter, bukan hanya saat sesak. Berkumur dengan air setelah memakainya.",
+      "perhatian": [
+        "Berkumur setelah pemakaian untuk mencegah sariawan jamur di mulut.",
+        "Jangan berhenti sendiri walau gejala sudah hilang.",
+        "Bukan obat pelega sesak mendadak."
+      ],
+      "kapan_ke_dokter": "Sesak sering kambuh, suara serak berkepanjangan, atau bercak putih di mulut."
+    },
+    {
+      "slug": "montelukast",
+      "nama": "Montelukast",
+      "kategori": "pernapasan",
+      "jenis": "Pengendali asma dan alergi napas",
+      "untuk": "Membantu mencegah gejala asma dan rinitis alergi.",
+      "cara_pakai": "Diminum sesuai resep dokter, umumnya sekali sehari pada waktu yang sama.",
+      "perhatian": [
+        "Pantau perubahan suasana hati atau perilaku seperti gelisah, mimpi buruk, atau murung, dan segera laporkan ke dokter.",
+        "Bukan obat pelega sesak mendadak.",
+        "Tetap bawa obat pelega sesuai anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Perubahan perilaku atau suasana hati, sesak berulang, atau asma sulit terkontrol."
+    },
+    {
+      "slug": "teofilin",
+      "nama": "Teofilin",
+      "kategori": "pernapasan",
+      "jenis": "Pelega napas",
+      "untuk": "Membantu meredakan sesak pada asma dan penyakit paru obstruktif kronik.",
+      "cara_pakai": "Diminum sesuai resep dokter pada jam yang sama setiap hari. Tablet lepas lambat tidak boleh digerus.",
+      "perhatian": [
+        "Kadar obat dalam darah perlu dijaga, jadi jangan mengubah dosis sendiri.",
+        "Rokok, kafein berlebih, dan beberapa obat memengaruhi kadar obat.",
+        "Dapat menyebabkan mual, jantung berdebar, atau sulit tidur."
+      ],
+      "kapan_ke_dokter": "Jantung berdebar kencang, muntah berulang, gelisah hebat, atau kejang."
+    },
+    {
+      "slug": "hidrokortison-krim",
+      "nama": "Hidrokortison Krim",
+      "kategori": "kulit",
+      "jenis": "Steroid ringan untuk radang kulit",
+      "untuk": "Gatal dan radang kulit ringan seperti eksim, dermatitis, atau gigitan serangga.",
+      "cara_pakai": "Dioleskan tipis pada area yang sakit sesuai petunjuk, hanya dalam waktu singkat.",
+      "perhatian": [
+        "Jangan dipakai pada luka terbuka atau kulit yang terinfeksi, termasuk infeksi jamur.",
+        "Hindari wajah dan area lipatan tanpa anjuran dokter.",
+        "Pemakaian lama dapat menipiskan kulit."
+      ],
+      "kapan_ke_dokter": "Ruam melebar, bernanah, tidak membaik setelah beberapa hari, atau terjadi pada bayi."
+    },
+    {
+      "slug": "betametason-krim",
+      "nama": "Betametason Krim",
+      "kategori": "kulit",
+      "jenis": "Steroid kuat untuk radang kulit",
+      "untuk": "Radang kulit yang lebih berat seperti eksim atau dermatitis yang tidak membaik dengan steroid ringan.",
+      "cara_pakai": "Dioleskan tipis hanya pada area yang sakit sesuai resep dokter, dalam jangka pendek.",
+      "perhatian": [
+        "Jangan dipakai pada wajah, lipatan, atau anak kecil kecuali atas anjuran dokter.",
+        "Jangan dipakai pada infeksi jamur, bakteri, atau virus.",
+        "Pemakaian lama dapat menipiskan kulit dan menimbulkan guratan."
+      ],
+      "kapan_ke_dokter": "Kulit makin merah atau bernanah, ruam menyebar, atau keluhan kambuh setiap obat dihentikan."
+    },
+    {
+      "slug": "ketokonazol-krim-sampo",
+      "nama": "Ketokonazol (Krim/Sampo)",
+      "kategori": "kulit",
+      "jenis": "Antijamur untuk kulit dan kulit kepala",
+      "untuk": "Panu, kurap, ketombe, dan dermatitis akibat jamur.",
+      "cara_pakai": "Krim dioleskan tipis pada area terdampak. Sampo dipakai pada kulit kepala lalu dibilas sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Teruskan pemakaian sesuai lama yang dianjurkan walau gejala sudah mereda.",
+        "Hindari kontak dengan mata.",
+        "Jaga kulit tetap kering dan bersih, dan jangan berbagi handuk."
+      ],
+      "kapan_ke_dokter": "Tidak membaik setelah beberapa minggu, menyebar luas, atau mengenai kuku dan kulit kepala secara berat."
+    },
+    {
+      "slug": "klotrimazol-krim",
+      "nama": "Klotrimazol Krim",
+      "kategori": "kulit",
+      "jenis": "Antijamur oles",
+      "untuk": "Kutu air, kurap, panu, dan jamur kulit lain.",
+      "cara_pakai": "Dioleskan tipis pada area yang sakit dan sekitarnya sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Teruskan pemakaian sesuai lama yang dianjurkan walau gejala sudah hilang.",
+        "Keringkan kulit dengan baik sebelum mengoleskan.",
+        "Hentikan bila timbul iritasi."
+      ],
+      "kapan_ke_dokter": "Tidak membaik setelah beberapa minggu, ruam bernanah, atau menyebar luas."
+    },
+    {
+      "slug": "terbinafin-krim",
+      "nama": "Terbinafin Krim",
+      "kategori": "kulit",
+      "jenis": "Antijamur oles",
+      "untuk": "Kutu air, kurap, dan infeksi jamur kulit.",
+      "cara_pakai": "Dioleskan tipis pada area yang sakit sesuai petunjuk kemasan dan lamanya yang dianjurkan.",
+      "perhatian": [
+        "Jangan dioleskan pada mata, mulut, atau luka terbuka.",
+        "Jaga area tetap bersih dan kering.",
+        "Pakai sesuai lama yang dianjurkan agar jamur tidak kambuh."
+      ],
+      "kapan_ke_dokter": "Tidak membaik setelah beberapa minggu, atau infeksi mengenai kuku atau kulit kepala."
+    },
+    {
+      "slug": "benzoil-peroksida",
+      "nama": "Benzoil Peroksida",
+      "kategori": "kulit",
+      "jenis": "Obat jerawat oles",
+      "untuk": "Jerawat ringan hingga sedang, terutama jerawat yang meradang.",
+      "cara_pakai": "Dioleskan tipis pada area berjerawat sesuai petunjuk. Mulai dengan pemakaian jarang, lalu tingkatkan bertahap.",
+      "perhatian": [
+        "Dapat menimbulkan kulit kering, perih, dan mengelupas.",
+        "Dapat memutihkan kain, handuk, dan sarung bantal.",
+        "Gunakan tabir surya pada siang hari."
+      ],
+      "kapan_ke_dokter": "Jerawat berat, bernanah, meninggalkan bekas dalam, atau tidak membaik setelah beberapa minggu."
+    },
+    {
+      "slug": "klindamisin-gel",
+      "nama": "Klindamisin Gel",
+      "kategori": "kulit",
+      "jenis": "Antibiotik oles untuk jerawat",
+      "untuk": "Jerawat yang meradang.",
+      "cara_pakai": "Dioleskan tipis sesuai resep dokter. Sering dikombinasikan dengan obat jerawat lain.",
+      "perhatian": [
+        "Jangan dipakai tunggal terlalu lama karena kuman dapat menjadi kebal.",
+        "Hindari mata, mulut, dan area luka.",
+        "Hentikan dan hubungi dokter bila muncul diare hebat."
+      ],
+      "kapan_ke_dokter": "Jerawat meluas, nyeri, atau tidak membaik setelah beberapa minggu."
+    },
+    {
+      "slug": "mupirocin-salep",
+      "nama": "Mupirocin Salep",
+      "kategori": "kulit",
+      "jenis": "Antibiotik salep untuk infeksi kulit",
+      "untuk": "Infeksi kulit bakteri setempat seperti impetigo atau luka kecil yang terinfeksi.",
+      "cara_pakai": "Dioleskan tipis pada area terinfeksi sesuai resep dokter dan lamanya yang ditentukan.",
+      "perhatian": [
+        "Gunakan hanya selama waktu yang dianjurkan.",
+        "Jangan dipakai di dekat mata atau di dalam hidung tanpa anjuran dokter.",
+        "Cuci tangan sebelum dan sesudah memakai."
+      ],
+      "kapan_ke_dokter": "Infeksi meluas, demam, nanah bertambah, atau tidak membaik setelah beberapa hari."
+    },
+    {
+      "slug": "salep-2-4",
+      "nama": "Salep 2-4",
+      "kategori": "kulit",
+      "jenis": "Salep belerang dan asam salisilat",
+      "untuk": "Kudis ringan dan jamur kulit seperti kurap atau panu.",
+      "cara_pakai": "Dioleskan tipis pada area yang sakit sesuai petunjuk kemasan atau anjuran apoteker.",
+      "perhatian": [
+        "Dapat menimbulkan perih dan kulit kering.",
+        "Baunya menyengat dan dapat menodai pakaian.",
+        "Hindari kontak dengan mata dan luka terbuka."
+      ],
+      "kapan_ke_dokter": "Tidak membaik setelah beberapa hari, ruam menyebar, atau anggota keluarga ikut gatal (kemungkinan kudis)."
+    },
+    {
+      "slug": "permetrin-krim",
+      "nama": "Permetrin Krim",
+      "kategori": "kulit",
+      "jenis": "Obat kudis dan kutu",
+      "untuk": "Kudis (skabies) dan kutu rambut.",
+      "cara_pakai": "Dioleskan ke seluruh kulit atau rambut sesuai petunjuk, lalu dibilas setelah waktu yang ditentukan. Obati seluruh anggota rumah yang tinggal serumah secara bersamaan.",
+      "perhatian": [
+        "Cuci pakaian, sprei, dan handuk dengan air panas.",
+        "Gatal dapat bertahan beberapa minggu setelah pengobatan.",
+        "Pada bayi dan ibu hamil, gunakan hanya atas anjuran tenaga kesehatan."
+      ],
+      "kapan_ke_dokter": "Gatal tidak membaik, ruam bernanah, atau terjadi pada bayi dan ibu hamil."
+    },
+    {
+      "slug": "losion-kalamin",
+      "nama": "Losion Kalamin",
+      "kategori": "kulit",
+      "jenis": "Pereda gatal dan pengering kulit",
+      "untuk": "Gatal akibat gigitan serangga, biduran, atau cacar air.",
+      "cara_pakai": "Dikocok lalu dioleskan tipis pada kulit yang gatal sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Jangan dipakai pada luka terbuka atau kulit yang pecah.",
+        "Hindari area mata.",
+        "Hentikan bila timbul iritasi."
+      ],
+      "kapan_ke_dokter": "Gatal hebat, ruam bernanah, demam, atau tidak membaik setelah beberapa hari."
+    },
+    {
+      "slug": "pelembap-emolien",
+      "nama": "Pelembap Kulit (Emolien)",
+      "kategori": "kulit",
+      "jenis": "Pelembap untuk kulit kering",
+      "untuk": "Kulit kering, gatal ringan, dan pendamping perawatan eksim.",
+      "cara_pakai": "Dioleskan tipis dan rutin, terutama sesudah mandi saat kulit masih lembap.",
+      "perhatian": [
+        "Pilih produk tanpa pewangi bila kulit sensitif.",
+        "Tidak menggantikan obat eksim yang diresepkan dokter.",
+        "Coba pada area kecil terlebih dahulu."
+      ],
+      "kapan_ke_dokter": "Kulit pecah, bernanah, atau gatal hebat yang mengganggu tidur."
+    },
+    {
+      "slug": "tabir-surya",
+      "nama": "Tabir Surya",
+      "kategori": "kulit",
+      "jenis": "Pelindung kulit dari sinar ultraviolet",
+      "untuk": "Melindungi kulit dari sengatan matahari dan mengurangi risiko kerusakan kulit.",
+      "cara_pakai": "Dioleskan merata pada kulit yang terbuka sebelum keluar rumah dan diulang sesuai petunjuk kemasan, terutama setelah berkeringat atau berenang.",
+      "perhatian": [
+        "Pilih produk berspektrum luas.",
+        "Pada bayi di bawah enam bulan, hindari paparan matahari langsung dan tanyakan kepada dokter.",
+        "Tetap gunakan pelindung lain seperti topi dan pakaian."
+      ],
+      "kapan_ke_dokter": "Tahi lalat berubah bentuk atau warna, luka tidak sembuh, atau kulit terbakar parah dengan lepuh."
+    },
+    {
+      "slug": "povidon-iodin",
+      "nama": "Povidon Iodin",
+      "kategori": "p3k",
+      "jenis": "Antiseptik luka",
+      "untuk": "Membersihkan luka kecil dan lecet, serta area kulit sebelum tindakan kecil seperti suntik.",
+      "cara_pakai": "Bersihkan luka dengan air mengalir dan sabun lebih dulu, lalu oleskan atau teteskan tipis pada sekitar luka.",
+      "perhatian": [
+        "Jangan dipakai pada penderita alergi iodium.",
+        "Hati-hati pada penderita gangguan tiroid, ibu hamil, atau ibu menyusui.",
+        "Tidak untuk luka bakar luas atau luka dalam tanpa anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Luka dalam, kotor, tidak berhenti berdarah, atau muncul tanda infeksi seperti nanah, bengkak, dan demam."
+    },
+    {
+      "slug": "alkohol-70",
+      "nama": "Alkohol 70%",
+      "kategori": "p3k",
+      "jenis": "Antiseptik untuk kulit utuh dan alat",
+      "untuk": "Membersihkan kulit utuh sebelum suntik atau pengambilan darah, dan membersihkan alat seperti termometer.",
+      "cara_pakai": "Dioleskan pada kulit yang tidak terluka dengan kapas bersih, lalu dibiarkan mengering.",
+      "perhatian": [
+        "Jangan dioleskan pada luka terbuka karena perih dan dapat merusak jaringan.",
+        "Mudah terbakar; jauhkan dari api dan panas.",
+        "Simpan jauh dari jangkauan anak."
+      ],
+      "kapan_ke_dokter": "Tertelan atau terkena mata (bilas dan segera cari pertolongan), atau muncul iritasi kulit."
+    },
+    {
+      "slug": "klorheksidin",
+      "nama": "Klorheksidin",
+      "kategori": "p3k",
+      "jenis": "Antiseptik pembersih kulit dan luka kecil",
+      "untuk": "Membersihkan kulit dan luka kecil agar tidak terinfeksi.",
+      "cara_pakai": "Digunakan sesuai petunjuk kemasan, lalu dibilas bila dianjurkan pada label.",
+      "perhatian": [
+        "Jangan sampai masuk ke mata atau telinga.",
+        "Hentikan bila muncul ruam atau gatal.",
+        "Gunakan produk yang sesuai peruntukannya (kulit atau mulut)."
+      ],
+      "kapan_ke_dokter": "Luka tidak membaik, muncul nanah, atau kulit merah dan bengkak makin meluas."
+    },
+    {
+      "slug": "nacl-pembersih-luka",
+      "nama": "Cairan NaCl 0,9% (Pembersih Luka)",
+      "kategori": "p3k",
+      "jenis": "Larutan garam steril",
+      "untuk": "Membilas luka kecil dan kotoran agar luka bersih sebelum ditutup.",
+      "cara_pakai": "Bilas luka dengan cairan hingga bersih dari kotoran, lalu tutup dengan kasa atau plester bersih.",
+      "perhatian": [
+        "Gunakan cairan steril yang baru dibuka; jangan memakai cairan yang sudah lama dibuka.",
+        "Lebih lembut pada luka, tetapi tidak membunuh kuman sekuat antiseptik.",
+        "Ganti balutan setiap hari atau bila basah."
+      ],
+      "kapan_ke_dokter": "Luka dalam, lebar, atau kotor; ada tanda infeksi; atau mungkin perlu dijahit atau disuntik tetanus."
+    },
+    {
+      "slug": "ketoprofen-gel",
+      "nama": "Ketoprofen Gel",
+      "kategori": "otot-sendi",
+      "jenis": "Antiinflamasi oles",
+      "untuk": "Nyeri otot, keseleo ringan, dan nyeri sendi setempat.",
+      "cara_pakai": "Dioleskan tipis pada area nyeri sesuai petunjuk kemasan, lalu cuci tangan.",
+      "perhatian": [
+        "Jangan dipakai pada luka terbuka atau kulit iritasi.",
+        "Hindari paparan sinar matahari langsung pada area yang diolesi.",
+        "Tidak dianjurkan bagi ibu hamil tanpa anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Bengkak besar, memar luas, sendi tidak bisa digerakkan, atau nyeri tidak membaik setelah beberapa hari."
+    },
+    {
+      "slug": "diklofenak-gel",
+      "nama": "Diklofenak Gel",
+      "kategori": "otot-sendi",
+      "jenis": "Antiinflamasi oles",
+      "untuk": "Nyeri otot, nyeri sendi, dan keseleo ringan.",
+      "cara_pakai": "Dioleskan tipis pada area nyeri sesuai petunjuk kemasan, lalu cuci tangan.",
+      "perhatian": [
+        "Jangan dipakai pada luka terbuka atau kulit iritasi.",
+        "Jangan ditutup rapat dengan perban kedap udara.",
+        "Hati-hati pada penderita alergi obat antiinflamasi."
+      ],
+      "kapan_ke_dokter": "Nyeri makin parah, bengkak, kemerahan, atau tidak membaik setelah beberapa hari."
+    },
+    {
+      "slug": "balsam-pereda-nyeri-otot",
+      "nama": "Balsam/Krim Pijat Pereda Nyeri Otot",
+      "kategori": "otot-sendi",
+      "jenis": "Pereda nyeri oles yang menghangatkan",
+      "untuk": "Pegal, nyeri otot ringan, dan kaku akibat kelelahan.",
+      "cara_pakai": "Dioleskan tipis pada otot yang pegal dengan pijatan lembut, sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Jangan dipakai pada luka, mata, atau area sensitif.",
+        "Hindari menutup area dengan perban ketat atau bantal pemanas.",
+        "Cuci tangan setelah memakainya."
+      ],
+      "kapan_ke_dokter": "Nyeri menetap, bengkak, atau kulit melepuh."
+    },
+    {
+      "slug": "plester-koyo",
+      "nama": "Plester Koyo",
+      "kategori": "otot-sendi",
+      "jenis": "Plester pereda nyeri",
+      "untuk": "Nyeri otot, pegal, dan kaku pada punggung atau bahu.",
+      "cara_pakai": "Ditempel pada kulit utuh yang kering sesuai petunjuk, dan dilepas sesuai batas waktu pada kemasan.",
+      "perhatian": [
+        "Jangan menempel lebih lama dari yang dianjurkan.",
+        "Jangan dipakai pada luka atau kulit iritasi.",
+        "Lepaskan bila kulit merah, gatal, atau melepuh."
+      ],
+      "kapan_ke_dokter": "Nyeri tidak membaik, kulit melepuh, atau nyeri punggung disertai kelemahan tungkai."
+    },
+    {
+      "slug": "meloksikam",
+      "nama": "Meloksikam",
+      "kategori": "otot-sendi",
+      "jenis": "Pereda nyeri dan radang sendi",
+      "untuk": "Nyeri dan kaku akibat radang sendi seperti osteoartritis.",
+      "cara_pakai": "Diminum sesudah makan sesuai resep, biasanya sekali sehari.",
+      "perhatian": [
+        "Hati-hati pada penderita maag, gangguan ginjal, atau penyakit jantung.",
+        "Jangan digabung dengan obat antiinflamasi lain.",
+        "Dapat meningkatkan risiko perdarahan lambung."
+      ],
+      "kapan_ke_dokter": "BAB hitam, nyeri ulu hati hebat, kaki bengkak, atau nyeri tidak terkendali."
+    },
+    {
+      "slug": "kolkisin",
+      "nama": "Kolkisin",
+      "kategori": "otot-sendi",
+      "jenis": "Obat serangan asam urat",
+      "untuk": "Meredakan nyeri sendi mendadak akibat asam urat (gout).",
+      "cara_pakai": "Diminum sesuai resep dokter. Jangan menambah dosis sendiri bila nyeri belum hilang.",
+      "perhatian": [
+        "Kelebihan dosis berbahaya dan dapat menyebabkan diare hebat serta muntah.",
+        "Hati-hati pada penderita gangguan ginjal atau hati.",
+        "Beberapa obat, seperti klaritromisin, dapat meningkatkan risiko efek samping."
+      ],
+      "kapan_ke_dokter": "Diare hebat, muntah, otot lemas, atau nyeri sendi tidak membaik."
+    },
+    {
+      "slug": "alopurinol",
+      "nama": "Alopurinol",
+      "kategori": "otot-sendi",
+      "jenis": "Penurun kadar asam urat",
+      "untuk": "Mencegah serangan asam urat berulang dan batu asam urat.",
+      "cara_pakai": "Diminum sesudah makan sesuai resep, secara rutin dan jangka panjang. Bukan untuk meredakan nyeri akut.",
+      "perhatian": [
+        "Mulai dan atur dosis hanya atas petunjuk dokter karena serangan dapat muncul di awal.",
+        "Hentikan dan segera ke dokter bila muncul ruam kulit.",
+        "Perbanyak minum dan batasi makanan tinggi purin."
+      ],
+      "kapan_ke_dokter": "Ruam, demam, bibir atau mata bengkak, atau serangan nyeri sendi tetap sering."
+    },
+    {
+      "slug": "glukosamin",
+      "nama": "Glukosamin",
+      "kategori": "otot-sendi",
+      "jenis": "Suplemen untuk kesehatan sendi",
+      "untuk": "Pelengkap untuk membantu kenyamanan sendi pada osteoartritis ringan.",
+      "cara_pakai": "Diminum sesuai petunjuk kemasan, biasanya bersama makanan.",
+      "perhatian": [
+        "Manfaatnya berbeda pada tiap orang.",
+        "Hati-hati pada alergi kerang dan pada penderita diabetes.",
+        "Beri tahu dokter bila memakai obat pengencer darah."
+      ],
+      "kapan_ke_dokter": "Nyeri sendi berat, sendi bengkak dan merah, atau gerak makin terbatas."
+    },
+    {
+      "slug": "eperison",
+      "nama": "Eperison",
+      "kategori": "otot-sendi",
+      "jenis": "Pelemas otot",
+      "untuk": "Kaku otot dan nyeri leher, bahu, atau punggung bawah akibat ketegangan otot.",
+      "cara_pakai": "Diminum sesudah makan sesuai resep dokter.",
+      "perhatian": [
+        "Dapat menyebabkan kantuk atau pusing; hindari mengemudi bila terasa.",
+        "Beri tahu dokter bila memiliki penyakit hati.",
+        "Tidak menggantikan peregangan dan istirahat yang cukup."
+      ],
+      "kapan_ke_dokter": "Kelemahan anggota gerak, kesemutan menetap, atau nyeri menjalar disertai gangguan BAB atau BAK."
+    },
+    {
+      "slug": "air-mata-buatan",
+      "nama": "Tetes Mata Pelembap (Air Mata Buatan)",
+      "kategori": "mata-telinga",
+      "jenis": "Pelumas mata",
+      "untuk": "Mata kering, perih, atau lelah akibat layar, AC, atau debu.",
+      "cara_pakai": "Diteteskan ke mata sesuai petunjuk kemasan. Jangan menyentuhkan ujung botol ke mata.",
+      "perhatian": [
+        "Lepas lensa kontak kecuali produk dinyatakan aman untuk lensa kontak.",
+        "Buang botol sesuai batas waktu sejak pertama dibuka.",
+        "Istirahatkan mata dan lebih sering berkedip saat menatap layar."
+      ],
+      "kapan_ke_dokter": "Mata merah disertai nyeri, penglihatan kabur, atau mata kering yang terus-menerus."
+    },
+    {
+      "slug": "tetes-mata-antibiotik",
+      "nama": "Tetes/Salep Mata Antibiotik",
+      "kategori": "mata-telinga",
+      "jenis": "Obat infeksi bakteri pada mata",
+      "untuk": "Mata merah, berair, dan berbelek akibat infeksi bakteri.",
+      "cara_pakai": "Digunakan sesuai resep dokter selama waktu yang ditentukan walau mata sudah tampak membaik.",
+      "perhatian": [
+        "Cuci tangan sebelum dan sesudah memakai.",
+        "Jangan berbagi obat atau handuk dengan orang lain.",
+        "Lepas lensa kontak sampai sembuh."
+      ],
+      "kapan_ke_dokter": "Nyeri mata, penglihatan menurun, mata peka cahaya, atau tidak membaik setelah beberapa hari."
+    },
+    {
+      "slug": "tetes-mata-antihistamin",
+      "nama": "Tetes Mata Antihistamin",
+      "kategori": "mata-telinga",
+      "jenis": "Obat mata alergi",
+      "untuk": "Mata gatal, merah, dan berair akibat alergi.",
+      "cara_pakai": "Diteteskan sesuai petunjuk kemasan atau resep.",
+      "perhatian": [
+        "Hindari mengucek mata.",
+        "Lepas lensa kontak sebelum meneteskan, kecuali ditentukan lain.",
+        "Kompres dingin dapat membantu meredakan gatal."
+      ],
+      "kapan_ke_dokter": "Penglihatan kabur, nyeri mata, atau gejala menetap."
+    },
+    {
+      "slug": "tetes-telinga-serumen",
+      "nama": "Tetes Telinga Pelunak Serumen",
+      "kategori": "mata-telinga",
+      "jenis": "Pelunak kotoran telinga",
+      "untuk": "Melunakkan serumen (kotoran telinga) yang keras atau menyumbat.",
+      "cara_pakai": "Diteteskan sesuai petunjuk kemasan dengan kepala dimiringkan, lalu tunggu beberapa saat.",
+      "perhatian": [
+        "Jangan dipakai bila ada nyeri telinga, keluar cairan, atau gendang telinga diduga robek.",
+        "Hindari mengorek telinga dengan cotton bud.",
+        "Tidak untuk pemakaian terlalu lama."
+      ],
+      "kapan_ke_dokter": "Nyeri telinga, pendengaran berkurang mendadak, keluar nanah atau darah, atau telinga berdenging terus."
+    },
+    {
+      "slug": "tetes-telinga-antibiotik",
+      "nama": "Tetes Telinga Antibiotik",
+      "kategori": "mata-telinga",
+      "jenis": "Obat infeksi telinga luar",
+      "untuk": "Infeksi telinga luar (telinga berair atau otitis eksterna).",
+      "cara_pakai": "Diteteskan sesuai resep dokter dan lamanya yang ditentukan.",
+      "perhatian": [
+        "Dokter perlu memeriksa gendang telinga lebih dahulu.",
+        "Jaga telinga tetap kering saat mandi.",
+        "Hangatkan botol dalam genggaman agar tidak terasa pusing saat diteteskan."
+      ],
+      "kapan_ke_dokter": "Nyeri hebat, demam, bengkak di belakang telinga, atau gangguan pendengaran."
+    },
+    {
+      "slug": "lozenges-tenggorokan",
+      "nama": "Permen Pereda Sakit Tenggorokan (Lozenges)",
+      "kategori": "mulut-tenggorokan",
+      "jenis": "Pereda nyeri dan iritasi tenggorokan",
+      "untuk": "Tenggorokan gatal, kering, atau nyeri ringan akibat pilek atau radang.",
+      "cara_pakai": "Dikulum perlahan sesuai petunjuk kemasan; jangan dikunyah atau ditelan utuh.",
+      "perhatian": [
+        "Perhatikan kandungan gula pada penderita diabetes.",
+        "Tidak untuk anak kecil karena berisiko tersedak.",
+        "Perbanyak minum air hangat dan istirahatkan suara."
+      ],
+      "kapan_ke_dokter": "Sulit menelan, demam tinggi, bercak putih di tenggorokan, atau keluhan lebih dari beberapa hari."
+    },
+    {
+      "slug": "obat-kumur-povidon",
+      "nama": "Obat Kumur Povidon Iodin",
+      "kategori": "mulut-tenggorokan",
+      "jenis": "Obat kumur antiseptik",
+      "untuk": "Membersihkan rongga mulut dan membantu meredakan radang tenggorokan ringan.",
+      "cara_pakai": "Dipakai berkumur sesuai petunjuk kemasan, kadang perlu diencerkan, lalu dibuang dan tidak ditelan.",
+      "perhatian": [
+        "Jangan dipakai pada alergi iodium atau gangguan tiroid tanpa anjuran dokter.",
+        "Pemakaian terlalu lama dapat mewarnai gigi atau lidah.",
+        "Tidak untuk anak kecil yang belum bisa berkumur."
+      ],
+      "kapan_ke_dokter": "Nyeri tenggorokan hebat, demam, atau keluhan tidak membaik setelah beberapa hari."
+    },
+    {
+      "slug": "obat-kumur-klorheksidin",
+      "nama": "Obat Kumur Klorheksidin",
+      "kategori": "mulut-tenggorokan",
+      "jenis": "Antiseptik pengurang plak dan radang gusi",
+      "untuk": "Mengurangi plak dan radang gusi, serta membantu perawatan setelah tindakan gigi.",
+      "cara_pakai": "Dipakai berkumur sesuai petunjuk kemasan atau dokter gigi, tidak ditelan, dan jangan langsung makan atau minum sesudahnya.",
+      "perhatian": [
+        "Pemakaian lama dapat menimbulkan noda cokelat pada gigi.",
+        "Dapat mengubah rasa makanan untuk sementara.",
+        "Gunakan jangka pendek sesuai anjuran dokter gigi."
+      ],
+      "kapan_ke_dokter": "Gusi terus berdarah, bengkak, nyeri gigi hebat, atau bau mulut tidak membaik."
+    },
+    {
+      "slug": "gel-sariawan",
+      "nama": "Gel/Obat Oles Sariawan",
+      "kategori": "mulut-tenggorokan",
+      "jenis": "Pereda nyeri sariawan",
+      "untuk": "Sariawan (luka kecil dalam mulut) agar nyeri berkurang.",
+      "cara_pakai": "Dioleskan tipis pada sariawan yang sudah dikeringkan, sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Hindari makanan pedas, asam, dan keras selama sariawan.",
+        "Cukupi istirahat dan asupan gizi.",
+        "Hentikan pemakaian bila muncul iritasi."
+      ],
+      "kapan_ke_dokter": "Sariawan lebih dari dua minggu, berukuran besar, sering kambuh, atau disertai demam."
+    },
+    {
+      "slug": "nistatin-oral",
+      "nama": "Nistatin Tetes/Suspensi Oral",
+      "kategori": "mulut-tenggorokan",
+      "jenis": "Obat jamur di mulut",
+      "untuk": "Sariawan jamur (bercak putih di lidah dan mulut), terutama pada bayi.",
+      "cara_pakai": "Diteteskan atau dikumur dalam mulut sesuai resep dan ditahan beberapa saat sebelum ditelan.",
+      "perhatian": [
+        "Bersihkan dot atau puting botol dengan benar pada bayi.",
+        "Lanjutkan sesuai lama yang ditentukan walau bercak sudah hilang.",
+        "Pada ibu menyusui, puting juga perlu diperiksa."
+      ],
+      "kapan_ke_dokter": "Bercak putih menyebar, bayi sulit menyusu, atau tidak membaik setelah beberapa hari."
+    },
+    {
+      "slug": "minyak-kayu-putih",
+      "nama": "Minyak Kayu Putih",
+      "kategori": "herbal",
+      "jenis": "Minyak herbal penghangat",
+      "untuk": "Meredakan perut kembung ringan, pegal, dan gigitan serangga, serta menghangatkan badan.",
+      "cara_pakai": "Dioleskan tipis pada kulit sesuai kebutuhan. Aromanya juga dapat dihirup.",
+      "perhatian": [
+        "Hanya untuk pemakaian luar; jangan diminum.",
+        "Hindari area mata, luka, dan selaput lendir.",
+        "Gunakan hati-hati pada bayi dan jangan dioleskan di wajah bayi."
+      ],
+      "kapan_ke_dokter": "Kulit melepuh atau iritasi, tertelan, atau gejala tidak membaik."
+    },
+    {
+      "slug": "minyak-telon",
+      "nama": "Minyak Telon",
+      "kategori": "herbal",
+      "jenis": "Minyak penghangat untuk bayi dan anak",
+      "untuk": "Menghangatkan badan dan membantu perut bayi terasa nyaman.",
+      "cara_pakai": "Dioleskan tipis pada perut, dada, atau punggung sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Hindari area wajah, mata, dan lubang hidung.",
+        "Hentikan bila timbul ruam atau iritasi.",
+        "Tidak menggantikan pengobatan bila bayi sakit."
+      ],
+      "kapan_ke_dokter": "Bayi demam, sering muntah, menangis terus-menerus, atau sesak napas."
+    },
+    {
+      "slug": "minyak-angin-aromaterapi",
+      "nama": "Minyak Angin Aromaterapi",
+      "kategori": "herbal",
+      "jenis": "Minyak aromaterapi penghangat",
+      "untuk": "Meredakan pusing ringan, mual ringan, dan hidung tersumbat sesaat melalui aromanya.",
+      "cara_pakai": "Dihirup atau dioleskan tipis pada kulit sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Jangan diminum dan jauhkan dari mata.",
+        "Hati-hati pada penderita asma karena aroma kuat dapat memicu sesak.",
+        "Tidak untuk bayi tanpa anjuran."
+      ],
+      "kapan_ke_dokter": "Pusing berputar hebat, pingsan, nyeri dada, atau mual terus-menerus."
+    },
+    {
+      "slug": "jahe",
+      "nama": "Jahe",
+      "kategori": "herbal",
+      "jenis": "Herbal untuk keluhan perut dan mual",
+      "untuk": "Membantu meredakan mual ringan, perut kembung, dan badan terasa dingin.",
+      "cara_pakai": "Diseduh sebagai wedang atau dikonsumsi sebagai suplemen sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Dapat menimbulkan perih lambung bila berlebihan.",
+        "Hati-hati bila minum obat pengencer darah atau memiliki gangguan pembekuan darah.",
+        "Ibu hamil sebaiknya bertanya kepada dokter."
+      ],
+      "kapan_ke_dokter": "Mual dan muntah berat, tidak bisa makan atau minum, atau berlangsung beberapa hari."
+    },
+    {
+      "slug": "temulawak",
+      "nama": "Temulawak",
+      "kategori": "herbal",
+      "jenis": "Herbal pendukung nafsu makan dan pencernaan",
+      "untuk": "Membantu menjaga nafsu makan dan kenyamanan pencernaan sebagai pendamping pola hidup sehat.",
+      "cara_pakai": "Dikonsumsi sebagai ramuan atau produk terstandar sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Bukan obat penyakit hati.",
+        "Hati-hati pada penderita batu empedu atau sumbatan saluran empedu.",
+        "Pilih produk yang terdaftar di BPOM."
+      ],
+      "kapan_ke_dokter": "Mata atau kulit menguning, urine pekat, atau nyeri perut kanan atas."
+    },
+    {
+      "slug": "kunyit",
+      "nama": "Kunyit (Kurkumin)",
+      "kategori": "herbal",
+      "jenis": "Herbal pendukung pencernaan",
+      "untuk": "Membantu meredakan perut tidak nyaman sebagai pendamping pola hidup sehat.",
+      "cara_pakai": "Dikonsumsi sebagai jamu atau produk terstandar sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Dapat memengaruhi pembekuan darah; hati-hati bila minum pengencer darah.",
+        "Hati-hati pada penderita batu empedu.",
+        "Ibu hamil sebaiknya bertanya kepada dokter."
+      ],
+      "kapan_ke_dokter": "Nyeri perut hebat, kulit menguning, atau keluhan tidak membaik."
+    },
+    {
+      "slug": "meniran",
+      "nama": "Meniran",
+      "kategori": "herbal",
+      "jenis": "Herbal pendukung daya tahan tubuh",
+      "untuk": "Membantu menjaga daya tahan tubuh saat kurang fit.",
+      "cara_pakai": "Dikonsumsi sesuai petunjuk pada kemasan produk yang terdaftar di BPOM.",
+      "perhatian": [
+        "Bukti ilmiahnya masih terbatas dan tidak mencegah infeksi secara pasti.",
+        "Hati-hati pada penderita penyakit autoimun atau penerima transplantasi organ.",
+        "Ibu hamil dan menyusui sebaiknya bertanya kepada dokter."
+      ],
+      "kapan_ke_dokter": "Sakit tidak membaik, demam lebih dari tiga hari, atau sering sakit."
+    },
+    {
+      "slug": "sambiloto",
+      "nama": "Sambiloto",
+      "kategori": "herbal",
+      "jenis": "Herbal tradisional untuk radang tenggorokan ringan",
+      "untuk": "Dipakai secara tradisional untuk membantu meredakan radang tenggorokan ringan dan pilek.",
+      "cara_pakai": "Dikonsumsi sebagai ramuan atau produk terstandar sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Rasanya sangat pahit dan dapat membuat perut tidak nyaman.",
+        "Hindari saat hamil atau merencanakan kehamilan tanpa anjuran dokter.",
+        "Hati-hati bila minum obat tekanan darah atau pengencer darah."
+      ],
+      "kapan_ke_dokter": "Demam lebih dari tiga hari, nyeri tenggorokan hebat, atau sulit menelan."
+    },
+    {
+      "slug": "vitamin-d",
+      "nama": "Vitamin D",
+      "kategori": "suplemen",
+      "jenis": "Suplemen vitamin penjaga tulang",
+      "untuk": "Membantu menjaga kesehatan tulang dan otot, terutama bila jarang terpapar sinar matahari.",
+      "cara_pakai": "Diminum bersama makanan sesuai petunjuk kemasan atau anjuran dokter.",
+      "perhatian": [
+        "Jangan melebihi batas pada label; kelebihan dapat membuat kadar kalsium terlalu tinggi.",
+        "Kebutuhan tiap orang berbeda; periksakan bila ragu.",
+        "Beri tahu dokter bila memiliki batu ginjal atau penyakit ginjal."
+      ],
+      "kapan_ke_dokter": "Mual, haus berlebih, sering buang air kecil, atau nyeri tulang yang menetap."
+    },
+    {
+      "slug": "vitamin-b-kompleks",
+      "nama": "Vitamin B Kompleks",
+      "kategori": "suplemen",
+      "jenis": "Suplemen vitamin B",
+      "untuk": "Membantu memenuhi kebutuhan vitamin B untuk energi dan fungsi saraf.",
+      "cara_pakai": "Diminum sesudah makan sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Urine dapat berwarna kuning terang; ini wajar.",
+        "Vitamin B6 dosis tinggi dalam jangka panjang dapat mengganggu saraf.",
+        "Tidak menggantikan pola makan seimbang."
+      ],
+      "kapan_ke_dokter": "Kesemutan atau baal yang menetap, mudah lelah, atau lidah sering sakit."
+    },
+    {
+      "slug": "vitamin-b12",
+      "nama": "Vitamin B12",
+      "kategori": "suplemen",
+      "jenis": "Suplemen vitamin penjaga saraf dan darah",
+      "untuk": "Mencegah atau mengatasi kekurangan B12, terutama pada vegetarian, lansia, atau pemakai metformin jangka panjang.",
+      "cara_pakai": "Diminum sesuai petunjuk kemasan atau resep dokter.",
+      "perhatian": [
+        "Kekurangan B12 perlu dipastikan lewat pemeriksaan.",
+        "Pemakai metformin atau penekan asam lambung jangka panjang lebih rentan kekurangan B12.",
+        "Tersedia juga dalam bentuk suntikan atas anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Kesemutan, mudah lupa, lemas, atau pucat yang menetap."
+    },
+    {
+      "slug": "vitamin-e",
+      "nama": "Vitamin E",
+      "kategori": "suplemen",
+      "jenis": "Suplemen antioksidan",
+      "untuk": "Pelengkap kebutuhan vitamin E bila asupan makanan kurang.",
+      "cara_pakai": "Diminum bersama makanan sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Dosis berlebihan dapat meningkatkan risiko perdarahan.",
+        "Hati-hati bila minum obat pengencer darah.",
+        "Belum terbukti mencegah penyakit kronis."
+      ],
+      "kapan_ke_dokter": "Mudah memar atau berdarah, atau keluhan baru setelah memakai suplemen."
+    },
+    {
+      "slug": "multivitamin",
+      "nama": "Multivitamin dan Mineral",
+      "kategori": "suplemen",
+      "jenis": "Suplemen pelengkap gizi",
+      "untuk": "Melengkapi kebutuhan vitamin dan mineral saat pola makan kurang seimbang atau pada kondisi tertentu.",
+      "cara_pakai": "Diminum sesudah makan sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Jangan minum lebih dari satu produk multivitamin tanpa anjuran.",
+        "Suplemen tidak menggantikan makanan bergizi.",
+        "Beri tahu dokter bila memiliki penyakit kronis atau minum obat rutin."
+      ],
+      "kapan_ke_dokter": "Sering sakit, sulit makan, berat badan turun tanpa sebab, atau mudah lelah berkepanjangan."
+    },
+    {
+      "slug": "zat-besi",
+      "nama": "Zat Besi (Tablet Tambah Darah)",
+      "kategori": "suplemen",
+      "jenis": "Suplemen pencegah anemia",
+      "untuk": "Mencegah dan membantu mengatasi kekurangan zat besi (anemia), misalnya pada remaja putri dan ibu hamil.",
+      "cara_pakai": "Diminum sesuai anjuran, sebaiknya bersama sumber vitamin C dan tidak bersamaan dengan teh, kopi, atau susu.",
+      "perhatian": [
+        "Dapat membuat BAB berwarna hitam dan menimbulkan sembelit atau mual.",
+        "Simpan jauh dari anak karena kelebihan zat besi berbahaya.",
+        "Anemia sebaiknya dipastikan dengan pemeriksaan darah."
+      ],
+      "kapan_ke_dokter": "Mudah lelah, pucat, sesak, atau pusing menetap; atau anak tertelan banyak tablet (segera cari pertolongan)."
+    },
+    {
+      "slug": "asam-folat",
+      "nama": "Asam Folat",
+      "kategori": "suplemen",
+      "jenis": "Vitamin pembentuk sel darah dan penunjang janin",
+      "untuk": "Membantu mencegah kelainan saraf pada janin dan jenis anemia tertentu.",
+      "cara_pakai": "Diminum sesuai anjuran dokter, idealnya sejak sebelum dan selama awal kehamilan.",
+      "perhatian": [
+        "Rencana kehamilan sebaiknya dikonsultasikan kepada dokter.",
+        "Dapat menutupi gejala kekurangan vitamin B12.",
+        "Obat tertentu, seperti obat kejang, dapat memengaruhi kadar folat."
+      ],
+      "kapan_ke_dokter": "Merencanakan kehamilan atau terlambat haid (konsultasi), atau pucat dan lemas."
+    },
+    {
+      "slug": "kalsium",
+      "nama": "Kalsium",
+      "kategori": "suplemen",
+      "jenis": "Suplemen mineral untuk tulang",
+      "untuk": "Membantu menjaga kepadatan tulang dan gigi, termasuk pada lansia dan ibu hamil.",
+      "cara_pakai": "Diminum bersama makanan sesuai petunjuk, dan dipisahkan waktunya dari zat besi atau obat tertentu.",
+      "perhatian": [
+        "Dapat menimbulkan sembelit atau kembung.",
+        "Kelebihan kalsium dapat memicu batu ginjal pada orang yang rentan.",
+        "Beri jeda dengan antibiotik tertentu dan zat besi."
+      ],
+      "kapan_ke_dokter": "Nyeri tulang, mudah patah, atau memiliki riwayat batu ginjal."
+    },
+    {
+      "slug": "omega-3",
+      "nama": "Omega-3 (Minyak Ikan)",
+      "kategori": "suplemen",
+      "jenis": "Suplemen asam lemak",
+      "untuk": "Pelengkap asupan lemak sehat untuk jantung dan otak.",
+      "cara_pakai": "Diminum bersama makanan sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Dapat menimbulkan sendawa berbau amis atau mual.",
+        "Hati-hati bila minum pengencer darah atau akan menjalani operasi.",
+        "Hindari bila alergi ikan atau kerang."
+      ],
+      "kapan_ke_dokter": "Muncul ruam, sesak, atau perdarahan yang tidak biasa."
+    },
+    {
+      "slug": "magnesium",
+      "nama": "Magnesium",
+      "kategori": "suplemen",
+      "jenis": "Suplemen mineral",
+      "untuk": "Pelengkap kebutuhan magnesium untuk otot dan saraf, termasuk bila sering kram.",
+      "cara_pakai": "Diminum bersama makanan sesuai petunjuk kemasan.",
+      "perhatian": [
+        "Dosis tinggi dapat menyebabkan diare.",
+        "Hati-hati pada penderita gangguan ginjal.",
+        "Beri jeda dengan beberapa antibiotik dan obat tulang."
+      ],
+      "kapan_ke_dokter": "Kram otot berulang, kesemutan, atau detak jantung tidak teratur."
+    },
+    {
+      "slug": "amlodipin",
+      "nama": "Amlodipin",
+      "kategori": "jantung",
+      "jenis": "Penurun tekanan darah (penghambat kanal kalsium)",
+      "untuk": "Tekanan darah tinggi (hipertensi) dan nyeri dada akibat penyempitan pembuluh jantung.",
+      "cara_pakai": "Diminum rutin sesuai resep dokter pada waktu yang sama setiap hari. Jangan berhenti atau mengubah dosis sendiri, walau merasa sudah sehat.",
+      "perhatian": [
+        "Dapat menyebabkan kaki bengkak, wajah memerah, atau sakit kepala.",
+        "Jangan berhenti mendadak tanpa anjuran dokter.",
+        "Ukur tekanan darah di rumah secara teratur."
+      ],
+      "kapan_ke_dokter": "Kaki bengkak makin berat, pusing hingga pingsan, nyeri dada, atau tekanan darah tetap tinggi."
+    },
+    {
+      "slug": "kaptopril",
+      "nama": "Kaptopril",
+      "kategori": "jantung",
+      "jenis": "Penurun tekanan darah (penghambat ACE)",
+      "untuk": "Tekanan darah tinggi dan gagal jantung.",
+      "cara_pakai": "Diminum sebelum makan sesuai resep dokter, karena makanan dapat mengurangi penyerapannya. Jangan berhenti atau mengubah dosis sendiri.",
+      "perhatian": [
+        "Dapat menyebabkan batuk kering yang menetap.",
+        "Tidak boleh dipakai saat hamil.",
+        "Hati-hati bila memakai suplemen kalium atau memiliki gangguan ginjal."
+      ],
+      "kapan_ke_dokter": "Bengkak di wajah, bibir, atau lidah (segera ke fasilitas darurat), batuk mengganggu, atau pusing hebat."
+    },
+    {
+      "slug": "losartan",
+      "nama": "Losartan",
+      "kategori": "jantung",
+      "jenis": "Penurun tekanan darah (penghambat reseptor angiotensin)",
+      "untuk": "Tekanan darah tinggi, gagal jantung, dan perlindungan ginjal pada penderita diabetes tertentu.",
+      "cara_pakai": "Diminum rutin sesuai resep dokter pada waktu yang sama setiap hari. Jangan berhenti atau mengubah dosis sendiri, walau merasa sudah sehat.",
+      "perhatian": [
+        "Tidak boleh dipakai saat hamil.",
+        "Hati-hati pada gangguan ginjal atau bila memakai suplemen kalium.",
+        "Dapat menyebabkan pusing saat berdiri mendadak."
+      ],
+      "kapan_ke_dokter": "Bengkak di wajah atau bibir, pusing hingga pingsan, atau urine sangat sedikit."
+    },
+    {
+      "slug": "telmisartan",
+      "nama": "Telmisartan",
+      "kategori": "jantung",
+      "jenis": "Penurun tekanan darah (penghambat reseptor angiotensin)",
+      "untuk": "Tekanan darah tinggi dan pencegahan komplikasi jantung pada kelompok berisiko.",
+      "cara_pakai": "Diminum rutin sesuai resep dokter pada waktu yang sama setiap hari. Jangan berhenti atau mengubah dosis sendiri, walau merasa sudah sehat.",
+      "perhatian": [
+        "Tidak boleh dipakai saat hamil.",
+        "Hati-hati pada gangguan hati, ginjal, atau bila minum suplemen kalium.",
+        "Berdiri perlahan untuk mencegah pusing."
+      ],
+      "kapan_ke_dokter": "Pusing hebat, pingsan, bengkak di wajah, atau tekanan darah tetap tinggi."
+    },
+    {
+      "slug": "bisoprolol",
+      "nama": "Bisoprolol",
+      "kategori": "jantung",
+      "jenis": "Penghambat beta untuk jantung dan tekanan darah",
+      "untuk": "Tekanan darah tinggi, gagal jantung, dan membantu mengendalikan detak jantung.",
+      "cara_pakai": "Diminum rutin sesuai resep dokter pada waktu yang sama setiap hari. Jangan berhenti atau mengubah dosis sendiri, walau merasa sudah sehat.",
+      "perhatian": [
+        "Jangan dihentikan mendadak karena dapat memperburuk kondisi jantung.",
+        "Hati-hati pada penderita asma atau gangguan irama jantung tertentu.",
+        "Dapat menyamarkan gejala gula darah rendah pada penderita diabetes."
+      ],
+      "kapan_ke_dokter": "Detak jantung sangat lambat, pingsan, sesak napas memburuk, atau kaki bengkak."
+    },
+    {
+      "slug": "furosemid",
+      "nama": "Furosemid",
+      "kategori": "jantung",
+      "jenis": "Obat pengeluar cairan (diuretik)",
+      "untuk": "Mengurangi penumpukan cairan akibat gagal jantung, penyakit ginjal, atau penyakit hati.",
+      "cara_pakai": "Diminum pagi hari atau sesuai resep agar tidak mengganggu tidur karena sering buang air kecil.",
+      "perhatian": [
+        "Dapat menurunkan kadar kalium dan natrium; pemeriksaan darah berkala mungkin diperlukan.",
+        "Perhatikan tanda dehidrasi seperti haus berlebih dan pusing.",
+        "Jangan menambah dosis sendiri."
+      ],
+      "kapan_ke_dokter": "Pusing berat, kram otot, jantung berdebar, urine sangat sedikit, atau sesak napas bertambah."
+    },
+    {
+      "slug": "hidroklorotiazid",
+      "nama": "Hidroklorotiazid (HCT)",
+      "kategori": "jantung",
+      "jenis": "Diuretik penurun tekanan darah",
+      "untuk": "Tekanan darah tinggi ringan hingga sedang dan penumpukan cairan ringan.",
+      "cara_pakai": "Diminum pagi hari sesuai resep dokter.",
+      "perhatian": [
+        "Dapat menurunkan kadar kalium serta menaikkan asam urat dan gula darah.",
+        "Hati-hati pada penderita asam urat dan diabetes.",
+        "Gunakan tabir surya karena kulit lebih peka terhadap matahari."
+      ],
+      "kapan_ke_dokter": "Kram otot, jantung berdebar, pusing hebat, atau nyeri sendi mendadak."
+    },
+    {
+      "slug": "aspirin-dosis-rendah",
+      "nama": "Aspirin Dosis Rendah",
+      "kategori": "jantung",
+      "jenis": "Antiplatelet pencegah penggumpalan darah",
+      "untuk": "Membantu mencegah serangan jantung dan stroke pada orang tertentu atas penilaian dokter.",
+      "cara_pakai": "Diminum sesuai anjuran dokter, sebaiknya sesudah makan. Jangan dimulai sendiri.",
+      "perhatian": [
+        "Berisiko menimbulkan perdarahan, terutama di lambung.",
+        "Beri tahu dokter atau dokter gigi sebelum tindakan atau operasi.",
+        "Jangan digabung dengan obat antiinflamasi lain tanpa anjuran dokter."
+      ],
+      "kapan_ke_dokter": "BAB hitam, muntah darah, memar atau perdarahan yang tidak biasa."
+    },
+    {
+      "slug": "klopidogrel",
+      "nama": "Klopidogrel",
+      "kategori": "jantung",
+      "jenis": "Antiplatelet pencegah penggumpalan darah",
+      "untuk": "Mencegah penggumpalan darah setelah serangan jantung, pemasangan ring jantung, atau stroke.",
+      "cara_pakai": "Diminum rutin sesuai resep dokter pada waktu yang sama setiap hari. Jangan berhenti atau mengubah dosis sendiri, walau merasa sudah sehat.",
+      "perhatian": [
+        "Jangan berhenti sendiri, terutama setelah pemasangan ring jantung.",
+        "Berisiko perdarahan; beri tahu dokter sebelum operasi atau cabut gigi.",
+        "Beberapa obat penekan asam lambung dapat mengurangi efeknya."
+      ],
+      "kapan_ke_dokter": "BAB hitam, muntah darah, perdarahan sulit berhenti, atau nyeri dada."
+    },
+    {
+      "slug": "isosorbid-dinitrat",
+      "nama": "Isosorbid Dinitrat",
+      "kategori": "jantung",
+      "jenis": "Pelebar pembuluh darah jantung",
+      "untuk": "Mencegah dan meredakan nyeri dada akibat penyempitan pembuluh jantung (angina).",
+      "cara_pakai": "Tablet kerja cepat diletakkan di bawah lidah saat nyeri sesuai petunjuk dokter, sedangkan bentuk lain diminum rutin.",
+      "perhatian": [
+        "Dapat menimbulkan sakit kepala dan pusing.",
+        "Duduklah saat memakai obat bawah lidah untuk mencegah pingsan.",
+        "Jangan dipakai bersama obat disfungsi ereksi seperti sildenafil."
+      ],
+      "kapan_ke_dokter": "Nyeri dada tidak hilang setelah obat dipakai, sesak, keringat dingin, atau nyeri menjalar ke lengan atau rahang (segera ke fasilitas darurat)."
+    },
+    {
+      "slug": "metformin",
+      "nama": "Metformin",
+      "kategori": "diabetes",
+      "jenis": "Obat diabetes tipe 2",
+      "untuk": "Membantu mengendalikan gula darah pada diabetes tipe 2.",
+      "cara_pakai": "Diminum bersama atau sesudah makan sesuai resep dokter untuk mengurangi keluhan lambung.",
+      "perhatian": [
+        "Dapat menimbulkan mual atau diare, terutama di awal.",
+        "Hati-hati pada gangguan ginjal; dokter dapat meminta pemeriksaan berkala.",
+        "Pemakaian jangka panjang dapat menurunkan kadar vitamin B12.",
+        "Beri tahu dokter sebelum pemeriksaan dengan zat kontras atau operasi."
+      ],
+      "kapan_ke_dokter": "Muntah terus-menerus, napas cepat dan lemas berat, atau gula darah tetap tinggi."
+    },
+    {
+      "slug": "glimepirid",
+      "nama": "Glimepirid",
+      "kategori": "diabetes",
+      "jenis": "Obat diabetes perangsang insulin",
+      "untuk": "Menurunkan gula darah pada diabetes tipe 2.",
+      "cara_pakai": "Diminum bersama atau sesaat sebelum makan pertama sesuai resep. Bila tidak jadi makan, tanyakan kepada dokter atau apoteker.",
+      "perhatian": [
+        "Dapat menyebabkan gula darah terlalu rendah: gemetar, keringat dingin, lapar, dan pusing.",
+        "Selalu sediakan gula atau permen untuk keadaan darurat.",
+        "Konsultasikan bila berpuasa atau mengubah pola makan."
+      ],
+      "kapan_ke_dokter": "Gejala gula darah rendah berulang, pingsan, atau gula darah tetap tinggi."
+    },
+    {
+      "slug": "glibenklamid",
+      "nama": "Glibenklamid",
+      "kategori": "diabetes",
+      "jenis": "Obat diabetes perangsang insulin",
+      "untuk": "Menurunkan gula darah pada diabetes tipe 2.",
+      "cara_pakai": "Diminum sesuai resep dokter, umumnya sebelum atau bersama makan.",
+      "perhatian": [
+        "Risiko gula darah rendah lebih tinggi pada lansia dan penderita gangguan ginjal.",
+        "Selalu sediakan gula atau permen untuk keadaan darurat.",
+        "Jangan melewatkan makan setelah minum obat."
+      ],
+      "kapan_ke_dokter": "Gejala gula darah rendah berulang, pingsan, atau gula darah tetap tinggi."
+    },
+    {
+      "slug": "akarbosa",
+      "nama": "Akarbosa",
+      "kategori": "diabetes",
+      "jenis": "Penghambat penyerapan karbohidrat",
+      "untuk": "Mengurangi lonjakan gula darah setelah makan pada diabetes tipe 2.",
+      "cara_pakai": "Diminum bersamaan dengan suapan pertama makanan, sesuai resep dokter.",
+      "perhatian": [
+        "Dapat menimbulkan kembung dan sering buang angin.",
+        "Bila gula darah rendah, gunakan glukosa murni, bukan gula pasir.",
+        "Tidak untuk penderita penyakit usus tertentu."
+      ],
+      "kapan_ke_dokter": "Diare berat, perut sangat kembung, atau gula darah tetap tinggi."
+    },
+    {
+      "slug": "insulin",
+      "nama": "Insulin",
+      "kategori": "diabetes",
+      "jenis": "Hormon penurun gula darah (suntik)",
+      "untuk": "Mengendalikan gula darah pada diabetes tipe 1 dan sebagian diabetes tipe 2.",
+      "cara_pakai": "Disuntikkan di bawah kulit sesuai resep dan pelatihan dari tenaga kesehatan. Jenis, jumlah, dan waktu suntik tidak boleh diubah sendiri.",
+      "perhatian": [
+        "Pindah-pindah lokasi suntikan agar kulit tidak mengeras.",
+        "Simpan insulin yang belum dipakai di lemari es dan jangan dibekukan.",
+        "Waspadai gula darah rendah dan selalu sediakan sumber gula cepat."
+      ],
+      "kapan_ke_dokter": "Gula darah rendah berat, mual muntah hebat, napas berbau buah, atau gula darah sangat tinggi."
+    },
+    {
+      "slug": "atorvastatin",
+      "nama": "Atorvastatin",
+      "kategori": "diabetes",
+      "jenis": "Penurun kolesterol (statin)",
+      "untuk": "Menurunkan kolesterol LDL dan membantu mencegah penyakit jantung dan stroke.",
+      "cara_pakai": "Diminum sesuai resep dokter, biasanya pada waktu yang sama setiap hari.",
+      "perhatian": [
+        "Laporkan nyeri atau lemah otot yang tidak biasa.",
+        "Tidak boleh dipakai saat hamil.",
+        "Hindari grapefruit berlebihan dan beri tahu dokter obat lain yang diminum.",
+        "Pemeriksaan fungsi hati dapat diperlukan."
+      ],
+      "kapan_ke_dokter": "Nyeri otot hebat, urine berwarna cokelat gelap, atau mata dan kulit menguning."
+    },
+    {
+      "slug": "simvastatin",
+      "nama": "Simvastatin",
+      "kategori": "diabetes",
+      "jenis": "Penurun kolesterol (statin)",
+      "untuk": "Menurunkan kolesterol LDL dan membantu mencegah penyakit jantung dan stroke.",
+      "cara_pakai": "Umumnya diminum pada malam hari sesuai resep dokter.",
+      "perhatian": [
+        "Laporkan nyeri atau lemah otot yang tidak biasa.",
+        "Tidak boleh dipakai saat hamil.",
+        "Hindari grapefruit berlebihan, dan beberapa obat dapat berinteraksi sehingga sebutkan semua obat yang diminum."
+      ],
+      "kapan_ke_dokter": "Nyeri otot hebat, urine berwarna cokelat gelap, atau mata dan kulit menguning."
+    },
+    {
+      "slug": "fenofibrat",
+      "nama": "Fenofibrat",
+      "kategori": "diabetes",
+      "jenis": "Penurun trigliserida",
+      "untuk": "Menurunkan kadar trigliserida yang tinggi.",
+      "cara_pakai": "Diminum bersama makanan sesuai resep dokter.",
+      "perhatian": [
+        "Hati-hati pada penderita batu empedu atau gangguan hati dan ginjal.",
+        "Waspadai nyeri otot, terutama bila dikombinasikan dengan statin.",
+        "Pola makan dan olahraga tetap penting."
+      ],
+      "kapan_ke_dokter": "Nyeri otot hebat, nyeri perut kanan atas, atau kulit dan mata menguning."
+    },
+    {
+      "slug": "amoksisilin",
+      "nama": "Amoksisilin",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik golongan penisilin",
+      "untuk": "Infeksi bakteri seperti infeksi telinga, tenggorokan, saluran napas, dan saluran kemih sesuai penilaian dokter.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Antibiotik tidak bekerja pada infeksi virus seperti flu dan pilek.",
+        "Jangan dipakai bila pernah alergi penisilin.",
+        "Hentikan dan segera ke dokter bila muncul ruam, bibir bengkak, atau sesak.",
+        "Dapat menyebabkan diare ringan."
+      ],
+      "kapan_ke_dokter": "Ruam menyeluruh, sesak napas, diare berat, atau demam tidak turun setelah dua sampai tiga hari."
+    },
+    {
+      "slug": "amoksisilin-klavulanat",
+      "nama": "Amoksisilin-Klavulanat",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik kombinasi golongan penisilin",
+      "untuk": "Infeksi bakteri yang lebih sulit diatasi, seperti sinusitis, infeksi kulit, serta infeksi saluran napas atau kemih tertentu.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter, diminum bersama makanan untuk mengurangi mual, dan dihabiskan sesuai lama yang ditentukan.",
+      "perhatian": [
+        "Jangan dipakai bila alergi penisilin.",
+        "Dapat menyebabkan diare atau mual.",
+        "Beri tahu dokter bila memiliki penyakit hati."
+      ],
+      "kapan_ke_dokter": "Ruam, sesak napas, diare berat, atau kulit dan mata menguning."
+    },
+    {
+      "slug": "sefadroksil",
+      "nama": "Sefadroksil",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik golongan sefalosporin",
+      "untuk": "Infeksi bakteri pada kulit, tenggorokan, dan saluran kemih.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Beri tahu dokter bila alergi penisilin atau sefalosporin.",
+        "Takaran perlu disesuaikan pada gangguan ginjal.",
+        "Dapat menyebabkan mual atau diare."
+      ],
+      "kapan_ke_dokter": "Ruam, sesak napas, diare berat, atau demam tidak turun."
+    },
+    {
+      "slug": "sefiksim",
+      "nama": "Sefiksim",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik golongan sefalosporin",
+      "untuk": "Infeksi bakteri pada saluran napas, telinga, saluran kemih, dan tifus tertentu sesuai penilaian dokter.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Beri tahu dokter bila alergi penisilin atau sefalosporin.",
+        "Dapat menyebabkan diare dan mual.",
+        "Takaran perlu disesuaikan pada gangguan ginjal."
+      ],
+      "kapan_ke_dokter": "Ruam, sesak napas, diare berair berat atau berdarah, atau demam tidak turun."
+    },
+    {
+      "slug": "azitromisin",
+      "nama": "Azitromisin",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik golongan makrolida",
+      "untuk": "Infeksi bakteri pada saluran napas, tenggorokan, kulit, dan beberapa infeksi menular seksual.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Dapat memengaruhi irama jantung pada orang tertentu.",
+        "Beri jarak dengan antasida sesuai anjuran apoteker.",
+        "Dapat menyebabkan mual atau diare."
+      ],
+      "kapan_ke_dokter": "Jantung berdebar tidak teratur, pingsan, ruam, atau diare berat."
+    },
+    {
+      "slug": "siprofloksasin",
+      "nama": "Siprofloksasin",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik golongan fluorokuinolon",
+      "untuk": "Infeksi saluran kemih, saluran cerna, dan infeksi lain tertentu.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Hentikan dan hubungi dokter bila muncul nyeri atau bengkak pada urat tumit.",
+        "Jangan diminum bersamaan dengan susu, kalsium, atau antasida.",
+        "Tidak dianjurkan pada anak dan ibu hamil kecuali atas pertimbangan dokter.",
+        "Dapat menyebabkan pusing; berhati-hati saat mengemudi."
+      ],
+      "kapan_ke_dokter": "Nyeri atau bengkak pada tendon, kesemutan, ruam, atau diare hebat."
+    },
+    {
+      "slug": "kotrimoksazol",
+      "nama": "Kotrimoksazol",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik kombinasi sulfametoksazol dan trimetoprim",
+      "untuk": "Infeksi saluran kemih, infeksi saluran napas, dan diare infeksi tertentu.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Perbanyak minum air putih.",
+        "Hentikan dan segera ke dokter bila muncul ruam kulit atau sariawan hebat.",
+        "Beri tahu dokter bila alergi obat sulfa, sedang hamil, atau memiliki gangguan ginjal."
+      ],
+      "kapan_ke_dokter": "Ruam kulit, sariawan hebat, demam, atau mudah memar."
+    },
+    {
+      "slug": "doksisiklin",
+      "nama": "Doksisiklin",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik golongan tetrasiklin",
+      "untuk": "Jerawat meradang, infeksi saluran napas, dan beberapa infeksi lain.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Minum dengan segelas air penuh dan jangan langsung berbaring agar kerongkongan tidak iritasi.",
+        "Kulit lebih peka terhadap matahari, jadi gunakan tabir surya.",
+        "Tidak untuk ibu hamil dan anak kecil.",
+        "Jauhkan dari susu, kalsium, dan zat besi saat minum."
+      ],
+      "kapan_ke_dokter": "Nyeri saat menelan, ruam setelah terkena matahari, atau diare berat."
+    },
+    {
+      "slug": "metronidazol",
+      "nama": "Metronidazol",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik dan antiparasit",
+      "untuk": "Infeksi bakteri anaerob, infeksi gigi, amuba, serta beberapa infeksi vagina atau usus.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Jangan minum alkohol selama dan beberapa hari setelah memakai obat karena dapat menimbulkan mual hebat.",
+        "Dapat menimbulkan rasa logam di mulut.",
+        "Beri tahu dokter bila sedang hamil atau memiliki penyakit hati."
+      ],
+      "kapan_ke_dokter": "Kesemutan atau baal, kejang, ruam, atau keluhan tidak membaik."
+    },
+    {
+      "slug": "klindamisin-oral",
+      "nama": "Klindamisin (Oral)",
+      "kategori": "antibiotik",
+      "jenis": "Antibiotik untuk infeksi kulit dan gigi",
+      "untuk": "Infeksi kulit, gigi, dan tulang tertentu, terutama bila tidak cocok dengan penisilin.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Minum sesuai jadwal dan habiskan sesuai lama yang ditentukan, walau gejala sudah membaik.",
+      "perhatian": [
+        "Hentikan dan segera ke dokter bila muncul diare hebat atau berdarah.",
+        "Minum dengan segelas air penuh.",
+        "Habiskan sesuai anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Diare berat atau berdarah, ruam, atau infeksi tidak membaik."
+    },
+    {
+      "slug": "flukonazol",
+      "nama": "Flukonazol",
+      "kategori": "antibiotik",
+      "jenis": "Antijamur",
+      "untuk": "Infeksi jamur seperti kandidiasis di mulut, vagina, atau kulit tertentu.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter. Ikuti jadwal dan lamanya yang ditentukan.",
+      "perhatian": [
+        "Beri tahu dokter bila memiliki penyakit hati.",
+        "Dapat berinteraksi dengan banyak obat; sebutkan semua obat yang diminum.",
+        "Tidak untuk ibu hamil kecuali atas anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Kulit atau mata menguning, ruam, urine pekat, atau infeksi tidak membaik."
+    },
+    {
+      "slug": "asiklovir",
+      "nama": "Asiklovir",
+      "kategori": "antibiotik",
+      "jenis": "Antivirus",
+      "untuk": "Herpes simpleks, cacar air, dan herpes zoster (cacar ular).",
+      "cara_pakai": "Hanya digunakan dengan resep dokter dan paling efektif bila dimulai sedini mungkin sejak gejala muncul.",
+      "perhatian": [
+        "Perbanyak minum air putih.",
+        "Takaran perlu disesuaikan pada gangguan ginjal.",
+        "Tidak menyembuhkan virus sepenuhnya, tetapi mengurangi lama dan beratnya gejala."
+      ],
+      "kapan_ke_dokter": "Ruam di sekitar mata, nyeri hebat, ruam menyebar luas, atau daya tahan tubuh rendah."
+    },
+    {
+      "slug": "oseltamivir",
+      "nama": "Oseltamivir",
+      "kategori": "antibiotik",
+      "jenis": "Antivirus influenza",
+      "untuk": "Influenza yang terkonfirmasi atau dicurigai, terutama pada kelompok berisiko.",
+      "cara_pakai": "Hanya digunakan dengan resep dokter, sebaiknya dimulai dalam dua hari sejak gejala muncul.",
+      "perhatian": [
+        "Dapat menyebabkan mual dan muntah; minum bersama makanan.",
+        "Tidak menggantikan vaksin flu.",
+        "Pantau perubahan perilaku pada anak."
+      ],
+      "kapan_ke_dokter": "Sesak napas, nyeri dada, atau gejala memburuk."
+    },
+    {
+      "slug": "pirantel-pamoat",
+      "nama": "Pirantel Pamoat",
+      "kategori": "antibiotik",
+      "jenis": "Obat cacing",
+      "untuk": "Cacingan akibat cacing kremi dan cacing gelang.",
+      "cara_pakai": "Diminum sesuai petunjuk kemasan atau anjuran dokter. Pengulangan pengobatan sering dianjurkan beberapa minggu kemudian.",
+      "perhatian": [
+        "Seluruh anggota keluarga sering perlu diobati bersamaan.",
+        "Jaga kebersihan: cuci tangan, potong kuku, dan ganti sprei.",
+        "Pada ibu hamil dan anak kecil, ikuti anjuran dokter."
+      ],
+      "kapan_ke_dokter": "Gatal anus berat, cacing terlihat banyak, anak sangat kurus atau pucat, atau keluhan tidak hilang."
+    },
+    {
+      "slug": "albendazol",
+      "nama": "Albendazol",
+      "kategori": "antibiotik",
+      "jenis": "Obat cacing spektrum luas",
+      "untuk": "Berbagai cacingan usus seperti cacing gelang, cacing cambuk, dan cacing tambang.",
+      "cara_pakai": "Diminum bersama makanan berlemak sesuai resep atau program pengobatan. Ikuti petunjuk dokter.",
+      "perhatian": [
+        "Tidak boleh dipakai pada kehamilan.",
+        "Pemakaian jangka panjang perlu pemantauan fungsi hati.",
+        "Jaga kebersihan lingkungan dan tangan."
+      ],
+      "kapan_ke_dokter": "Nyeri perut hebat, demam, kulit menguning, atau cacingan berulang."
+    },
+    {
+      "slug": "prednison",
+      "nama": "Prednison",
+      "kategori": "lainnya",
+      "jenis": "Kortikosteroid (antiradang kuat)",
+      "untuk": "Peradangan dan alergi berat, penyakit autoimun, serta kekambuhan asma berat atas keputusan dokter.",
+      "cara_pakai": "Diminum sesudah makan, umumnya pagi hari, sesuai resep. Jangan dihentikan mendadak bila sudah dipakai lama.",
+      "perhatian": [
+        "Pemakaian lama dapat menaikkan gula darah dan tekanan darah serta melemahkan tulang.",
+        "Dapat menurunkan daya tahan tubuh dan memicu maag.",
+        "Pengurangan dosis harus bertahap sesuai arahan dokter."
+      ],
+      "kapan_ke_dokter": "Gula darah naik tinggi, perubahan suasana hati berat, demam atau tanda infeksi, atau nyeri ulu hati hebat."
+    },
+    {
+      "slug": "metilprednisolon",
+      "nama": "Metilprednisolon",
+      "kategori": "lainnya",
+      "jenis": "Kortikosteroid (antiradang kuat)",
+      "untuk": "Peradangan dan alergi berat, penyakit autoimun, serta kekambuhan asma berat atas keputusan dokter.",
+      "cara_pakai": "Diminum sesudah makan sesuai resep dokter. Jangan dihentikan mendadak bila sudah dipakai lama.",
+      "perhatian": [
+        "Pemakaian lama dapat menaikkan gula darah dan tekanan darah serta melemahkan tulang.",
+        "Dapat menurunkan daya tahan tubuh dan memicu maag.",
+        "Pengurangan dosis harus bertahap sesuai arahan dokter."
+      ],
+      "kapan_ke_dokter": "Gula darah naik tinggi, perubahan suasana hati berat, demam atau tanda infeksi, atau nyeri ulu hati hebat."
+    },
+    {
+      "slug": "deksametason",
+      "nama": "Deksametason",
+      "kategori": "lainnya",
+      "jenis": "Kortikosteroid kerja panjang",
+      "untuk": "Peradangan dan alergi berat, pembengkakan, serta kondisi lain atas keputusan dokter.",
+      "cara_pakai": "Diminum sesudah makan sesuai resep dokter, dan jangan dihentikan mendadak bila sudah dipakai lama.",
+      "perhatian": [
+        "Efek samping dapat muncul lebih nyata bila dipakai lama, seperti gula darah tinggi dan tulang melemah.",
+        "Dapat menurunkan daya tahan tubuh dan memicu maag.",
+        "Jangan dibeli atau dipakai sendiri tanpa petunjuk dokter."
+      ],
+      "kapan_ke_dokter": "Demam atau tanda infeksi, gula darah tinggi, nyeri ulu hati hebat, atau perubahan suasana hati berat."
+    },
+    {
+      "slug": "betahistin",
+      "nama": "Betahistin",
+      "kategori": "lainnya",
+      "jenis": "Obat pusing berputar (vertigo)",
+      "untuk": "Pusing berputar akibat gangguan telinga dalam seperti penyakit Meniere.",
+      "cara_pakai": "Diminum bersama makanan sesuai resep dokter.",
+      "perhatian": [
+        "Hati-hati pada penderita tukak lambung atau asma.",
+        "Dapat menyebabkan mual ringan.",
+        "Vertigo punya banyak penyebab, jadi pastikan lewat pemeriksaan."
+      ],
+      "kapan_ke_dokter": "Pusing disertai kelemahan satu sisi tubuh, bicara pelo, penglihatan ganda, atau sakit kepala hebat (segera ke fasilitas darurat)."
+    },
+    {
+      "slug": "sinarizin",
+      "nama": "Sinarizin",
+      "kategori": "lainnya",
+      "jenis": "Obat pusing dan mabuk perjalanan",
+      "untuk": "Pusing, vertigo, dan mabuk perjalanan.",
+      "cara_pakai": "Diminum sesuai resep atau petunjuk kemasan.",
+      "perhatian": [
+        "Dapat menimbulkan kantuk.",
+        "Hindari alkohol.",
+        "Hati-hati pada penderita penyakit Parkinson."
+      ],
+      "kapan_ke_dokter": "Pusing berputar yang tidak membaik, gangguan keseimbangan, atau gemetar."
+    },
+    {
+      "slug": "pil-kb-kombinasi",
+      "nama": "Pil KB Kombinasi",
+      "kategori": "lainnya",
+      "jenis": "Kontrasepsi hormonal oral",
+      "untuk": "Mencegah kehamilan, dan atas anjuran dokter dapat membantu mengatur siklus haid atau mengurangi jerawat.",
+      "cara_pakai": "Diminum setiap hari pada jam yang sama sesuai petunjuk kemasan dan arahan dokter atau bidan.",
+      "perhatian": [
+        "Bila lupa minum, efektivitasnya dapat menurun; tanyakan cara mengatasinya kepada tenaga kesehatan.",
+        "Tidak melindungi dari penyakit menular seksual.",
+        "Hati-hati pada perokok, riwayat penggumpalan darah, migrain dengan aura, atau tekanan darah tinggi."
+      ],
+      "kapan_ke_dokter": "Nyeri atau bengkak pada satu betis, nyeri dada, sesak napas, sakit kepala hebat mendadak, atau gangguan penglihatan."
+    }
+  ]
+}

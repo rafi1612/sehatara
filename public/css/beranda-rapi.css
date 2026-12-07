@@ -1,0 +1,58 @@
+/* ===== Beranda: artikel, tim medis, akses cepat, panduan, dan kartu FKUI =====
+   Dimuat paling akhir (setelah mobile.css) agar menang atas sehatara.css. */
+
+/* Petunjuk geser */
+.sx-geser{display:flex;align-items:center;gap:8px;margin:-2px 0 12px;font-size:13.5px;font-weight:600;color:var(--muted)}
+.sx-geser::after{content:"\2192";font-size:16px;color:var(--primary-d)}
+
+/* Artikel: satu baris yang bisa digeser ke kanan, kartu seragam */
+.sx-art-grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:272px;gap:18px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding:0 4px;padding:6px 4px 18px;margin:0 -4px;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.sx-art-grid:focus-visible,.sx-tim-grid:focus-visible{outline:2px solid var(--primary);outline-offset:4px;border-radius:14px}
+.sx-art{scroll-snap-align:start;min-width:0;width:auto;height:100%;border-radius:18px}
+.sx-art-media{aspect-ratio:auto;height:152px;flex:0 0 auto}
+.sx-art-tag{left:12px;top:12px;max-width:calc(100% - 24px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;padding:5px 10px}
+.sx-art-body{padding:14px 16px 16px;gap:8px;flex:1;min-width:0}
+.sx-art-body h3{font-size:15.5px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.8em}
+.sx-art-meta{margin-top:auto;display:grid;gap:3px;font-size:12.5px;line-height:1.45;color:var(--muted);font-weight:600}
+.sx-art-meta b{font-size:13px;color:var(--text-2);font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* Tim medis: satu baris yang bisa digeser ke kanan */
+.sx-tim-grid{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:248px;gap:18px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-padding:0 4px;padding:6px 4px 18px;margin:0 -4px;scrollbar-width:thin;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.sx-dok{scroll-snap-align:start;min-width:0;height:100%;padding:20px 18px 18px;gap:0;align-items:stretch;text-align:center}
+.sx-dok-foto{align-self:center;width:96px;height:96px;margin:0 auto 14px}
+.sx-dok-foto svg.ic{width:40px;height:40px}
+.sx-dok h3{font-size:15.5px;line-height:1.35;min-height:2.7em;text-wrap:balance;overflow-wrap:anywhere}
+.sx-dok .sx-spes{margin:6px 0 12px;font-size:13.5px;line-height:1.35}
+.sx-dok .sx-jadwal{margin:0 0 10px;padding:10px 12px;font-size:13px;line-height:1.5;border-radius:14px;text-align:center}
+.sx-dok .sx-jadwal:last-child{margin-bottom:0}
+
+/* Akses cepat di sidebar: ikon di atas, label lega dan tidak terpotong */
+.sx-akses{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.sx-akses a{flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;min-height:126px;padding:16px 10px;border-radius:18px;font-size:13.5px;line-height:1.4;font-weight:700;word-break:normal;overflow-wrap:normal;hyphens:manual}
+.sx-akses a>span:last-child{display:block;min-width:0;max-width:100%;white-space:normal}
+.sx-akses .sx-ico{width:46px;height:46px;border-radius:15px;flex:0 0 auto}
+.sx-akses-kartu{padding:20px 18px}
+
+/* Panduan penggunaan: baris bernomor yang lega */
+.sx-steps li{padding:14px 0}
+.sx-steps li:first-child{padding-top:6px}
+.sx-steps a{gap:14px;font-size:15px;line-height:1.45;font-weight:700}
+.sx-steps .sx-num{flex:0 0 auto;width:30px;height:30px;font-size:13.5px}
+
+/* Kartu FKUI: jarak lega dan tombol penuh */
+.sx-fkui{padding:24px 22px}
+.sx-fkui h3{margin-bottom:10px}
+.sx-fkui p{margin-bottom:18px;line-height:1.6}
+.sx-fkui .sx-cta{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;box-sizing:border-box;padding:12px 16px}
+
+@media (max-width:1100px){
+  .sx-art-grid{grid-auto-columns:260px}
+  .sx-tim-grid{grid-auto-columns:236px}
+}
+@media (max-width:720px){
+  .sx-art-grid{grid-auto-columns:78vw;gap:14px}
+  .sx-tim-grid{grid-auto-columns:74vw;gap:14px}
+  .sx-akses{gap:10px}
+  .sx-akses a{min-height:116px;font-size:13px;padding:14px 8px}
+}
+@media (prefers-reduced-motion:reduce){.sx-art:hover{transform:none}}

@@ -1,0 +1,279 @@
+/* =============================================================================
+   Sehatara: lapisan khusus ponsel
+   Dimuat paling akhir (setelah sehatara.css). Hanya mengubah tampilan di layar
+   kecil; desktop tidak tersentuh. Warna, font, dan token tetap dari sehatara.css.
+
+   Isi:
+   1. Dasar dan perbaikan geser samping
+   2. Header, pencarian, dan menu
+   3. Hero (sorotan)
+   4. Kartu samping (akses cepat, panduan, FKUI)
+   5. Layanan utama
+   6. Artikel dan tim medis (geser mendatar)
+   7. Tentang dan footer
+   8. Navigasi bawah dan tombol ke atas
+   9. Halaman daftar (artikel, resep, obat, video) dan komponen umum
+   10. Formulir, tabel, dan mode huruf besar
+   ============================================================================= */
+
+/* ---------- 1. Dasar ---------- */
+:root{--m-gut:16px;--m-nav-h:66px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+html,body{max-width:100%;overflow-x:clip}
+img,svg,video,canvas{max-width:100%}
+
+/* Penyebab halaman bisa digeser ke samping: .sx-page memakai align-items:start,
+   jadi kolom bawah melebar mengikuti isinya (chip, jadwal dokter) dan melewati layar. */
+@media (max-width:1100px){
+  .sx-page{align-items:stretch}
+  .sx-page > *{width:100%;min-width:0;max-width:100%}
+}
+
+/* Elemen yang hanya ada di HP disembunyikan dulu di layar lebar */
+.sx-nav-tools,.bottom-nav{display:none}
+
+@media (max-width:760px){
+  body{font-size:16px;line-height:1.55}
+  body:has(> .bottom-nav){padding-bottom:calc(var(--m-nav-h) + env(safe-area-inset-bottom,0px))}
+  html{scroll-padding-top:76px}
+
+  /* Satu lapis gutter saja. Sebelumnya main.wrap dan .wrap di dalamnya sama-sama memberi padding. */
+  main.wrap{padding-inline:var(--m-gut)}
+  main.wrap > .wrap{padding-inline:0}
+  .sx-page{padding-top:14px}
+
+  /* ---------- 2. Header ---------- */
+  .sx-header{transition:transform .28s ease}
+  .sx-header.sx-sembunyi{transform:translateY(-100%)}
+  .sx-header .wrap{padding-inline:var(--m-gut)}
+  .sx-bar{flex-wrap:wrap;gap:10px 8px;padding-top:max(10px,env(safe-area-inset-top,0px));padding-bottom:10px}
+  .sx-brand{margin-right:auto;gap:10px;min-width:0}
+  .sx-brand-mark{width:40px;height:40px;border-radius:12px}
+  .sx-brand-mark svg.ic{width:24px;height:24px}
+  .sx-brand-img{height:38px}
+  .sx-brand-teks strong{font-size:21px}
+  .sx-acts{gap:8px}
+  .sx-acts .sx-icon-btn,.sx-acts .sx-menu-btn{width:44px;height:44px}
+  .sx-acts > .sx-teks-besar,.sx-acts > .theme-btn{display:none}
+  .sx-icon-btn .sx-dot{top:-3px;right:-3px;min-width:18px;height:18px;font-size:10.5px}
+  .user-btn{height:44px;padding:0 4px;border-radius:999px}
+
+  .sx-search{order:10;flex:1 1 100%;max-width:none;margin-left:0;height:46px;padding:0 5px 0 16px}
+  .sx-search input{font-size:16px}
+  .sx-search button{width:36px;height:36px}
+
+  /* Menu: lembar penuh di bawah header, baris besar dengan ikon berlatar */
+  .sx-navrow.open{max-height:calc(100dvh - 124px);overflow-y:auto;overscroll-behavior:contain;box-shadow:0 28px 40px -22px rgba(0,0,0,.4)}
+  .sx-nav{gap:4px;padding-top:8px;padding-bottom:6px}
+  .sx-nav > a{min-height:52px;padding:0 10px;gap:14px;border-bottom:0;border-radius:14px;font-size:16px}
+  .sx-nav > a svg.ic{box-sizing:border-box;width:36px;height:36px;padding:8px;border-radius:11px;background:var(--primary-soft);color:var(--primary);opacity:1}
+  .sx-nav > a.on{background:var(--primary-soft)}
+  .sx-nav > a.on svg.ic{background:var(--primary);color:#fff}
+  .nav-auth-mobile{padding:10px 0 4px}
+  .nav-auth-mobile .btn{min-height:48px;border-radius:14px;font-size:15px}
+  .sx-nav-tools{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:8px;padding-bottom:16px}
+  .sx-tool{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-weight:700;font-size:14.5px;text-align:left;cursor:pointer}
+  .sx-tool b{display:grid;place-items:center;width:28px;font-size:16px;font-weight:800}
+  .sx-tool svg.ic{width:20px;height:20px}
+  .sx-tool .ic-moon,.sx-tool .ic-sun{display:grid;place-items:center;width:28px}
+  .sx-tool .ic-sun{display:none}
+  html[data-theme="dark"] .sx-tool .ic-moon{display:none}
+  html[data-theme="dark"] .sx-tool .ic-sun{display:grid}
+  .sx-tool[aria-pressed="true"]{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-d)}
+  body.menu-buka{overflow:hidden}
+  body.menu-buka::after{content:"";position:fixed;inset:0;z-index:40;background:rgba(4,22,15,.5);backdrop-filter:blur(2px);-webkit-backdrop-filter:blur(2px)}
+
+  /* ---------- 3. Hero ---------- */
+  /* Slide ditumpuk dalam satu sel grid: tinggi hero mengikuti slide terpanjang,
+     jadi teks tidak terpotong dan tidak perlu min-height tetap. */
+  .sx-slides{display:grid;min-height:0;border-radius:24px;touch-action:pan-y}
+  .sx-slide{grid-area:1 / 1;position:relative;inset:auto;max-width:none;justify-content:flex-start;padding:22px 20px 78px;transform:none;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,visibility 0s linear .18s}
+  .sx-slide.is-on{opacity:1;visibility:visible;pointer-events:auto;transition:opacity .32s ease .18s,visibility 0s}
+  .sx-kicker{max-width:100%;font-size:12.5px;padding:6px 12px;margin-bottom:14px}
+  .sx-slide h1,.sx-slide h2.sx-judul{font-size:clamp(25px,7.2vw,30px);line-height:1.18;margin-bottom:10px}
+  .sx-slide p{font-size:15.5px;line-height:1.55;margin-bottom:18px}
+  .sx-slide .sx-cta{width:100%;min-height:50px}
+  .sx-slide-nav{left:20px;right:14px;bottom:16px;justify-content:space-between;gap:12px}
+  .sx-dots{gap:6px}
+  .sx-dots button{position:relative;width:8px;height:8px}
+  .sx-dots button::after{content:"";position:absolute;inset:-9px -4px}
+  .sx-dots button[aria-current="true"]{width:26px}
+  .sx-arah{gap:8px}
+  .sx-arrow{width:40px;height:40px}
+
+  .sx-darurat{gap:12px;margin-top:12px;padding:14px 16px;border-radius:18px}
+  .sx-darurat strong{font-size:15.5px;line-height:1.3;align-items:flex-start}
+  .sx-darurat strong svg.ic{flex-shrink:0;margin-top:1px}
+  .sx-darurat p{font-size:14.5px}
+  .sx-darurat .sx-cta{width:100%;min-height:46px}
+
+  /* ---------- 4. Kartu samping ---------- */
+  .sx-card{border-radius:20px;padding:16px}
+  .sx-card-head{margin-bottom:12px}
+  .sx-card-head h3{font-size:17px}
+  .sx-akses-kartu{padding:16px}
+  .sx-akses{gap:8px}
+  .sx-akses a{min-height:64px;padding:10px 12px;gap:10px;font-size:13.5px;line-height:1.3;border-radius:16px}
+  .sx-akses a span:last-child{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .sx-akses .sx-ico{width:38px;height:38px;border-radius:12px}
+  .sx-akses .sx-ico svg.ic{width:21px;height:21px}
+  .sx-steps li{min-height:52px;padding:10px 0;font-size:14.5px}
+  .sx-steps a{line-height:1.35}
+  .sx-num{width:30px;height:30px;font-size:14px}
+  .sx-info p{font-size:14.5px}
+  .sx-fkui h3{font-size:19px}
+  .sx-fkui p{font-size:14.5px}
+  .sx-fkui .sx-cta{width:100%}
+  .sx-lihat{font-size:14px;min-height:36px}
+
+  /* Judul bagian */
+  .sx-sec{margin-top:30px}
+  .sx-sec-head{gap:6px 12px;margin-bottom:14px}
+  .sx-sec-head h2{font-size:21px;gap:8px;line-height:1.2}
+  .sx-sec-head h2 svg.ic{width:22px;height:22px;flex-shrink:0}
+  .sx-sec-head p{font-size:14px;line-height:1.5;margin-top:4px}
+
+  /* ---------- 5. Layanan utama: tiga kolom, ikon di atas ---------- */
+  .sx-layanan-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .sx-layanan{min-height:104px;gap:8px;padding:14px 6px 12px;border-radius:18px;font-size:12.5px;font-weight:700;line-height:1.3}
+  .sx-layanan > span:last-child{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+  .sx-layanan .sx-ico{width:46px;height:46px;border-radius:15px}
+  .sx-layanan .sx-ico svg.ic{width:24px;height:24px}
+
+  /* ---------- 6. Geser mendatar: topik, artikel, tim medis ---------- */
+  .sx-chips,.sx-art-grid,.sx-tim-grid{margin-inline:calc(var(--m-gut) * -1);padding-inline:var(--m-gut);scroll-padding-inline:var(--m-gut);scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+  .sx-chips::-webkit-scrollbar,.sx-art-grid::-webkit-scrollbar,.sx-tim-grid::-webkit-scrollbar{display:none}
+  .sx-chips{scroll-snap-type:x proximity;padding-bottom:8px}
+  .sx-chips a{min-height:42px;display:inline-flex;align-items:center;padding:0 16px;font-size:14px;scroll-snap-align:start}
+
+  .sx-art-grid,.sx-tim-grid{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-top:4px;padding-bottom:16px}
+  .sx-art{flex:0 0 80%;max-width:320px;scroll-snap-align:start;border-radius:20px}
+  .sx-art-media{aspect-ratio:16 / 9}
+  .sx-art-media .thumb-ico{font-size:48px}
+  .sx-art-media .thumb-ico svg.ic{width:52px;height:52px}
+  .sx-art-tag{left:10px;top:10px;font-size:11.5px;padding:5px 10px;max-width:calc(100% - 20px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .sx-art-body{padding:14px 14px 16px;gap:8px}
+  .sx-art-body h3{font-size:15.5px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .sx-art-meta{display:block;font-size:12.5px;line-height:1.5}
+
+  .sx-dok{flex:0 0 74%;max-width:290px;scroll-snap-align:start;padding:18px 14px;border-radius:20px}
+  .sx-dok-foto{width:84px;height:84px}
+  .sx-dok h3{font-size:15.5px}
+  .sx-dok .sx-spes{font-size:13px}
+  .sx-dok .sx-jadwal{font-size:12.5px;line-height:1.5;text-align:left;overflow-wrap:anywhere}
+
+  /* ---------- 7. Tentang dan footer ---------- */
+  .sx-tentang{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .sx-tentang > div{padding:14px;gap:6px;border-radius:16px}
+  .sx-tentang .sx-ico{width:40px;height:40px}
+  .sx-tentang strong{font-size:14.5px;line-height:1.3}
+  .sx-tentang small{font-size:12.5px;line-height:1.4}
+  .sx-tentang-teks{font-size:14.5px}
+
+  .site-footer{padding-top:36px}
+  .site-footer .wrap{padding-inline:var(--m-gut)}
+  .foot-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 18px}
+  .foot-brand{grid-column:1 / -1}
+  .foot-kolom a{display:flex;align-items:center;min-height:40px}
+  .foot-kolom a,.foot-desk,.disc{overflow-wrap:anywhere}
+  .disc{font-size:12.5px;line-height:1.6}
+
+  /* ---------- 8. Navigasi bawah dan tombol ke atas ---------- */
+  .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;height:calc(var(--m-nav-h) + env(safe-area-inset-bottom,0px));padding:6px 6px env(safe-area-inset-bottom,0px);background:var(--header);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-top:1px solid var(--line);box-shadow:0 -10px 30px -22px rgba(10,40,25,.45)}
+  .bottom-nav a{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0;border-radius:14px;color:var(--muted);font-size:11.5px;font-weight:700;line-height:1;text-decoration:none}
+  .bottom-nav .bn-ic{position:relative;display:grid;place-items:center;width:54px;height:30px;border-radius:999px;transition:background .2s,color .2s}
+  .bottom-nav .bn-ic svg.ic{width:22px;height:22px}
+  .bottom-nav a.on{color:var(--primary-d)}
+  .bottom-nav a.on .bn-ic{background:var(--primary-soft);color:var(--primary)}
+  .bottom-nav a:active .bn-ic{background:var(--primary-soft)}
+  .bottom-nav .bn-dot{position:absolute;top:-2px;right:8px;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:#E0463C;color:#fff;font-size:10.5px;font-weight:800;display:grid;place-items:center;border:2px solid var(--header);box-sizing:content-box}
+  .bottom-nav a > span:last-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  /* Papan ketik terbuka: navigasi bawah menyingkir supaya kolom isian tidak tertutup */
+  body:has(input:focus,textarea:focus,select:focus) .bottom-nav{display:none}
+
+  .to-top{width:46px;height:46px;right:max(14px,env(safe-area-inset-right,0px));bottom:calc(var(--m-nav-h) + 14px + env(safe-area-inset-bottom,0px))}
+
+  /* ---------- 9. Halaman daftar dan komponen umum ---------- */
+  .crumb{margin:14px 0 6px;font-size:13.5px;overflow-wrap:anywhere}
+  .sh h2{font-size:22px}
+  .flash{margin-top:12px;padding:12px 14px;border-radius:14px;font-size:14.5px}
+
+  /* Chip filter: satu baris yang bisa digeser, bukan menumpuk jadi banyak baris */
+  .filter-row{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--m-gut) * -1);padding:2px var(--m-gut) 8px;scroll-padding-inline:var(--m-gut);scrollbar-width:none;scroll-snap-type:x proximity;margin-bottom:10px}
+  .filter-row::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 16px;white-space:nowrap;scroll-snap-align:start}
+  .chip svg.ic{width:16px;height:16px}
+
+  /* Kartu artikel, resep, obat: baris ringkas dengan gambar di kiri */
+  .grid.art{grid-template-columns:minmax(0,1fr);gap:10px}
+  .art > a.card:has(> .thumb){display:grid;grid-template-columns:116px minmax(0,1fr);align-items:stretch;border-radius:18px}
+  .art > a.card:has(> .thumb):hover{transform:none}
+  .art > a.card:has(> .thumb) > .thumb{height:100%;min-height:120px}
+  .art > a.card:has(> .thumb) .thumb-ico{font-size:38px}
+  .art > a.card:has(> .thumb) .thumb-ico svg.ic{width:40px;height:40px}
+  .art > a.card:has(> .thumb) .b{padding:12px 14px;min-width:0}
+  .art > a.card:has(> .thumb) h3{margin:6px 0 4px;font-size:15px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .art > a.card:has(> .thumb) .tag{font-size:11.5px;display:inline-block;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .art > a.card:has(> .thumb) .rev{font-size:12.5px;line-height:1.45}
+  .art > a.card:has(> .thumb) .rev:not(.meta-line):not(.card-meta){display:none}
+  .art > a.card:has(> .thumb) .card-meta{font-size:12.5px;gap:10px;flex-wrap:wrap}
+  .art > a.card:not(:has(> .thumb)){border-radius:18px}
+
+  .card{border-radius:18px}
+  .card.empty,.empty{padding:22px 18px}
+  .btn{min-height:48px;border-radius:14px}
+  .btn-sm{min-height:40px}
+  .title{font-size:24px;line-height:1.25;overflow-wrap:anywhere}
+  .lead{font-size:15.5px}
+
+  /* ---------- 10. Formulir, tabel, huruf besar ---------- */
+  input,select,textarea{font-size:16px}
+  input[type="text"],input[type="email"],input[type="password"],input[type="tel"],input[type="number"],input[type="date"],input[type="time"],input[type="search"],select,textarea{min-height:48px;border-radius:14px}
+  textarea{min-height:110px}
+  .table-wrap{margin-inline:calc(var(--m-gut) * -1);padding-inline:var(--m-gut);-webkit-overflow-scrolling:touch}
+  .table-wrap table{min-width:560px}
+  pre,code{overflow-x:auto;max-width:100%}
+
+  html.mode-lansia body{font-size:18px;line-height:1.7}
+  html.mode-lansia .sx-layanan-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  html.mode-lansia .sx-layanan{font-size:15.5px;min-height:128px}
+  html.mode-lansia .sx-akses{grid-template-columns:minmax(0,1fr)}
+  html.mode-lansia .sx-akses a{font-size:16px;min-height:72px}
+  html.mode-lansia .sx-slide h1,html.mode-lansia .sx-slide h2.sx-judul{font-size:clamp(26px,7.6vw,32px)}
+  html.mode-lansia .sx-slide p{font-size:17px}
+  html.mode-lansia .sx-art{flex-basis:88%}
+  html.mode-lansia .sx-art-body h3{font-size:18px}
+  html.mode-lansia .sx-art-meta{font-size:14.5px}
+  html.mode-lansia .sx-dok{flex-basis:84%}
+  html.mode-lansia .sx-dok h3{font-size:17.5px}
+  html.mode-lansia .sx-dok .sx-spes,html.mode-lansia .sx-dok .sx-jadwal{font-size:15px}
+  html.mode-lansia .sx-tentang{grid-template-columns:minmax(0,1fr)}
+  html.mode-lansia .bottom-nav a{font-size:12.5px}
+  html.mode-lansia .art > a.card:has(> .thumb) h3{font-size:17px}
+}
+
+/* ---------- Layar sangat sempit (<= 360px) ---------- */
+@media (max-width:360px){
+  :root{--m-gut:14px}
+  .sx-brand-teks strong{font-size:19px}
+  .sx-acts{gap:6px}
+  .sx-acts .sx-icon-btn,.sx-acts .sx-menu-btn,.user-btn{width:42px;height:42px}
+  .sx-slide h1,.sx-slide h2.sx-judul{font-size:24px}
+  .sx-layanan{padding-inline:4px;font-size:12px}
+  .sx-akses a{padding-inline:10px;font-size:13px}
+  .art > a.card:has(> .thumb){grid-template-columns:96px minmax(0,1fr)}
+  .bottom-nav a{font-size:11px}
+  .bottom-nav .bn-ic{width:46px}
+}
+
+/* ---------- Tablet kecil (761 - 900px): menu tetap lembar, geser mendatar dilonggarkan ---------- */
+@media (min-width:761px) and (max-width:900px){
+  .sx-art-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sx-tim-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sx-layanan-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+
+/* ---------- Gerakan dikurangi ---------- */
+@media (prefers-reduced-motion:reduce){
+  .sx-header,.sx-slide,.bottom-nav .bn-ic{transition:none}
+}
