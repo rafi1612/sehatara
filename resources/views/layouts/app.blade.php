@@ -18,8 +18,10 @@
 <link rel="stylesheet" href="{{ asset('css/fitur.css') }}?v={{ filemtime(public_path('css/fitur.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/elegan.css') }}?v={{ filemtime(public_path('css/elegan.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/sehatara.css') }}?v={{ filemtime(public_path('css/sehatara.css')) }}">
+<link rel="stylesheet" href="{{ asset('css/animasi.css') }}?v={{ filemtime(public_path('css/animasi.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/mobile.css') }}?v={{ filemtime(public_path('css/mobile.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/beranda-rapi.css') }}?v={{ filemtime(public_path('css/beranda-rapi.css')) }}">
+@include('partials.favicon')
 </head>
 <body id="top">
 <div class="bg-grid"></div>
@@ -74,6 +76,11 @@
   })();
 </script>
 <script src="{{ asset('js/validasi.js') }}?v={{ filemtime(public_path('js/validasi.js')) }}"></script>
+<script src="{{ asset('js/vendor/gsap.min.js') }}?v={{ filemtime(public_path('js/vendor/gsap.min.js')) }}"></script>
+<script src="{{ asset('js/vendor/ScrollTrigger.min.js') }}?v={{ filemtime(public_path('js/vendor/ScrollTrigger.min.js')) }}"></script>
+<script src="{{ asset('js/vendor/lenis.min.js') }}?v={{ filemtime(public_path('js/vendor/lenis.min.js')) }}"></script>
+<script src="{{ asset('js/vendor/motion.min.js') }}?v={{ filemtime(public_path('js/vendor/motion.min.js')) }}"></script>
+<script src="{{ asset('js/animasi.js') }}?v={{ filemtime(public_path('js/animasi.js')) }}"></script>
 @stack('scripts')
 <button type="button" class="to-top" id="toTop" aria-label="Kembali ke atas" title="Kembali ke atas">@include('partials.icon', ['n' => 'arrowup'])</button>
 <script>

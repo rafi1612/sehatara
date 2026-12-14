@@ -1,0 +1,22 @@
+/* Pendukung animasi publik (GSAP, Motion, Lenis). Dimuat setelah sehatara.css. */
+
+/* Judul yang dipecah per kata: tiap kata muncul dengan naik dan memudar. Tidak dipotong (overflow) agar huruf yang turun tidak terpotong. */
+.kata{display:inline-block;vertical-align:baseline}
+.kata-isi{display:inline-block;will-change:transform,opacity}
+.kata-wadah{display:inline}
+
+/* Animasi Motion: elemen memakai transform dari JS, jadi cegah gangguan transisi bawaan CSS saat masuk. */
+html.motion-on .sx-akses a,
+html.motion-on .sx-layanan,
+html.motion-on .sx-art,
+html.motion-on .sx-dok{backface-visibility:hidden}
+
+/* Gulir halus Lenis: jangan ganggu area yang punya gulir sendiri. */
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+.lenis.lenis-stopped{overflow:hidden}
+
+/* Kurangi gerakan: semuanya langsung tampil dan tanpa transisi. */
+@media (prefers-reduced-motion: reduce){
+  .kata-isi{transform:none !important;opacity:1 !important}
+}

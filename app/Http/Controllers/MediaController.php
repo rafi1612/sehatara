@@ -7,8 +7,8 @@ use Illuminate\Support\Facades\Storage;
 
 class MediaController extends Controller
 {
-    /** Folder di disk public yang boleh disajikan: gambar konten, logo, latar hero, dan ikon media sosial. */
-    private const FOLDER_BOLEH = ['uploads/', 'logo/', 'hero/', 'sosial/', 'pembayaran/'];
+    /** Folder di disk public yang boleh disajikan: gambar konten, logo, ikon tab, latar hero, gambar slide, ikon kartu, dan ikon media sosial. */
+    private const FOLDER_BOLEH = ['uploads/', 'logo/', 'hero/', 'sosial/', 'pembayaran/', 'sorotan/', 'ikon/'];
 
     /** Menyajikan file upload langsung dari storage, tanpa bergantung pada symlink public/storage. */
     public function show(string $path)

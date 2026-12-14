@@ -12,6 +12,7 @@ function gantiTema(){var h=document.documentElement;var now=h.getAttribute('data
 <link rel="stylesheet" href="{{ asset('css/app.css') }}?v={{ filemtime(public_path('css/app.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/elegan.css') }}?v={{ filemtime(public_path('css/elegan.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/sehatara.css') }}?v={{ filemtime(public_path('css/sehatara.css')) }}">
+@include('partials.favicon')
 </head>
 <body class="auth-body">
 <header class="auth-top">

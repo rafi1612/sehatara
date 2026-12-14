@@ -17,6 +17,7 @@ function bukaMenu(){document.documentElement.classList.add('side-open');}
 <link rel="stylesheet" href="{{ asset('css/fitur.css') }}?v={{ filemtime(public_path('css/fitur.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/elegan.css') }}?v={{ filemtime(public_path('css/elegan.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/sehatara.css') }}?v={{ filemtime(public_path('css/sehatara.css')) }}">
+@include('partials.favicon')
 </head>
 <body class="admin-body">
 <div class="admin-shell">

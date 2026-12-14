@@ -8,15 +8,14 @@
 <header class="sx-header">
   <div class="wrap sx-bar">
     <a class="sx-brand" href="{{ \App\Support\Tautan::beranda() }}" aria-label="{{ $namaSitus }}, ke beranda">
-      @if($logo['gambar'])
-        <img class="sx-brand-img" src="{{ $logo['gambar'] }}" alt="{{ $namaSitus }}">
-      @else
-        <span class="sx-brand-mark" aria-hidden="true">@include('partials.icon', ['n' => 'plus'])</span>
-        <span class="sx-brand-teks">
-          <strong>{{ $logo['depan'] }}<span>{{ $logo['belakang'] }}</span></strong>
-          <small>Bersama FKUI untuk Indonesia Sehat</small>
-        </span>
-      @endif
+      {{-- Kotak ikon: gambar logo unggahan admin bila ada, jika tidak ikon pilihan admin (bawaan: tanda tambah). --}}
+      <span class="sx-brand-mark{{ $logo['gambar'] ? ' ada-gambar' : '' }}" aria-hidden="true">
+        @if($logo['gambar'])<img src="{{ $logo['gambar'] }}" alt="">@else @include('partials.icon', ['n' => $logo['ikon']])@endif
+      </span>
+      <span class="sx-brand-teks">
+        <strong>{{ $logo['depan'] }}<span>{{ $logo['belakang'] }}</span></strong>
+        @if($logo['slogan'])<small>{{ $logo['slogan'] }}</small>@endif
+      </span>
     </a>
 
     <span class="sx-div" aria-hidden="true"></span>
@@ -24,7 +23,7 @@
     {{-- Lencana institusi. Ganti dengan logo resmi bila sudah tersedia. --}}
     @php $inst = \App\Services\TampilanSitus::institusi(); @endphp
     <a class="sx-inst" href="{{ $inst['tautan'] }}" target="_blank" rel="noopener" aria-label="{{ $inst['nama'] }} (membuka situs baru)">
-      @if(!empty($inst['logo']))<img class="sx-inst-img" src="{{ url('media/'.$inst['logo']) }}" alt="">@else<span class="sx-emblem" aria-hidden="true"></span>@endif
+      @if(!empty($inst['logo']))<img class="sx-inst-img" src="{{ url('media/'.$inst['logo']) }}" alt="" width="44" height="44">@else<span class="sx-emblem" aria-hidden="true"></span>@endif
       <span class="sx-inst-teks"><b>{{ $inst['nama'] }}</b>@if($inst['sub'])<small>{{ $inst['sub'] }}</small>@endif</span>
     </a>
 

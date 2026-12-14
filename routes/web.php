@@ -6,7 +6,6 @@ use App\Http\Controllers\Admin\DoctorController;
 use App\Http\Controllers\Admin\MedicineController;
 use App\Http\Controllers\Admin\OperasionalController;
 use App\Http\Controllers\Admin\RecipeController;
-use App\Http\Controllers\Admin\SettingController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\AkunController;
 use App\Http\Controllers\AntreanLayarController;
@@ -290,8 +289,8 @@ $grupPortal('admin', function () {
             Route::put('integrasi', [\App\Http\Controllers\Admin\IntegrasiController::class, 'update'])->name('integrasi.update');
             Route::get('tampilan', [\App\Http\Controllers\Admin\TampilanController::class, 'edit'])->name('tampilan.edit');
             Route::put('tampilan', [\App\Http\Controllers\Admin\TampilanController::class, 'update'])->name('tampilan.update');
-            Route::get('settings', [SettingController::class, 'edit'])->name('settings.edit');
-            Route::put('settings', [SettingController::class, 'update'])->name('settings.update');
+            // Menu lama "Logo & teks beranda" sudah digabung ke halaman Tampilan. Alamat lama dialihkan.
+            Route::get('settings', fn () => redirect()->route('admin.tampilan.edit'))->name('settings.edit');
             Route::get('footer', [\App\Http\Controllers\Admin\FooterController::class, 'edit'])->name('footer.edit');
             Route::put('footer', [\App\Http\Controllers\Admin\FooterController::class, 'update'])->name('footer.update');
         });

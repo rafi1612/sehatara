@@ -19,6 +19,7 @@ function bukaMenu(){var h=document.documentElement;if(matchMedia('(max-width:900
 <link rel="stylesheet" href="{{ asset('css/elegan.css') }}?v={{ filemtime(public_path('css/elegan.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/sehatara.css') }}?v={{ filemtime(public_path('css/sehatara.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/admin-rapi.css') }}?v={{ filemtime(public_path('css/admin-rapi.css')) }}">
+@include('partials.favicon')
 </head>
 <body class="admin-body">
 <div class="admin-shell">
@@ -48,7 +49,7 @@ function bukaMenu(){var h=document.documentElement;if(matchMedia('(max-width:900
       <a href="{{ route('admin.kategori-obat.index') }}" class="{{ request()->routeIs('admin.kategori-obat.*') ? 'on' : '' }}">@include('partials.icon', ['n' => 'grid'])<span class="nv-teks"><b>Kategori obat</b><small>Pengelompokan obat di katalog</small></span></a>
 
       <span class="side-group">Situs &amp; akun</span>
-      <a href="{{ route('admin.settings.edit') }}" class="{{ request()->routeIs('admin.settings.*', 'admin.beranda.*', 'admin.tampilan.*', 'admin.metode-bayar.*', 'admin.integrasi.*', 'admin.footer.*', 'admin.layanan-beranda.*') ? 'on' : '' }}">@include('partials.icon', ['n' => 'grid'])<span class="nv-teks"><b>Pengaturan situs</b><small>Logo, beranda, banner, footer, pembayaran</small></span></a>
+      <a href="{{ route('admin.tampilan.edit') }}" class="{{ request()->routeIs('admin.settings.*', 'admin.beranda.*', 'admin.tampilan.*', 'admin.metode-bayar.*', 'admin.integrasi.*', 'admin.footer.*', 'admin.layanan-beranda.*') ? 'on' : '' }}">@include('partials.icon', ['n' => 'grid'])<span class="nv-teks"><b>Pengaturan situs</b><small>Logo, ikon tab, slide, layanan, footer, pembayaran</small></span></a>
       <a href="{{ route('admin.users.index') }}" class="{{ request()->routeIs('admin.users.*') ? 'on' : '' }}">@include('partials.icon', ['n' => 'users'])<span class="nv-teks"><b>Pengguna</b><small>Akun pasien, dokter, dan admin</small></span></a>
       <a href="{{ \App\Support\Tautan::beranda() }}" target="_blank" rel="noopener">@include('partials.icon', ['n' => 'home'])<span class="nv-teks"><b>Lihat situs</b><small>Buka beranda di tab baru</small></span></a>
     </nav>

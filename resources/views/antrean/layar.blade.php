@@ -26,6 +26,7 @@
   footer { padding: 12px 36px; font-size: 14px; color: #64748b; border-top: 1px solid #1e293b; display: flex; justify-content: space-between; }
   .galat { color: #fca5a5; }
 </style>
+@include('partials.favicon')
 </head>
 <body>
 <header>

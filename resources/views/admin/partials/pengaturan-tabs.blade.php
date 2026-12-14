@@ -2,10 +2,9 @@
 @php
   $tabGrup = [
     'Tampilan situs' => [
-      ['route' => 'admin.settings.edit', 'label' => 'Logo & teks beranda', 'pola' => 'admin.settings.*', 'ket' => 'Logo, judul utama, dan banner'],
+      ['route' => 'admin.tampilan.edit', 'label' => 'Logo, slide & akses cepat', 'pola' => 'admin.tampilan.*', 'ket' => 'Logo, ikon tab, slide, akses cepat, banner, dan popup'],
       ['route' => 'admin.beranda.edit', 'label' => 'Menu & topik', 'pola' => 'admin.beranda.*', 'ket' => 'Menu cepat, kategori topik, dan badge'],
-      ['route' => 'admin.tampilan.edit', 'label' => 'Slide & akses cepat', 'pola' => 'admin.tampilan.*', 'ket' => 'Slide utama, akses cepat, dan kartu FKUI'],
-      ['route' => 'admin.layanan-beranda.edit', 'label' => 'Layanan & panduan', 'pola' => 'admin.layanan-beranda.*', 'ket' => '12 kartu layanan dan 3 langkah panduan'],
+      ['route' => 'admin.layanan-beranda.edit', 'label' => 'Layanan & panduan', 'pola' => 'admin.layanan-beranda.*', 'ket' => '12 kartu layanan (ikon bisa diganti) dan 3 langkah panduan'],
       ['route' => 'admin.footer.edit', 'label' => 'Footer & sosial', 'pola' => 'admin.footer.*', 'ket' => 'Kontak, alamat, dan media sosial'],
     ],
     'Pembayaran & login' => [

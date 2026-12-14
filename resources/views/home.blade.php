@@ -17,6 +17,7 @@
 
   $layanan = collect(\App\Services\Beranda::layananTampil())->map(fn ($l) => [
     'ikon' => $l['ikon'],
+    'gambar' => $l['ikon_gambar_url'],
     'nama' => $l['nama'],
     'sub' => $l['sub'],
     'warna' => $l['warna'],
@@ -80,7 +81,7 @@
       <div class="sx-akses">
         @foreach($akses as $a)
           <a href="{{ $a['url'] }}" style="--c: {{ $a['warna'] }}">
-            <span class="sx-ico">@include('partials.icon', ['n' => $a['ikon']])</span>
+            <span class="sx-ico">@include('partials.ikon-kartu', ['ikon' => $a['ikon'], 'gambar' => $a['gambar_url']])</span>
             <span>{{ $a['nama'] }}</span>
           </a>
         @endforeach
@@ -129,7 +130,7 @@
       <div class="sx-layanan-grid">
         @foreach($layanan as $l)
           <a class="sx-layanan" href="{{ $l['url'] }}" style="--c: {{ $l['warna'] }}">
-            <span class="sx-ico">@include('partials.icon', ['n' => $l['ikon']])</span>
+            <span class="sx-ico">@include('partials.ikon-kartu', ['ikon' => $l['ikon'], 'gambar' => $l['gambar']])</span>
             <span>{{ $l['nama'] }}<small class="sx-layanan-sub">{{ $l['sub'] }}</small></span>
           </a>
         @endforeach
@@ -239,6 +240,7 @@
       s.setAttribute('aria-hidden', k === aktif ? 'false' : 'true');
     });
     dots.forEach(function(d, k){ d.setAttribute('aria-current', k === aktif ? 'true' : 'false'); });
+    if (window.sxSlideAktif) { window.sxSlideAktif(slides[aktif]); }
   }
   function berhenti(){ if (timer) { clearInterval(timer); timer = null; } }
   function jalan(){

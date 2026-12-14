@@ -66,7 +66,7 @@
   <div class="ly-kisi">
     @foreach($terkait as $t)
       <a class="ly-kartu" href="{{ route('layanan.show', $t['slug']) }}" style="--c: {{ $t['warna'] }}">
-        <span class="ly-ikon" aria-hidden="true">@include('partials.icon', ['n' => $t['ikon']])</span>
+        <span class="ly-ikon" aria-hidden="true">@include('partials.ikon-kartu', ['ikon' => $t['ikon'], 'gambar' => $t['ikon_gambar_url'] ?? null])</span>
         <span class="ly-kartu-teks"><b>{{ $t['nama'] }}</b><small>{{ $t['sub'] }}</small></span>
         <span class="ly-panah" aria-hidden="true">→</span>
       </a>

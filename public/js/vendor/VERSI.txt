@@ -1,0 +1,5 @@
+Pustaka animasi (disimpan lokal supaya situs tidak bergantung pada CDN):
+- gsap.min.js, ScrollTrigger.min.js : GSAP 3.15.1 (gsap.com), gratis untuk dipakai termasuk komersial
+- lenis.min.js                      : Lenis 1.3.30 (lenis.darkroom.engineering), lisensi MIT
+- motion.min.js                     : Motion 15.0.2 (motion.dev), lisensi MIT, bundel UMD (global "Motion")
+Untuk memperbarui: npm install gsap lenis motion, lalu salin file dist yang sama ke folder ini.

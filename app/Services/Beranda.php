@@ -92,6 +92,19 @@ class Beranda
     // Ikon yang tersedia untuk kartu layanan. Semuanya ada di partials/icon.
     public const LAYANAN_IKON = ['stethoscope', 'calendar', 'flask', 'folder', 'syringe', 'book', 'activity', 'apple', 'flame', 'smile', 'monitor', 'grid'];
 
+    // Pilihan ikon bawaan untuk kartu Layanan Utama dan Akses Cepat di admin (kunci => nama Indonesia).
+    // Semua kunci ada di partials/icon. Admin juga boleh mengunggah gambar sendiri sebagai pengganti ikon.
+    public const IKON_KARTU = [
+        'stethoscope' => 'Stetoskop', 'calendar' => 'Kalender', 'flask' => 'Labu lab', 'folder' => 'Map berkas',
+        'syringe' => 'Suntikan', 'book' => 'Buku', 'activity' => 'Denyut nadi', 'apple' => 'Apel',
+        'flame' => 'Api', 'smile' => 'Senyum', 'monitor' => 'Layar', 'grid' => 'Kotak-kotak',
+        'heart' => 'Hati', 'pill' => 'Pil', 'thermometer' => 'Termometer', 'shieldcheck' => 'Perisai sehat',
+        'user' => 'Orang', 'users' => 'Beberapa orang', 'clock' => 'Jam', 'home' => 'Rumah',
+        'leaf' => 'Daun', 'droplet' => 'Tetesan', 'wind' => 'Angin', 'sun' => 'Matahari',
+        'file' => 'Dokumen', 'phone' => 'Telepon', 'bell' => 'Lonceng', 'chart' => 'Grafik',
+        'info' => 'Info', 'search' => 'Cari', 'play' => 'Putar', 'gamepad' => 'Permainan',
+    ];
+
     /** Semua layanan, dengan pengaturan admin diterapkan, diurutkan menurut urutan. */
     public static function layanan(): array
     {
@@ -109,6 +122,9 @@ class Beranda
                     'kelompok' => $o['kelompok'] ?? $l['kelompok'],
                     'urutan' => (int) ($o['urutan'] ?? ($i + 1)),
                     'tampil' => (bool) ($o['tampil'] ?? true),
+                    // Gambar ikon unggahan admin (path di storage) dan alamat siapnya. Kosong = pakai ikon bawaan.
+                    'ikon_gambar' => (string) ($o['ikon_gambar'] ?? ''),
+                    'ikon_gambar_url' => ! empty($o['ikon_gambar']) ? url('media/'.$o['ikon_gambar']) : null,
                 ]);
             })
             ->sortBy('urutan')

@@ -20,7 +20,7 @@
     <div class="ly-kisi">
       @foreach($grup['layanan'] as $l)
         <a class="ly-kartu" href="{{ route('layanan.show', $l['slug']) }}" style="--c: {{ $l['warna'] }}">
-          <span class="ly-ikon" aria-hidden="true">@include('partials.icon', ['n' => $l['ikon']])</span>
+          <span class="ly-ikon" aria-hidden="true">@include('partials.ikon-kartu', ['ikon' => $l['ikon'], 'gambar' => $l['ikon_gambar_url'] ?? null])</span>
           <span class="ly-kartu-teks"><b>{{ $l['nama'] }}</b><small>{{ $l['sub'] }}</small></span>
           <span class="ly-panah" aria-hidden="true">→</span>
         </a>

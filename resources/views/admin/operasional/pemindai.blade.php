@@ -13,6 +13,7 @@ function gantiTema(){var h=document.documentElement;var now=h.getAttribute('data
 <link rel="stylesheet" href="{{ asset('css/app.css') }}?v={{ filemtime(public_path('css/app.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/fitur.css') }}?v={{ filemtime(public_path('css/fitur.css')) }}">
 <link rel="stylesheet" href="{{ asset('css/elegan.css') }}?v={{ filemtime(public_path('css/elegan.css')) }}">
+@include('partials.favicon')
 </head>
 <body class="scan-body">
 <header class="scan-top">

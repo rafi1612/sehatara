@@ -54,17 +54,22 @@ class TampilanSitus
         return $hasil;
     }
 
-    // Empat tautan akses cepat. Ikon dan warna tetap, admin hanya mengubah nama dan tautan.
+    // Empat tombol akses cepat. Nama, tautan, ikon, warna, dan gambar ikon semuanya bisa diubah admin.
+    // Bila "gambar" diisi (hasil unggahan), gambar itu dipakai menggantikan ikon bawaan.
     public static function akses(): array
     {
         $bawaan = [
-            ['nama' => 'Cek Kesehatan', 'url' => '/cek-kesehatan', 'ikon' => 'stethoscope', 'warna' => '#0E7A4D'],
-            ['nama' => 'Janji Dokter FKUI', 'url' => '/konsultasi', 'ikon' => 'calendar', 'warna' => '#2F6FB5'],
-            ['nama' => 'Edukasi Kesehatan', 'url' => '/artikel', 'ikon' => 'book', 'warna' => '#E9AE12'],
-            ['nama' => 'Rekam Medis', 'url' => '/akun', 'ikon' => 'folder', 'warna' => '#0EA5C6'],
+            ['nama' => 'Cek Kesehatan', 'url' => '/cek-kesehatan', 'ikon' => 'stethoscope', 'warna' => '#0E7A4D', 'gambar' => ''],
+            ['nama' => 'Janji Dokter FKUI', 'url' => '/konsultasi', 'ikon' => 'calendar', 'warna' => '#2F6FB5', 'gambar' => ''],
+            ['nama' => 'Edukasi Kesehatan', 'url' => '/artikel', 'ikon' => 'book', 'warna' => '#E9AE12', 'gambar' => ''],
+            ['nama' => 'Rekam Medis', 'url' => '/akun', 'ikon' => 'folder', 'warna' => '#0EA5C6', 'gambar' => ''],
         ];
 
-        return self::ambil('beranda_akses', $bawaan, 4);
+        return array_map(function (array $a) {
+            $a['gambar_url'] = ! empty($a['gambar']) ? url('media/'.$a['gambar']) : null;
+
+            return $a;
+        }, self::ambil('beranda_akses', $bawaan, 4));
     }
 
     public static function fkui(): array
