@@ -708,7 +708,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color
 }
 
 /* ---------- 13. Dasbor Statistik (langsung) ---------- */
-.dv{display:grid;gap:16px;--dv-terjadwal:#2F6FB5;--dv-check_in:#E9AE12;--dv-dalam_konsultasi:#7E6BD8;--dv-selesai:#0E7A4D;--dv-batal:#E0463C;--dv-tidak_hadir:#64748B;--dv-dijadwal_ulang:#0EA5C6}
+.dv{display:grid;gap:16px;--dv-terjadwal:#2F6FB5;--dv-check_in:#E9AE12;--dv-dalam_konsultasi:#7E6BD8;--dv-selesai:#1F6FD1;--dv-batal:#E0463C;--dv-tidak_hadir:#64748B;--dv-dijadwal_ulang:#0EA5C6}
 .dv [hidden]{display:none!important}
 .dv-muted{color:var(--muted);font-size:13.5px;margin:0}
 .dv-label{margin:0 0 2px;font-size:13px;font-weight:700;color:var(--primary-d)}
@@ -761,7 +761,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color
 .dv-gagal{color:var(--muted);font-size:14px;text-align:center;margin:0;padding:24px}
 .dv-legenda-kecil{display:flex;gap:14px;font-size:13px;color:var(--muted);align-items:center;flex-wrap:wrap}
 .dv-sw{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
-.dv-sw.umum{background:#0E7A4D}.dv-sw.spes{background:#E9AE12}
+.dv-sw.umum{background:#1F6FD1}.dv-sw.spes{background:#E9AE12}
 .dv-legenda-status{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
 .dv-legenda-status li{display:grid;grid-template-columns:auto minmax(0,1fr) auto 44px;gap:8px;align-items:center;font-size:13.5px;color:var(--text-2)}
 .dv-legenda-status i{width:10px;height:10px;border-radius:3px}
@@ -781,7 +781,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color
 .dv-tabel th{text-align:left;font-size:12.5px;color:var(--muted);font-weight:700;padding:10px 12px;border-bottom:1px solid var(--line)}
 .dv-tabel td{padding:12px;border-bottom:1px solid var(--line);vertical-align:middle;color:var(--text-2)}
 .dv-tabel tr.baru td{animation:dvBaris 1.6s ease-out}
-@keyframes dvBaris{0%{background:rgba(14,122,77,.2)}100%{background:transparent}}
+@keyframes dvBaris{0%{background:rgba(31,111,209,.2)}100%{background:transparent}}
 .dv-chip-st{display:inline-flex;align-items:center;gap:7px;padding:4px 11px;border-radius:999px;font-size:12.5px;font-weight:700;background:var(--soft-row);color:var(--text-2);white-space:nowrap}
 .dv-chip-st::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--muted)}
 .dv-chip-st[data-st=terjadwal]::before{background:var(--dv-terjadwal)}
@@ -842,7 +842,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color
 .dv-tahap-item b{font-size:clamp(24px,2.6vw,32px);font-weight:800;line-height:1;color:var(--text);font-variant-numeric:tabular-nums}
 .dv-tahap-label{font-size:13.5px;font-weight:800;color:var(--text-2)}
 .dv-tahap-item small{font-size:12.5px;color:var(--muted);line-height:1.35}
-.dv-tahap-item.tahap-selesai{border-color:rgba(14,122,77,.35)}
+.dv-tahap-item.tahap-selesai{border-color:rgba(31,111,209,.35)}
 .dv-panah{align-self:center;color:var(--muted);font-size:20px}
 .dv-diluar{font-size:13.5px;color:var(--muted);margin:0}
 .dv-diluar b{color:var(--text);font-weight:800;font-variant-numeric:tabular-nums}
@@ -932,7 +932,7 @@ a.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg);border-color
 .ly-kartu{display:flex;align-items:center;gap:12px;padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--text);min-width:0;transition:border-color .15s,box-shadow .15s}
 .ly-kartu:hover{border-color:var(--c,var(--primary));box-shadow:var(--shadow)}
 .ly-kartu:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
-.ly-ikon{flex:0 0 auto;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,#0E7A4D) 14%,transparent);color:var(--c,#0E7A4D)}
+.ly-ikon{flex:0 0 auto;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:color-mix(in srgb,var(--c,#1F6FD1) 14%,transparent);color:var(--c,#1F6FD1)}
 .ly-ikon svg{width:20px;height:20px}
 .ly-kartu-teks{display:grid;gap:2px;min-width:0;flex:1}
 .ly-kartu-teks b{font-size:15px;font-weight:800;color:var(--text)}

@@ -12,7 +12,7 @@
   Ada pembaruan. Ketuk untuk memuat ulang.
 </div>
 <div id="pembaruanToast" role="status" aria-live="polite" hidden
-     style="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:60;background:var(--sx-hijau-d,#0A5C39);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;box-shadow:0 12px 30px -12px rgba(0,0,0,.5);display:flex;align-items:center;gap:10px">
+     style="position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:60;background:var(--sx-hijau-d,#1557B0);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;box-shadow:0 12px 30px -12px rgba(0,0,0,.5);display:flex;align-items:center;gap:10px">
   <span aria-hidden="true" style="width:10px;height:10px;border-radius:50%;background:#FFC72C;display:inline-block"></span>
   Ada data baru. Memperbarui halaman…
 </div>

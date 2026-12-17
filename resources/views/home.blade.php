@@ -210,7 +210,7 @@
       <div class="sx-tentang">
         @foreach($komitmen as $m)
           <div>
-            <span class="sx-ico" style="--c:#0E7A4D">@include('partials.icon', ['n' => $m['ikon']])</span>
+            <span class="sx-ico" style="--c:#1F6FD1">@include('partials.icon', ['n' => $m['ikon']])</span>
             <strong>{{ $m['judul'] }}</strong>
             <small>{{ $m['ket'] }}</small>
           </div>

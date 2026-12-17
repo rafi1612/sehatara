@@ -21,12 +21,7 @@
     @endforeach
   </div>
 
-  <div class="warn" style="margin-bottom:18px">Halaman ini berisi informasi umum, bukan resep atau anjuran pengobatan pribadi. Dosis dan aturan pakai mengikuti kemasan atau anjuran dokter/apoteker.</div>
 
-  <div class="jelajah-meta">
-    <span>{{ $obat->count() }} obat{{ $q !== '' ? ' untuk "'.$q.'"' : '' }}</span>
-    @if($q !== '' || $kategori)<a href="{{ route('obat.index') }}">Hapus filter</a>@endif
-  </div>
 
   @if($obat->isEmpty())
     <div class="card jelajah-kosong">
@@ -41,9 +36,7 @@
     <a class="card jelajah-kartu" href="{{ route('obat.show', $o) }}">
       @include('partials.thumb-obat', ['m' => $o])
       <div class="b">
-        <span class="tag">{{ $o->namaKategori() }}</span>
         <h3>{{ $o->nama }}</h3>
-        <div class="rev meta-line">{{ $o->jenis }}</div>
         <div class="rev line-clamp" style="margin-top:6px">{{ $o->untuk }}</div>
       </div>
     </a>

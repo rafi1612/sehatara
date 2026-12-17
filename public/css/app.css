@@ -188,8 +188,8 @@ a.card:hover{transform:translateY(-4px);border-color:var(--primary)}
 .profile-wrap .uav{width:84px;height:84px;font-size:32px}
 
 /* ===== Editor gambar (admin) ===== */
-.crop-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:start}
-.crop-box{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--soft-row);border:2px dashed var(--line);cursor:grab;touch-action:none;user-select:none}
+.crop-wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start}
+.crop-box{position:relative;width:100%;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:var(--soft-row);border:2px dashed var(--line);cursor:grab;touch-action:none;user-select:none}
 .crop-box.dragging{cursor:grabbing;border-color:var(--primary)}
 .crop-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;transform-origin:center}
 .crop-empty{position:absolute;inset:0;align-items:center;justify-content:center;color:var(--muted);font-weight:600;font-size:14px}
