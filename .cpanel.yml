@@ -2,4 +2,6 @@
 deployment:
   tasks:
     - export DEPLOYPATH=/home/sehatara/sehatara-app/
+    - export WEBPATH=/home/sehatara/public_html/
     - /bin/cp -R app bootstrap config database lang public resources routes artisan composer.json $DEPLOYPATH
+    - /bin/cp -R public/css public/js $WEBPATH
