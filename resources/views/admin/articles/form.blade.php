@@ -8,11 +8,12 @@
   <div class="form-grid">
     <div class="field"><label>Judul</label><input name="judul" value="{{ old('judul', $item->judul) }}" required maxlength="150"></div>
     <div class="field"><label>Topik / tag</label>
-      <select name="tag" required>
+      <input name="tag" list="daftar-tag" value="{{ old('tag', $item->tag) }}" required maxlength="60" placeholder="Ketik tag baru atau pilih dari saran" autocomplete="off">
+      <datalist id="daftar-tag">
         @foreach(\App\Services\Beranda::semuaTag() as $t)
-          <option @selected(old('tag', $item->tag) === $t)>{{ $t }}</option>
+          <option value="{{ $t }}">
         @endforeach
-      </select>
+      </datalist>
     </div>
     <div class="field"><label>Kelompok usia</label>
       <select name="kelompok" required>
