@@ -267,10 +267,10 @@
   var grafik = {};
 
   var WARNA = {
-    terjadwal: '#2F6FB5', check_in: '#E9AE12', dalam_konsultasi: '#7E6BD8', selesai: '#0E7A4D',
+    terjadwal: '#2F6FB5', check_in: '#E9AE12', dalam_konsultasi: '#7E6BD8', selesai: '#0E3F7A',
     batal_pasien: '#E0463C', batal_dokter: '#B42318', dijadwal_ulang: '#0EA5C6', tidak_hadir: '#64748B'
   };
-  var CADANGAN = ['#0E7A4D', '#E9AE12', '#2F6FB5', '#8FD9B5', '#E0463C', '#7E6BD8', '#F08C3A', '#64748B'];
+  var CADANGAN = ['#0E3F7A', '#E9AE12', '#2F6FB5', '#8FB0D9', '#E0463C', '#7E6BD8', '#F08C3A', '#64748B'];
 
   function $(id) { return document.getElementById(id); }
   function qs(sel) { return root.querySelector(sel); }
@@ -326,7 +326,7 @@
 
   var cs = getComputedStyle(document.documentElement);
   var MUTED = (cs.getPropertyValue('--muted') || '').trim() || '#5E7A6B';
-  var LINE = (cs.getPropertyValue('--line') || '').trim() || '#DDE8E1';
+  var LINE = (cs.getPropertyValue('--line') || '').trim() || '#DDE2E8';
   if (typeof Chart !== 'undefined') {
     Chart.defaults.font.family = "'Plus Jakarta Sans', system-ui, sans-serif";
     Chart.defaults.color = MUTED;
@@ -348,7 +348,7 @@
   grafik.harian = buatGrafik('cHarian', {
     type: 'bar',
     data: { labels: D.harian.label, datasets: [
-      { label: 'Dokter umum', data: D.harian.umum, backgroundColor: '#0E7A4D', borderRadius: 6, maxBarThickness: 26 },
+      { label: 'Dokter umum', data: D.harian.umum, backgroundColor: '#0E3F7A', borderRadius: 6, maxBarThickness: 26 },
       { label: 'Dokter spesialis', data: D.harian.spesialis, backgroundColor: '#E9AE12', borderRadius: 6, maxBarThickness: 26 }
     ] },
     options: Object.assign({}, OPSI, {
@@ -364,7 +364,7 @@
   });
   grafik.frekuensi = buatGrafik('cFrekuensi', {
     type: 'bar',
-    data: { labels: D.frekuensi.label, datasets: [{ label: 'Pasien', data: D.frekuensi.jumlah, backgroundColor: '#0E7A4D', borderRadius: 8, maxBarThickness: 48 }] },
+    data: { labels: D.frekuensi.label, datasets: [{ label: 'Pasien', data: D.frekuensi.jumlah, backgroundColor: '#0E3F7A', borderRadius: 8, maxBarThickness: 48 }] },
     options: Object.assign({}, OPSI, {
       plugins: { legend: { display: false } },
       scales: { y: { beginAtZero: true, ticks: { precision: 0 } }, x: { grid: { display: false } } }

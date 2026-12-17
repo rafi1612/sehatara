@@ -35,7 +35,7 @@
   .total-baris td { border-top: 2px solid #111; font-weight: 700; }
   .catatan { margin-top: 16px; padding: 10px 12px; border: 1px dashed #9aa3b2; border-radius: 8px; }
   .apotek { margin-top: 14px; font-size: 13px; }
-  .lunas { color: #0a6b3a; font-weight: 700; }
+  .lunas { color: #0A366B; font-weight: 700; }
   .belum { color: #a4281c; font-weight: 700; }
   .kaki { margin-top: 26px; border-top: 1px solid #ccc; padding-top: 10px; font-size: 11.5px; color: #555; }
   .aksi { max-width: 820px; margin: 0 auto; padding: 0 4px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }

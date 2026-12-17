@@ -13,15 +13,15 @@
 <title>Laporan kunjungan {{ $data['periode_label'] }} | SehatKu</title>
 <style>
   * { box-sizing: border-box; }
-  body { margin: 0; background: #eef3f1; color: #0F2A2B; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 13px; line-height: 1.5; }
+  body { margin: 0; background: #eef3f1; color: #0F1C2B; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; font-size: 13px; line-height: 1.5; }
   .aksi { max-width: 900px; margin: 16px auto 0; padding: 0 16px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
   .aksi nav, .aksi .kanan-aksi { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-  .aksi a, .aksi button { font: inherit; font-size: 13px; padding: 8px 14px; border-radius: 999px; border: 1px solid #CFDCD8; background: #fff; color: #0F2A2B; text-decoration: none; cursor: pointer; }
-  .aksi a.on { background: #0E7A4D; border-color: #0E7A4D; color: #fff; }
-  .aksi button.utama { background: #0E7A4D; border-color: #0E7A4D; color: #fff; font-weight: 700; }
+  .aksi a, .aksi button { font: inherit; font-size: 13px; padding: 8px 14px; border-radius: 999px; border: 1px solid #CFDCD8; background: #fff; color: #0F1C2B; text-decoration: none; cursor: pointer; }
+  .aksi a.on { background: #0E3F7A; border-color: #0E3F7A; color: #fff; }
+  .aksi button.utama { background: #0E3F7A; border-color: #0E3F7A; color: #fff; font-weight: 700; }
   .aksi .petunjuk { width: 100%; margin: 0; color: #5B6F70; font-size: 12px; }
-  .kertas { max-width: 900px; margin: 14px auto 32px; background: #fff; padding: 34px 40px; border-radius: 16px; box-shadow: 0 10px 30px -18px rgba(15,42,43,.35); }
-  .kepala { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 14px; border-bottom: 2px solid #0F2A2B; }
+  .kertas { max-width: 900px; margin: 14px auto 32px; background: #fff; padding: 34px 40px; border-radius: 16px; box-shadow: 0 10px 30px -18px rgba(15, 28, 43,.35); }
+  .kepala { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; padding-bottom: 14px; border-bottom: 2px solid #0F1C2B; }
   h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -.01em; }
   h2 { font-size: 15px; margin: 0 0 4px; }
   .kecil { color: #5B6F70; font-size: 12px; }
@@ -38,7 +38,7 @@
   th, td { border-bottom: 1px solid #D9E3E0; padding: 6px 8px; text-align: left; }
   th { color: #5B6F70; font-weight: 600; font-size: 11.5px; }
   td.angka, th.angka { text-align: right; font-variant-numeric: tabular-nums; }
-  tfoot td { font-weight: 700; border-top: 2px solid #0F2A2B; border-bottom: 0; }
+  tfoot td { font-weight: 700; border-top: 2px solid #0F1C2B; border-bottom: 0; }
   .kosong { color: #5B6F70; font-style: italic; padding: 10px 0; margin: 0; }
   .kaki { margin-top: 26px; border-top: 1px solid #D9E3E0; padding-top: 10px; font-size: 11.5px; color: #5B6F70; }
   @media print {
@@ -227,8 +227,8 @@
 
   Chart.defaults.font.family = "system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif";
   Chart.defaults.color = '#5B6F70';
-  var HIJAU = '#0E7A4D', EMAS = '#E9AE12', BIRU = '#2F6FB5';
-  var PALET = ['#0E7A4D', '#E9AE12', '#2F6FB5', '#8FD9B5', '#E0463C', '#7E6BD8', '#F08C3A', '#64748B', '#0EA5C6', '#B45309'];
+  var HIJAU = '#0E3F7A', EMAS = '#E9AE12', BIRU = '#2F6FB5';
+  var PALET = ['#0E3F7A', '#E9AE12', '#2F6FB5', '#8FB0D9', '#E0463C', '#7E6BD8', '#F08C3A', '#64748B', '#0EA5C6', '#B45309'];
   var dasar = { responsive: true, maintainAspectRatio: false, animation: false };
 
   function buat(id, cfg) {
@@ -257,7 +257,7 @@
   buat('cFrekuensi', {
     type: 'bar',
     data: { labels: D.frekuensi.label, datasets: [{ label: 'Jumlah pasien', data: D.frekuensi.jumlah,
-      backgroundColor: ['#8FD9B5', '#4ADE9A', '#0E7A4D', '#0A5C39', '#E9AE12'], borderRadius: 6 }] },
+      backgroundColor: ['#8FB0D9', '#4A8DDE', '#0E3F7A', '#0A2F5C', '#E9AE12'], borderRadius: 6 }] },
     options: Object.assign({}, dasar, {
       plugins: { legend: { display: false } },
       scales: { y: { beginAtZero: true, ticks: { precision: 0 } }, x: { grid: { display: false } } }

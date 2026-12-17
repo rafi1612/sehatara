@@ -21,8 +21,8 @@
   .kartu .nomor { margin-top: 16px; font-size: 56px; font-weight: 800; color: #facc15; font-variant-numeric: tabular-nums; }
   .kartu .nomor.kosong { color: #475569; font-size: 30px; }
   .kartu .label { font-size: 13px; color: #94a3b8; text-transform: uppercase; letter-spacing: 1px; }
-  .apotek .kartu { background: #052e2b; border-color: #115e59; }
-  .apotek .kartu .nomor { color: #5eead4; }
+  .apotek .kartu { background: #05172E; border-color: #11345E; }
+  .apotek .kartu .nomor { color: #5E9DEA; }
   footer { padding: 12px 36px; font-size: 14px; color: #64748b; border-top: 1px solid #1e293b; display: flex; justify-content: space-between; }
   .galat { color: #fca5a5; }
 </style>

@@ -14,7 +14,7 @@
 
   <div class="game-hub">
     <a class="card game-kartu" href="{{ route('permainan.kuis') }}">
-      <span class="game-ico" style="--c:#0C8A7C">@include('partials.icon', ['n' => 'shieldcheck'])</span>
+      <span class="game-ico" style="--c:#0C458A">@include('partials.icon', ['n' => 'shieldcheck'])</span>
       <span class="game-tipe">Kuis pilihan ganda</span>
       <h3>Kuis Kesehatan</h3>
       <p>Pilih satu jawaban dari empat pilihan. Ada penjelasan singkat setelah setiap soal.</p>
