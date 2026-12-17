@@ -41,15 +41,8 @@
           @endif
           <p>{{ $s['teks'] }}</p>
           <a class="sx-cta" href="{{ $s['url'] }}">{{ $s['cta'] }} @include('partials.icon', ['n' => 'arrowright'])</a>
-          @if(!empty($s['gambar']))
-            <span class="sx-slide-art sx-slide-foto" aria-hidden="true"><img src="{{ url('media/'.$s['gambar']) }}" alt="" loading="{{ $loop->first ? 'eager' : 'lazy' }}"></span>
-          @elseif($loop->first && $hero['gambar'])
-            <span class="sx-slide-art sx-slide-foto" aria-hidden="true"><img src="{{ $hero['gambar'] }}" alt=""></span>
-          @else
-            <span class="sx-slide-art" aria-hidden="true">
-              <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" fill="none" stroke="#fff" stroke-width="2"/><path d="M84 40h32v44h44v32h-44v44H84v-44H40V84h44z" fill="#fff"/></svg>
-            </span>
-          @endif
+          {{-- Foto dokter sama untuk ke-3 slide; dimuat cepat (tanpa lazy) agar tidak berkedip saat digeser --}}
+          <span class="sx-slide-art sx-slide-foto" aria-hidden="true"><img src="{{ asset('img/hero-dokter.jpg') }}" alt="" fetchpriority="high" decoding="async"></span>
         </article>
       @endforeach
       <div class="sx-slide-nav">
