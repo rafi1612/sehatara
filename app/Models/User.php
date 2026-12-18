@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Concerns\HasUlids;
 
+use Illuminate\Contracts\Encryption\DecryptException;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
@@ -25,6 +26,21 @@ class User extends Authenticatable
     protected $fillable = ['name', 'email', 'telepon', 'tanggal_lahir', 'jenis_kelamin', 'kota', 'password', 'pin', 'role', 'doctor_id', 'avatar', 'google_id'];
 
     protected $hidden = ['password', 'remember_token', 'pin', 'qr_pasien'];
+
+    // Telepon dan kota terenkripsi. Jika nilai lama tidak bisa dibaca (misalnya APP_KEY berbeda saat data dimasukkan),
+    // halaman tetap tampil dan kolom itu dianggap kosong, bukan menghasilkan 500. Pengguna bisa mengisi ulang di Ubah Profil.
+    public function getAttribute($key)
+    {
+        if (in_array($key, ['telepon', 'kota'], true)) {
+            try {
+                return parent::getAttribute($key);
+            } catch (DecryptException) {
+                return null;
+            }
+        }
+
+        return parent::getAttribute($key);
+    }
 
     protected function casts(): array
     {
