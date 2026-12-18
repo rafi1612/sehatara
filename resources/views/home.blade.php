@@ -31,6 +31,8 @@
   <div class="sx-atas">
     <section class="sx-slides{{ $hero['bg'] ? ' ada-gambar' : '' }}" id="sxHero" aria-roledescription="carousel" aria-label="Sorotan utama"
              @if($hero['bg']) style="--hero-img: url('{{ $hero['bg'] }}')" @endif>
+      {{-- Foto latar satu kali untuk semua slide: tidak ikut memudar saat slide berganti --}}
+      <span class="sx-hero-foto" aria-hidden="true"><img src="{{ asset('img/hero-dokter.jpg') }}" alt="" fetchpriority="high" decoding="async"></span>
       @foreach($sorotan as $s)
         <article class="sx-slide{{ $loop->first ? ' is-on' : '' }}" aria-roledescription="slide" aria-label="{{ $loop->iteration }} dari {{ count($sorotan) }}" aria-hidden="{{ $loop->first ? 'false' : 'true' }}">
           <span class="sx-kicker">{{ $s['kicker'] }}</span>
@@ -41,8 +43,6 @@
           @endif
           <p>{{ $s['teks'] }}</p>
           <a class="sx-cta" href="{{ $s['url'] }}">{{ $s['cta'] }} @include('partials.icon', ['n' => 'arrowright'])</a>
-          {{-- Foto dokter sama untuk ke-3 slide; dimuat cepat (tanpa lazy) agar tidak berkedip saat digeser --}}
-          <span class="sx-slide-art sx-slide-foto" aria-hidden="true"><img src="{{ asset('img/hero-dokter.jpg') }}" alt="" fetchpriority="high" decoding="async"></span>
         </article>
       @endforeach
       <div class="sx-slide-nav">
