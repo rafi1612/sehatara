@@ -276,6 +276,8 @@ $grupPortal('admin', function () {
             Route::post('users', [UserController::class, 'store'])->name('users.store');
             Route::patch('users/{user}/role', [UserController::class, 'updateRole'])->name('users.role');
             Route::get('kunjungan', [\App\Http\Controllers\Admin\KunjunganController::class, 'index'])->name('kunjungan.index');
+            Route::get('kunjungan/aktif', [\App\Http\Controllers\Admin\KunjunganController::class, 'aktif'])->name('kunjungan.aktif');
+            Route::get('kunjungan/aktif/data', [\App\Http\Controllers\Admin\KunjunganController::class, 'aktifData'])->name('kunjungan.aktif.data');
             Route::get('operasional', [OperasionalController::class, 'index'])->name('operasional.index');
             Route::get('operasional/pemindai', [OperasionalController::class, 'pemindai'])->name('operasional.pemindai');
             Route::get('operasional/qr', [OperasionalController::class, 'qr'])->name('operasional.qr');

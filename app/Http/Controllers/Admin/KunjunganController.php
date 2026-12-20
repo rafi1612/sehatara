@@ -4,11 +4,16 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use App\Models\KunjunganSitus;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Str;
 
-// Riwayat kunjungan situs untuk admin. Bisa difilter per alamat IP, per pengguna, atau per tanggal.
+// Riwayat kunjungan situs dan pengunjung aktif untuk admin.
 class KunjunganController extends Controller
 {
+    // Jendela waktu untuk menganggap seseorang "aktif".
+    private const AKTIF_MENIT = 5;
+
     public function index(Request $request)
     {
         $filter = $request->validate([
@@ -41,5 +46,41 @@ class KunjunganController extends Controller
                 'pengguna_hari_ini' => (clone $hariIni)->whereNotNull('user_id')->distinct()->count('user_id'),
             ],
         ]);
+    }
+
+    // Halaman pengunjung aktif. Isinya diperbarui lewat aktifData().
+    public function aktif()
+    {
+        return view('admin.kunjungan.aktif', [
+            'dataUrl' => route('admin.kunjungan.aktif.data'),
+        ]);
+    }
+
+    // Dipanggil tiap 5 detik. Satu baris per pasangan pengguna/tamu dan alamat IP, berisi kunjungan terakhir.
+    public function aktifData(): JsonResponse
+    {
+        $baris = KunjunganSitus::query()
+            ->with('user:id,name,email')
+            ->where('dikunjungi_at', '>=', now()->subMinutes(self::AKTIF_MENIT))
+            ->latest('dikunjungi_at')
+            ->limit(1000)
+            ->get()
+            ->unique(fn (KunjunganSitus $k) => ($k->user_id ?? 'tamu').'|'.$k->ip_address)
+            ->values();
+
+        return response()->json([
+            'waktu_server' => now()->format('H:i:s'),
+            'jumlah' => $baris->count(),
+            'data' => $baris->map(fn (KunjunganSitus $k) => [
+                'ip' => $k->ip_address,
+                'nama' => $k->user?->name ?? ($k->peran === 'tamu' ? 'Tamu' : 'Akun sudah dihapus'),
+                'email' => $k->user?->email,
+                'peran' => $k->peran,
+                'halaman' => $k->path,
+                'rute' => $k->nama_rute,
+                'terakhir' => $k->dikunjungi_at->format('H:i:s'),
+                'perangkat' => Str::limit((string) $k->user_agent, 60),
+            ])->all(),
+        ])->header('Cache-Control', 'no-store');
     }
 }

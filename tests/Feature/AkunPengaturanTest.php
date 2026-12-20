@@ -57,7 +57,10 @@ class AkunPengaturanTest extends TestCase
             'setuju' => '1',
         ])->assertRedirect(route('masuk'));
 
-        $this->assertNull(User::find($u->id));
+        $this->assertNotNull(User::find($u->id), 'baris akun tetap ada');
+        $this->assertSame('Akun dihapus', User::find($u->id)->name, 'nama dihapus');
+        $this->assertNull(User::find($u->id)->telepon, 'telepon dihapus');
+        $this->assertNotNull(User::find($u->id)->dihapus_at, 'ditandai sudah dihapus');
         $this->assertNotNull(Konsultasi::find($k->id), 'riwayat konsultasi tetap ada');
         $this->assertNull(Konsultasi::find($k->id)->user_id, 'tautan ke identitas menjadi NULL');
         $this->assertTrue(RiwayatAkun::where('aksi', 'hapus')->whereNull('user_id')->exists());

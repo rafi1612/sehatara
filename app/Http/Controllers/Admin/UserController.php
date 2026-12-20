@@ -13,7 +13,7 @@ class UserController extends Controller
     public function index()
     {
         return view('admin.users.index', [
-            'items' => User::orderBy('name')->get(),
+            'items' => User::whereNull('dihapus_at')->orderBy('name')->get(),
             'doctors' => Doctor::orderBy('nama')->get(),
         ]);
     }

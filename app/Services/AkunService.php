@@ -4,9 +4,11 @@ namespace App\Services;
 
 use App\Models\Konsultasi;
 use App\Models\Pembayaran;
+use App\Models\KunjunganSitus;
 use App\Models\RiwayatAkun;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
 
 // Nonaktifkan, aktifkan kembali, dan hapus akun pasien.
@@ -79,7 +81,28 @@ class AkunService
                 ->where('notifiable_id', $u->id)
                 ->delete();
             DB::table('password_reset_tokens')->where('email', $u->email)->delete();
-            $u->delete();
+            // Tautan ke akun ini dilepas dari semua riwayat, termasuk riwayat IP.
+            foreach (['konsultasi', 'resep', 'riwayat_janji', 'riwayat_cek', 'riwayat_akun', 'kunjungan_situs'] as $tabel) {
+                DB::table($tabel)->where('user_id', $u->id)->update(['user_id' => null]);
+            }
+
+            // Baris akun tetap ada, tetapi seluruh identitas dihapus dan kata sandi diacak. Akun ini tidak bisa masuk lagi.
+            $u->forceFill([
+                'name' => 'Akun dihapus',
+                'email' => 'terhapus-'.$u->id.'@sehatku.invalid',
+                'telepon' => null,
+                'kota' => null,
+                'tanggal_lahir' => null,
+                'jenis_kelamin' => null,
+                'avatar' => null,
+                'google_id' => null,
+                'qr_pasien' => null,
+                'pin' => null,
+                'password' => Str::random(64),
+                'remember_token' => null,
+                'nonaktif_at' => now(),
+                'dihapus_at' => now(),
+            ])->save();
         });
     }
 
