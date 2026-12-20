@@ -6,6 +6,7 @@ use App\Models\KunjunganSitus;
 use Closure;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Log;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Str;
 use Symfony\Component\HttpFoundation\Response;
 use Throwable;
@@ -52,6 +53,10 @@ class CatatKunjungan
 
     private function simpan(Request $request): void
     {
+        if (! Schema::hasTable('kunjungan_situs')) {
+            return;
+        }
+
         try {
             $pengguna = $request->user();
 

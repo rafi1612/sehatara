@@ -8,6 +8,7 @@ use App\Models\KunjunganSitus;
 use App\Models\RiwayatAkun;
 use App\Models\User;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Str;
 use Illuminate\Validation\ValidationException;
 
@@ -83,7 +84,9 @@ class AkunService
             DB::table('password_reset_tokens')->where('email', $u->email)->delete();
             // Tautan ke akun ini dilepas dari semua riwayat, termasuk riwayat IP.
             foreach (['konsultasi', 'resep', 'riwayat_janji', 'riwayat_cek', 'riwayat_akun', 'kunjungan_situs'] as $tabel) {
-                DB::table($tabel)->where('user_id', $u->id)->update(['user_id' => null]);
+                if (Schema::hasTable($tabel)) {
+                    DB::table($tabel)->where('user_id', $u->id)->update(['user_id' => null]);
+                }
             }
 
             // Baris akun tetap ada, tetapi seluruh identitas dihapus dan kata sandi diacak. Akun ini tidak bisa masuk lagi.
@@ -101,8 +104,11 @@ class AkunService
                 'password' => Str::random(64),
                 'remember_token' => null,
                 'nonaktif_at' => now(),
-                'dihapus_at' => now(),
             ])->save();
+
+            if (Schema::hasColumn('users', 'dihapus_at')) {
+                $u->forceFill(['dihapus_at' => now()])->save();
+            }
         });
     }
 

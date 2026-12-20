@@ -22,7 +22,7 @@
   const tbody = document.getElementById('isiTabel');
   const jumlah = document.getElementById('jumlahAktif');
   const waktu = document.getElementById('waktuServer');
-  const status = document.getElementById('statusKoneksi');
+  const info = document.getElementById('statusKoneksi');
 
   function sel(tag, teks, kelas) {
     const el = document.createElement(tag);
@@ -51,14 +51,19 @@
     return tr;
   }
 
+  function tampilPesan(teks) {
+    tbody.replaceChildren();
+    const tr = document.createElement('tr');
+    const td = sel('td', teks);
+    td.colSpan = 5;
+    tr.appendChild(td);
+    tbody.appendChild(tr);
+  }
+
   function tampil(data) {
     tbody.replaceChildren();
     if (!data.data.length) {
-      const tr = document.createElement('tr');
-      const td = sel('td', 'Belum ada pengunjung dalam 5 menit terakhir.');
-      td.colSpan = 5;
-      tr.appendChild(td);
-      tbody.appendChild(tr);
+      tampilPesan(data.pesan || 'Belum ada pengunjung dalam 5 menit terakhir.');
       return;
     }
     data.data.forEach(function (p) { tbody.appendChild(baris(p)); });
@@ -66,15 +71,32 @@
 
   async function muat() {
     try {
-      const res = await fetch(URL_DATA, { headers: { 'Accept': 'application/json' }, credentials: 'same-origin', cache: 'no-store' });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      const data = await res.json();
+      const res = await fetch(URL_DATA, {
+        headers: { 'Accept': 'application/json' },
+        credentials: 'same-origin',
+        cache: 'no-store',
+      });
+      const teks = await res.text();
+
+      let data = null;
+      try { data = JSON.parse(teks); } catch (e) { data = null; }
+
+      if (!res.ok) {
+        throw new Error('HTTP ' + res.status + (res.status === 500 ? ' (error server, cek storage/logs/laravel.log)' : ''));
+      }
+      if (!data) {
+        throw new Error('respons bukan data (kemungkinan sesi admin habis, coba masuk ulang)');
+      }
+
       jumlah.textContent = data.jumlah;
       waktu.textContent = 'Server ' + data.waktu_server;
-      status.textContent = '';
+      info.textContent = '';
       tampil(data);
     } catch (e) {
-      status.textContent = '· koneksi terputus, mencoba lagi';
+      info.textContent = '· gagal memuat: ' + e.message;
+      if (tbody.children.length === 0 || tbody.textContent.trim() === 'Memuat...') {
+        tampilPesan('Data belum bisa dimuat.');
+      }
     }
   }
 

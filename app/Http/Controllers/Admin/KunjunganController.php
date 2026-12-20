@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\KunjunganSitus;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Support\Str;
 
 // Riwayat kunjungan situs dan pengunjung aktif untuk admin.
@@ -16,6 +17,10 @@ class KunjunganController extends Controller
 
     public function index(Request $request)
     {
+        if (! Schema::hasTable('kunjungan_situs')) {
+            return view('admin.kunjungan.belum-siap');
+        }
+
         $filter = $request->validate([
             'ip' => ['nullable', 'string', 'max:45'],
             'pengguna' => ['nullable', 'string', 'max:120'],
@@ -51,6 +56,10 @@ class KunjunganController extends Controller
     // Halaman pengunjung aktif. Isinya diperbarui lewat aktifData().
     public function aktif()
     {
+        if (! Schema::hasTable('kunjungan_situs')) {
+            return view('admin.kunjungan.belum-siap');
+        }
+
         return view('admin.kunjungan.aktif', [
             'dataUrl' => route('admin.kunjungan.aktif.data'),
         ]);
@@ -59,6 +68,13 @@ class KunjunganController extends Controller
     // Dipanggil tiap 5 detik. Satu baris per pasangan pengguna/tamu dan alamat IP, berisi kunjungan terakhir.
     public function aktifData(): JsonResponse
     {
+        if (! Schema::hasTable('kunjungan_situs')) {
+            return response()->json([
+                'waktu_server' => now()->format('H:i:s'), 'jumlah' => 0, 'data' => [],
+                'pesan' => 'Tabel kunjungan belum dibuat. Jalankan migrasi.',
+            ])->header('Cache-Control', 'no-store');
+        }
+
         $baris = KunjunganSitus::query()
             ->with('user:id,name,email')
             ->where('dikunjungi_at', '>=', now()->subMinutes(self::AKTIF_MENIT))

@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Doctor;
 use App\Models\User;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Schema;
 use Illuminate\Validation\Rule;
 
 class UserController extends Controller
@@ -13,7 +14,7 @@ class UserController extends Controller
     public function index()
     {
         return view('admin.users.index', [
-            'items' => User::whereNull('dihapus_at')->orderBy('name')->get(),
+            'items' => User::query()->when(Schema::hasColumn('users', 'dihapus_at'), fn ($q) => $q->whereNull('dihapus_at'))->orderBy('name')->get(),
             'doctors' => Doctor::orderBy('nama')->get(),
         ]);
     }
