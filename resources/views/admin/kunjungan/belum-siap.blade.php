@@ -3,8 +3,7 @@
 @section('page_title', 'Kunjungan situs')
 @section('content')
 <div class="card">
-  <h2 class="sub" style="margin-top:0">Database belum siap</h2>
-  <p class="rev">Tabel <code>kunjungan_situs</code> belum dibuat di database ini. Jalankan migrasi di server, lalu muat ulang halaman ini.</p>
-  <p class="rev" style="margin-top:10px">Perintah (di Terminal server): <code>php artisan migrate</code></p>
+  <h2 class="sub" style="margin-top:0">Data kunjungan belum tersedia</h2>
+  <p class="rev">Fitur riwayat kunjungan belum bisa ditampilkan saat ini. Silakan coba lagi nanti, atau hubungi pengelola sistem jika halaman ini tetap tidak bisa dibuka.</p>
 </div>
 @endsection

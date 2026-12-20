@@ -71,7 +71,7 @@ class KunjunganController extends Controller
         if (! Schema::hasTable('kunjungan_situs')) {
             return response()->json([
                 'waktu_server' => now()->format('H:i:s'), 'jumlah' => 0, 'data' => [],
-                'pesan' => 'Tabel kunjungan belum dibuat. Jalankan migrasi.',
+                'pesan' => 'Data kunjungan belum tersedia.',
             ])->header('Cache-Control', 'no-store');
         }
 
