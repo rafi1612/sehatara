@@ -30,7 +30,13 @@ class PasswordResetController extends Controller
         $user = User::where('email', $data['email'])->first();
         if ($user && $user->isPasien()) {
             try {
-                Password::broker()->sendResetLink(['email' => $user->email]);
+                // Token dibuat langsung agar tautannya bisa ditampilkan di layar saat pengembangan lokal.
+                $token = Password::broker()->createToken($user);
+                $user->sendPasswordResetNotification($token);
+
+                if (app()->environment('local')) {
+                    session()->flash('tautan_lokal', route('sandi.atur', ['token' => $token, 'email' => $user->email]));
+                }
             } catch (Throwable $e) {
                 Log::error('Lupa kata sandi: email tidak terkirim.', ['pesan' => $e->getMessage()]);
             }

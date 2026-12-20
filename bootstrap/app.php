@@ -18,6 +18,8 @@ return Application::configure(basePath: dirname(__DIR__))
 
         // Notifikasi Midtrans datang dari server mereka tanpa token CSRF. Keamanannya dari tanda tangan SHA512.
         $middleware->appendToGroup('web', \App\Http\Middleware\HentikanAkunNonaktif::class);
+        // Mencatat setiap halaman yang dibuka (pengguna, IP, waktu) untuk Kunjungan situs di Admin.
+        $middleware->appendToGroup('web', \App\Http\Middleware\CatatKunjungan::class);
         $middleware->validateCsrfTokens(except: ['pembayaran/notifikasi']);
 
         $middleware->alias([

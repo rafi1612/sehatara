@@ -51,6 +51,7 @@ function bukaMenu(){var h=document.documentElement;if(matchMedia('(max-width:900
       <span class="side-group">Situs &amp; akun</span>
       <a href="{{ route('admin.tampilan.edit') }}" class="{{ request()->routeIs('admin.settings.*', 'admin.beranda.*', 'admin.tampilan.*', 'admin.metode-bayar.*', 'admin.integrasi.*', 'admin.footer.*', 'admin.layanan-beranda.*') ? 'on' : '' }}">@include('partials.icon', ['n' => 'grid'])<span class="nv-teks"><b>Pengaturan situs</b><small>Logo, ikon tab, slide, layanan, footer, pembayaran</small></span></a>
       <a href="{{ route('admin.users.index') }}" class="{{ request()->routeIs('admin.users.*') ? 'on' : '' }}">@include('partials.icon', ['n' => 'users'])<span class="nv-teks"><b>Pengguna</b><small>Akun pasien, dokter, dan admin</small></span></a>
+      <a href="{{ route('admin.kunjungan.index') }}" class="{{ request()->routeIs('admin.kunjungan.*') ? 'on' : '' }}">@include('partials.icon', ['n' => 'activity'])<span class="nv-teks"><b>Kunjungan situs</b><small>Riwayat halaman, pengguna, dan IP</small></span></a>
       <a href="{{ \App\Support\Tautan::beranda() }}" target="_blank" rel="noopener">@include('partials.icon', ['n' => 'home'])<span class="nv-teks"><b>Lihat situs</b><small>Buka beranda di tab baru</small></span></a>
     </nav>
     <div class="side-foot">

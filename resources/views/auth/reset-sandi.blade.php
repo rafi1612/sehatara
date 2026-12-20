@@ -39,6 +39,8 @@
 
       <button class="btn btn-block auth-submit" type="submit">Simpan kata sandi baru</button>
     </form>
+    <p class="auth-sub" style="margin-top:14px">Tautan sudah kedaluwarsa? <a class="link" href="{{ route('sandi.lupa') }}">Minta tautan baru</a></p>
+    <p class="auth-sub" style="margin-top:6px">Ingat kata sandi Anda? <a class="link" href="{{ route('masuk') }}">Kembali untuk masuk</a></p>
   </section>
 </div>
 @endsection

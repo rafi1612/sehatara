@@ -27,6 +27,13 @@
 
       <button class="btn btn-block auth-submit" type="submit">Kirim tautan atur ulang</button>
     </form>
+    @if(session('tautan_lokal'))
+      <div class="card auth-card" style="margin-top:16px">
+        <p class="auth-sub"><b>Mode pengembangan lokal:</b> email tidak dikirim dari komputer ini, jadi tautannya ditampilkan langsung di sini.</p>
+        <a class="btn btn-block auth-submit" href="{{ session('tautan_lokal') }}">Atur kata sandi baru sekarang</a>
+      </div>
+    @endif
+    <p class="auth-sub" style="margin-top:14px">Belum menerima email? Periksa folder spam. Sudah ingat kata sandi? <a class="link" href="{{ route('masuk') }}">Masuk sekarang</a></p>
   </section>
 </div>
 @endsection
