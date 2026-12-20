@@ -5,3 +5,6 @@ deployment:
     - export WEBPATH=/home/sehatara/public_html/
     - /bin/cp -R app bootstrap config database lang public resources routes artisan composer.json $DEPLOYPATH
     - /bin/cp -R public/css public/js public/img $WEBPATH
+    # Jalankan migrasi database yang belum pernah dijalankan (mis. tabel kunjungan_situs), lalu bersihkan cache.
+    # Memakai PHP 8.3+ dari cPanel (EA-PHP) bila ada, kalau tidak memakai `php` bawaan server.
+    - PHP_BIN=$(ls -1 /opt/cpanel/ea-php83/root/usr/bin/php /opt/cpanel/ea-php84/root/usr/bin/php /opt/cpanel/ea-php85/root/usr/bin/php 2>/dev/null | head -n 1); cd $DEPLOYPATH && ${PHP_BIN:-php} artisan migrate --force && ${PHP_BIN:-php} artisan optimize:clear
