@@ -7,7 +7,11 @@ deployment:
     - /bin/cp -R public/css public/js public/img $WEBPATH
     # Hapus tampilan hasil kompilasi supaya halaman baru langsung dipakai.
     - /bin/rm -f $DEPLOYPATH/storage/framework/views/*.php
+    # Laporan deploy. Buka https://sehatara.my.id/versi-deploy.txt setelah Deploy HEAD Commit. Angka yang diminta harus 1.
+    - /bin/echo "Deploy selesai $(/bin/date)" > $WEBPATH/versi-deploy.txt
+    - /bin/echo "Tampilan baru ada di repo server, harus 1 = $(/bin/grep -c u-ringkas resources/views/admin/users/index.blade.php 2>&1)" >> $WEBPATH/versi-deploy.txt
+    - /bin/echo "Tampilan baru ada di folder aplikasi, harus 1 = $(/bin/grep -c u-ringkas $DEPLOYPATH/resources/views/admin/users/index.blade.php 2>&1)" >> $WEBPATH/versi-deploy.txt
+    - /bin/echo "index.php situs menunjuk ke sehatara-app, harus 1 = $(/bin/grep -c sehatara-app $WEBPATH/index.php 2>&1)" >> $WEBPATH/versi-deploy.txt
     # Jalankan migrasi database yang belum pernah dijalankan (mis. tabel kunjungan_situs), lalu bersihkan cache.
-    # Memakai PHP 8.3+ dari cPanel (EA-PHP) bila ada. Hasilnya dicatat di storage/logs/deploy-migrate.log.
-    # Gagal di langkah ini tidak membatalkan deploy: file sudah tersalin di langkah sebelumnya.
-    - PHP_BIN=; for P in /opt/cpanel/ea-php83/root/usr/bin/php /opt/cpanel/ea-php84/root/usr/bin/php /opt/cpanel/ea-php85/root/usr/bin/php /usr/local/bin/php /usr/bin/php; do if [ -x "$P" ]; then PHP_BIN=$P; break; fi; done; cd $DEPLOYPATH && { echo "Waktu $(/bin/date)"; echo "PHP dipakai = ${PHP_BIN:-tidak ditemukan}"; "$PHP_BIN" artisan migrate --force; echo "migrate selesai, kode = $?"; "$PHP_BIN" artisan optimize:clear; echo "optimize-clear selesai, kode = $?"; } > storage/logs/deploy-migrate.log 2>&1; exit 0
+    # Hasilnya dicatat di storage/logs/deploy-migrate.log. Gagal di langkah ini tidak membatalkan deploy.
+    - PHP_BIN=; for P in /opt/cpanel/ea-php83/root/usr/bin/php /opt/cpanel/ea-php84/root/usr/bin/php /opt/cpanel/ea-php85/root/usr/bin/php /usr/local/bin/php /usr/bin/php; do if [ -x "$P" ]; then PHP_BIN=$P; break; fi; done; cd $DEPLOYPATH && { echo "Waktu $(/bin/date)"; echo "PHP dipakai = ${PHP_BIN:-tidak ditemukan}"; if "$PHP_BIN" artisan migrate --force; then echo "migrate BERHASIL"; else echo "migrate GAGAL, kode = $?"; fi; if "$PHP_BIN" artisan optimize:clear; then echo "optimize-clear BERHASIL"; else echo "optimize-clear GAGAL, kode = $?"; fi; } > storage/logs/deploy-migrate.log 2>&1; exit 0
