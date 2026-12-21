@@ -90,6 +90,20 @@ class User extends Authenticatable
         return Str::limit(Str::before(trim($this->name), ' '), 14, '');
     }
 
+    // Nomor telepon untuk tampilan daftar admin: empat digit awal dan akhir saja, sisanya disamarkan.
+    public function teleponSamar(): ?string
+    {
+        $t = (string) $this->telepon;
+        if ($t === '') {
+            return null;
+        }
+        if (mb_strlen($t) <= 8) {
+            return $t;
+        }
+
+        return mb_substr($t, 0, 4).' '.str_repeat('•', max(mb_strlen($t) - 8, 3)).' '.mb_substr($t, -4);
+    }
+
     public function jenisKelaminLabel(): string
     {
         return self::JENIS_KELAMIN[$this->jenis_kelamin] ?? '-';
