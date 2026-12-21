@@ -11,11 +11,38 @@ use Illuminate\Validation\Rule;
 
 class UserController extends Controller
 {
-    public function index()
+    private const PER_HALAMAN = 20;
+
+    // Daftar pengguna dengan pencarian (nama/email), filter peran, dan ringkasan jumlah per peran.
+    public function index(Request $request)
     {
+        $filter = $request->validate([
+            'q' => ['nullable', 'string', 'max:120'],
+            'peran' => ['nullable', Rule::in(array_keys(User::PERAN))],
+        ]);
+
+        // Akun yang sudah dihapus pemiliknya (identitas dianonimkan) tidak ditampilkan.
+        $dasar = fn () => User::query()->when(Schema::hasColumn('users', 'dihapus_at'), fn ($q) => $q->whereNull('dihapus_at'));
+
+        $kueri = $dasar()->with('dokter')->orderBy('name');
+
+        if (! empty($filter['peran'])) {
+            $kueri->where('role', $filter['peran']);
+        }
+        if (! empty($filter['q'])) {
+            $cari = '%'.$filter['q'].'%';
+            $kueri->where(fn ($q) => $q->where('name', 'like', $cari)->orWhere('email', 'like', $cari));
+        }
+
         return view('admin.users.index', [
-            'items' => User::query()->when(Schema::hasColumn('users', 'dihapus_at'), fn ($q) => $q->whereNull('dihapus_at'))->orderBy('name')->get(),
+            'items' => $kueri->paginate(self::PER_HALAMAN)->withQueryString(),
+            'filter' => $filter,
+            'hitung' => $dasar()->selectRaw('role, count(*) as total')->groupBy('role')->pluck('total', 'role'),
+            'nonaktif' => $dasar()->whereNotNull('nonaktif_at')->count(),
+            'dokterTanpaProfil' => $dasar()->where('role', 'dokter')->whereNull('doctor_id')->count(),
             'doctors' => Doctor::orderBy('nama')->get(),
+            // doctor_id => nama akun yang sudah memakai profil itu, untuk keterangan di daftar pilihan.
+            'profilTerpakai' => $dasar()->whereNotNull('doctor_id')->pluck('name', 'doctor_id'),
         ]);
     }
 
